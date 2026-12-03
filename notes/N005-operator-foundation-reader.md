@@ -1,6 +1,6 @@
 # N005 · 单粒子量子力学的算子地基
 
-> 写于 2026-11-08 · 关联：全部 27 张推导卡片（[D00](../derivations/D00-commutator-axiom.md)–[D21](../derivations/D21-energy-basis.md)），网格见 [derivations/README](../derivations/README.md)
+> 写于 2026-11-08 · 关联：全部 19 张推导卡片（[D00](../derivations/D00-commutator-axiom.md)–[D18](../derivations/D18-energy-basis.md)），网格见 [derivations/README](../derivations/README.md)
 > 目标：把网格里的**所有结论**用白话讲一遍。**不证**——证明在卡片里，这里只讲"它在说什么""它用在哪""坑在哪"。
 > 用途：读完这一页，应当能独立复述每一条结论，并知道去哪找它的证明。
 > 约定：$\hbar=1$、$k_{\mathrm{B}}=1$；$[\hat q,\hat p]=i$；$q$ 既是坐标也是本征值，需要第二个位置标签时用 $q'$。
@@ -14,10 +14,10 @@
 **四层结构**：
 
 - **公理**：D00 对易关系（附：谱与自伴的定义、接口约定）；D03 态与 Born 规则。
-- **地基**：D01 谱定理 → D02 核空间谱定理 → D04 位置算子与位置表象 → D05 函数演算与积分核（含核、对角判据、乘积核）；另有 D03 Born 规则（用到 D02 的广义本征态密度）、D07 迹、D10 唯一性。
-- **代数**：D06 指数映射与 BCH 三条闭式 → D08 对易子公式；另有 D20 不确定关系。
-- **表象**：D09 Weyl 相位 → D11 平移 → D12 平面波 → D13 动量完备性 → D14 动量表象。
-- **统计**：D15 Hamiltonian → D16 路径积分 → D17 迹即闭合路径 → D18 密度矩阵与配分函数 → D21 能级展开 → D19 温度即周期倒数。
+- **地基**：D01 谱定理 → D02 核空间谱定理 → D04 位置算子与位置表象 → D05 函数演算与积分核（含核、对角判据、乘积核）；另有 D03 Born 规则（用到 D02 的广义本征态密度）、D08 迹、D11 唯一性。
+- **代数**：D07 指数映射与 BCH 三条闭式 → D09 对易子公式；另有 D17 不确定关系。
+- **表象**：D06 动量算子（核、微分形式、平移）→ D06 平面波与动量完备性 → D10 Weyl 相位 → D11 表示唯一性。
+- **统计**：D12 Hamiltonian → D13 路径积分 → D14 迹即闭合路径 → D15 密度矩阵与配分函数 → D16 温度即周期倒数、D18 能级展开。
 
 **读法**：每一节先给一句白话，再给式子，再给"卡片出处"。**卡片的编号即拓扑序**——任何一张的输入都比它自己小。
 
@@ -290,7 +290,7 @@ $$
 
 **白话**：两个算子相乘，等于"中间插一张快照再积分"——就是连续版矩阵乘法。连乘 $N$ 次就有 $N-1$ 个中途位置，取极限就是一条路径：**路径积分的代数引擎就是这一条**。
 
-### 2.6 迹（[D07](../derivations/D07-trace.md)）
+### 2.6 迹（[D08](../derivations/D08-trace.md)）
 
 **白话**：迹就是"对角元之和"，而且**跟选哪组基无关**。
 
@@ -308,7 +308,7 @@ $$
 
 ---
 
-### 2.7 表示唯一性（[D10](../derivations/D10-stone-von-neumann.md)）
+### 2.7 表示唯一性（[D11](../derivations/D11-stone-von-neumann.md)）
 
 **白话**：给定 $[\hat q,\hat p]=i$，有限自由度下"位置与动量算子"**只有一套**——差一个换基。
 
@@ -318,13 +318,13 @@ $$
 - **不可约**：不能拆开（可约 = 几份拷贝堆在一起）；
 - **酉等价**：差一个保长度的换基，物理一样。
 
-**它意味着**：$\hat q\to q$、$\hat p\to-i\partial_q$ 不是"挑了个方便的"，是**唯一**的选择（差等价）。所以 D12 的平面波是**定理**不是约定。
+**它意味着**：$\hat q\to q$、$\hat p\to-i\partial_q$ 不是"挑了个方便的"，是**唯一**的选择（差等价）。所以 D06 的平面波是**定理**不是约定。
 
 **它何时失效**：无穷自由度（量子场论）——表示不唯一，Fock 只是一个选择，真空/热态/$\theta$ 真空互不等价。
 
 ## 3. 算子代数：算子的"四则运算"
 
-### 3.1 对易子公式（[D08](../derivations/D08-commutator-p-fq.md)）
+### 3.1 对易子公式（[D09](../derivations/D09-commutator-p-fq.md)）
 
 $$
 \bigl[\hat p,f(\hat q)\bigr]=-i\,f'(\hat q)
@@ -342,7 +342,7 @@ $$
 
 所有推导都默认它在用；$\mathrm{ad}_A$ 能当"求导"使，靠的就是这一条。
 
-### 3.2 指数映射与 BCH 三条闭式（[D06](../derivations/D06-exponential-map-and-bch.md)）
+### 3.2 指数映射与 BCH 三条闭式（[D07](../derivations/D07-exponential-map-and-bch.md)）
 
 **白话**：把两个指数算子相乘或交换次序，代价是一串**嵌套对易子**；一旦这串对易子退化成一个**数**，代价就塌成一个标量因子，并且可以精确分给两半。
 
@@ -396,7 +396,7 @@ $$
 
 **一句话记住分工**：$c/2$ 是"单一次序相对中点"，$c$ 是"两个次序之间"；前者要连续参数，后者只要代数。
 
-### 3.3 不确定关系（[D20](../derivations/D20-uncertainty.md)）
+### 3.3 不确定关系（[D17](../derivations/D17-uncertainty.md)）
 
 $$
 \Delta q\,\Delta p\ge\frac{1}{2}
@@ -412,37 +412,45 @@ $$
 
 ## 4. 表象：同一件事的两种画法
 
-### 4.1 Weyl 相位（[D09](../derivations/D09-weyl-phase.md)）
+### 4.1 动量算子：核、微分形式与平移（[D06](../derivations/D06-momentum-translation-stone.md)）
+
+**核**：
 
 $$
-e^{ia\hat p}\,e^{ib\hat q}=e^{iab}\,e^{ib\hat q}\,e^{ia\hat p}
+\langle q'\lvert\hat p\lvert q''\rangle=-i\,\delta'(q'-q'')
 $$
 
-**白话**：两个平移群交换一次，代价是一个相位 $e^{iab}$。**这个相位就是中心荷。**
-
-**为什么用指数形式**：$\hat q,\hat p$ 无界，"乘积相减"要交代定义域；指数化后两边都是有界酉算子，处处有定义。
-
-### 4.2 平移（[D11](../derivations/D11-translation.md)）
+**微分形式**：
 
 $$
-e^{ia\hat p}\lvert q\rangle=\lvert q-a\rangle
+(\hat p\psi)(q)=-i\psi'(q)
 $$
 
-**白话**：动量生成位置平移。
-
-**方向陷阱**：**态标签往下移**（$q\to q-a$），**波函数自变量往上移**（$\psi(q)\to\psi(q+a)$）。两者不矛盾，差一个负号。
-
-### 4.3 平面波（[D12](../derivations/D12-qp-overlap.md)）
+**平移**：
 
 $$
-\langle q\lvert p\rangle=e^{ipq}
+e^{-ia\hat p}\lvert q\rangle=\lvert q+a\rangle,\qquad (T(a)\psi)(q)=\psi(q-a)
 $$
 
-**白话**：动量本征态在位置表象里就是平面波。
+**白话**：动量算子在位置表象里就是"求导再乘 $-i$"；它生成空间平移。
 
-**它是定理不是约定**：整体相位的模由归一化逼出为 1（§1.5），相位约定取 $c=1$（§1.6）。而"存在且唯一"来自 [D10](../derivations/D10-stone-von-neumann.md)。
+**它同样是定理不是定义**：积分核是从 $[\hat q,\hat p]=i$ 夹上位置基解分布方程得到的（[D06](../derivations/D06-momentum-translation-stone.md) §1），微分形式是它作用到波函数上的推论。定义只有 [D00](../derivations/D00-commutator-axiom.md)。
 
-**顺带**：波函数与其傅里叶变换互为坐标—
+**方向陷阱**：**态标签**随 $e^{-ia\hat p}$ 往 $+a$ 走，**波函数自变量**却往 $-a$ 走（$\psi(q-a)$ 是图像右移）。两者不矛盾，差一个符号；判据是"波包往哪边跑"。
+
+### 4.2 平面波、完备性与傅里叶（[D06](../derivations/D06-momentum-translation-stone.md) §4）
+
+$$
+\langle q\lvert p\rangle=e^{ipq},\qquad \int\frac{dp}{2\pi}\lvert p\rangle\langle p\rvert=\mathbb{1}
+$$
+
+**白话**：动量本征态在位置表象里就是平面波；动量本征态也完备，但权重是 $\frac{dp}{2\pi}$。
+
+**为什么 $2\pi$ 必须在那**：换成 $\int dp$ 会得到 $2\pi\mathbb{1}$，换成 $\frac{dp}{\sqrt{2\pi}}$ 又差一个因子。**只有 $\frac{dp}{2\pi}$ 给恒等**——它与 $\langle p\lvert p'\rangle=2\pi\delta(p-p')$ 配套。两套归一化的对照表见 [D06](../derivations/D06-momentum-translation-stone.md) §6.4。
+
+**它不是新假设**：由位置完备性 + $\langle q\lvert p\rangle=e^{ipq}$ 三行推出（算核 → 代重叠 → 用 $\delta$ 的傅里叶表示）。
+
+**顺带**：波函数与其傅里叶变换互为坐标——
 
 $$
 \tilde\psi(p)=\int dq\,e^{-ipq}\psi(q),
@@ -450,35 +458,21 @@ $$
 \psi(q)=\int\frac{dp}{2\pi}\,e^{ipq}\tilde\psi(p)
 $$
 
-### 4.4 动量基的完备性（[D13](../derivations/D13-p-completeness.md)）
+### 4.3 Weyl 相位（[D10](../derivations/D10-weyl-phase.md)）
 
 $$
-\int\frac{dp}{2\pi}\,\lvert p\rangle\langle p\rvert=\mathbb{1}
+e^{ia\hat p}\,e^{ib\hat q}=e^{iab}\,e^{ib\hat q}\,e^{ia\hat p}
 $$
 
-**白话**：动量本征态也完备，但权重是 $\frac{dp}{2\pi}$，不是 $dp$。
+**白话**：两个平移群交换一次，代价是一个相位 $e^{iab}$。**这个相位就是中心荷。**
 
-**它不是新假设**：由位置完备性 + $\langle q\lvert p\rangle=e^{ipq}$ 三行推出（算核 → 代重叠 → 用 $\delta$ 的傅里叶表示）。
-
-**为什么 $2\pi$ 必须在那**：换成 $\int dp$ 会得到 $2\pi\mathbb{1}$，换成 $\frac{dp}{\sqrt{2\pi}}$ 差因子。**只有 $\frac{dp}{2\pi}$ 给恒等。**
-
-### 4.5 动量表象（[D14](../derivations/D14-momentum-representation.md)）
-
-$$
-\langle q\lvert\hat p\lvert\psi\rangle=-i\frac{d}{dq}\psi(q),
-\qquad
-\langle q'\lvert\hat p\lvert q''\rangle=-i\partial_{q'}\delta(q'-q'')
-$$
-
-**白话**：动量在位置表象里就是求导。
-
-**注意**：这是**表示**不是定义。定义只有 D00。
+**为什么用指数形式**：$\hat q,\hat p$ 无界，"乘积相减"要交代定义域；指数化后两边都是有界酉算子，处处有定义。而"存在且唯一"的表示结论来自 [D11](../derivations/D11-stone-von-neumann.md)。
 
 ---
 
 ## 5. 统计形式：从算子到温度
 
-### 5.1 Hamiltonian 与演化（[D15](../derivations/D15-hamiltonian.md)）
+### 5.1 Hamiltonian 与演化（[D12](../derivations/D12-hamiltonian.md)）
 
 $$
 \hat H=\frac{\hat p^{2}}{2m}+V(\hat q),
@@ -492,7 +486,7 @@ $$
 
 **欧氏化**：$\beta=it$ 把"振荡" $e^{-iHt}$ 换成"衰减" $e^{-\beta H}$——这是下面全部内容的起点。
 
-### 5.2 路径积分（[D16](../derivations/D16-path-integral-representation.md)）
+### 5.2 路径积分（[D13](../derivations/D13-path-integral-representation.md)）
 
 $$
 \langle q_f\lvert e^{-\beta\hat H}\lvert q_i\rangle
@@ -507,7 +501,7 @@ $$
 
 **记住**：测度自带归一化 $\prod(m/2\pi\varepsilon)^{1/2}$，丢了就错；端点不是零，是 $q_i,q_f$。
 
-### 5.3 迹即闭合路径（[D17](../derivations/D17-trace-is-loop.md)）
+### 5.3 迹即闭合路径（[D14](../derivations/D14-trace-is-loop.md)）
 
 $$
 Z=\mathrm{Tr}\,e^{-\beta\hat H}
@@ -516,9 +510,9 @@ $$
 
 **白话**：取迹就是把路径的两端**焊起来**——于是路径变成闭合的环。
 
-**为什么能焊**：因为迹与基无关（[D07](../derivations/D07-trace.md)），可以放心在 $q$ 基下取。
+**为什么能焊**：因为迹与基无关（[D08](../derivations/D08-trace.md)），可以放心在 $q$ 基下取。
 
-### 5.4 密度矩阵与配分函数（[D18](../derivations/D18-density-matrix.md)）
+### 5.4 密度矩阵与配分函数（[D15](../derivations/D15-density-matrix.md)）
 
 $$
 \rho=\frac{e^{-\beta\hat H}}{Z},
@@ -536,7 +530,7 @@ $$
 
 **$Z$ 是母函数**：$F=-\frac1\beta\ln Z$、$E=-\partial_\beta\ln Z$、$S=\beta(E-F)$。
 
-### 5.5 能级展开（[D21](../derivations/D21-energy-basis.md)）
+### 5.5 能级展开（[D18](../derivations/D18-energy-basis.md)）
 
 $$
 Z=\sum_n e^{-\beta E_n},
@@ -552,7 +546,7 @@ $$
 
 **低温**：$Z\simeq e^{-\beta E_0}$（基态主导）。**高温**：$Z\to$ 态空间维数。
 
-### 5.6 温度 = 周期的倒数（[D19](../derivations/D19-temperature-period.md)）
+### 5.6 温度 = 周期的倒数（[D16](../derivations/D16-temperature-period.md)）
 
 $$
 q(\tau+\beta)=q(\tau),
@@ -578,7 +572,7 @@ $$
 | 4 | 把 $\langle q\lvert q'\rangle=\delta$ 整体当约定 | 形式被迫、系数自选 |
 | 5 | 两套归一化混用 | 差 $\sqrt{2\pi}$，量纲上看不出 |
 | 6 | 记错 $[\hat q,g(\hat p)]$ 的符号 | 与 $[\hat p,f(\hat q)]$ 相反 |
-| 7 | 以为 $e^{A}e^{B}=e^{c}e^{B}e^{A}$ 能给出 $c/2$ 的分配 | 它只给比值；$c/2$ 要靠对 $t$ 求导（[D06](../derivations/D06-exponential-map-and-bch.md) §4.2 → §5.2） |
+| 7 | 以为 $e^{A}e^{B}=e^{c}e^{B}e^{A}$ 能给出 $c/2$ 的分配 | 它只给比值；$c/2$ 要靠对 $t$ 求导（[D07](../derivations/D07-exponential-map-and-bch.md) §4.2 → §5.2） |
 | 8 | 说"不确定关系是测量扰动" | 推导里没有测量；是同一波函数上的弥散 |
 | 9 | 把 $\hat p=-i\partial_q$ 当定义 | 它是**表示**，定义是对易子 |
 | 10 | 路径积分里漏掉测度归一化 | 每片带 $(m/2\pi\varepsilon)^{1/2}$ |

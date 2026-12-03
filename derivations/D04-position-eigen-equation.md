@@ -1,8 +1,8 @@
 # D04 · 位置算子与位置表象
 
 > 建档 2026-11-07 · 类型：推导卡（含**一次尺度选择**）
-> 上游：[D00](D00-commutator-axiom.md)（接口约定、自伴）、[D01](D01-spectral-theorem.md)（谱定理、函数演算）、[D02](D02-gelfand-maurin.md)（广义本征矢、$E(B)$ 的密度）、[D03](D03-born-rule.md)（Born 规则、期望值定理）
-> 下游：[D05](D05-functional-calculus-and-kernel.md)、[D07](D07-trace.md)、[D11](D11-translation.md)、[D12](D12-qp-overlap.md)、[D13](D13-p-completeness.md)
+> 上游：[D00](D00-commutator-axiom.md)、[D01](D01-spectral-theorem.md)、[D02](D02-gelfand-maurin.md)、[D03](D03-born-rule.md)
+> 下游：[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)、[D08](D08-trace.md)
 > 本卡把通用框架**第一次特化到具体算子 $\hat q$**：读出位置基"四件套"，并明确其中**哪一步是定理特化、哪一步是尺度选择**。
 
 ---

@@ -41,7 +41,9 @@
 - 2026-11-18：把原来的第一张卡拆成 **D01 谱定理**（含五条推论）与 **D02 核空间谱定理**（Gelfand–Maurin），其后整体顺移一位。
 - 2026-11-23：**旧 D05 退役并闭号**。它的 $\delta$ 归一化 $\langle q\lvert q'\rangle=\delta(q-q')$ 并入 **D04**（§4），"核"的语言（$K_A$ 的定义、三个基本例子、尺度与弯曲空间）并入当时的核与对角判据那张卡（现并入 D05 §3）；其余卡片整体前移一位，编号连续、没有缺口。
 - 2026-11-25：**函数演算那张卡扩容，核与对角判据、乘积核两张卡闭号**。三张卡合并为现在的 **D05 函数演算与位置表象下的积分核**（[全文](D05-functional-calculus-and-kernel.md)）；被并掉的两张随之闭号，其后所有卡片前移两位。合并的理由：三者共用同一套符号（同一个 $E$、同一条完备性），拆成三卡后每一卡都要重述前一卡的记号，而它们在使用上又总是一起被引用。
-- 2026-11-26：**指数映射与 BCH 一张新卡扩容，Hadamard 引理、两项截断、交换相位、三条 BCH 四张卡闭号**。四张卡合并为 **D06 指数映射与 BCH 三条闭式**（[全文](D06-exponential-map-and-bch.md)），并补入单参数指数族与共轭穿透律（原先只散见于下游卡的引用里）；被并掉的四张随之闭号，其后所有卡片后移或前移一次，编号仍连续。合并的理由：四张卡共用同一套符号（同一个 $\mathrm{ad}_A$、同一个 $c\mathbb{1}$），且每一张的证明都要先引用前一张的结论，而它们在使用上也总是一起被引用。
+- 2026-11-26：**指数映射与 BCH 一张新卡扩容，Hadamard 引理、两项截断、交换相位、三条 BCH 四张卡闭号**。四张卡合并为 **D06 指数映射与 BCH 三条闭式**（[全文](D07-exponential-map-and-bch.md)），并补入单参数指数族与共轭穿透律（原先只散见于下游卡的引用里）；被并掉的四张随之闭号，其后所有卡片后移或前移一次，编号仍连续。合并的理由：四张卡共用同一套符号（同一个 $\mathrm{ad}_A$、同一个 $c\mathbb{1}$），且每一张的证明都要先引用前一张的结论，而它们在使用上也总是一起被引用。
+
+- 2026-12-03：**动量与平移那一块六张卡并成一张 D06**。原 D10（Stone–von Neumann）拆分：Stone 定理这一半并入新的 **D06 动量算子、平移算子与 Stone 定理**，唯一性那一半留作引用卡；原 D11（平移）、D12（平面波）、D13（动量完备性）、D14（动量表示）四张被 D06 完全覆盖，**闭号删除**；原 D06（指数映射）后移为 **D07**，其后各卡随之顺移，编号连续、没有缺口。同时把 [D09](D09-commutator-p-fq.md) 的归纳证明压缩成"用 D06 的微分形式一行"，不再重走公理推导。
 
 > 上面各条只记"做过什么"，不列当时的编号——当前编号一律以本节上方的网格表为准。
 
@@ -53,26 +55,23 @@
 |---|---|---|---|---|
 | D00 | **公理**：$[\hat q,\hat p]=i$ | — | [D00](D00-commutator-axiom.md) | ✓ |
 | D01 | 谱定理：自伴算子的谱分解（引用卡）+ 五条推论（函数演算、谱即支撑、点谱、乘法律、对角化） | D00 | [D01](D01-spectral-theorem.md) | ✓ |
-| D02 | 核空间谱定理（Gelfand–Maurin，引用卡）：给出广义本征矢、完备性（5），并把 D01 的 $E$ 写成外积密度（9）（10） | D00、D01 | [D02](D02-gelfand-maurin.md) | ✓ |
-| D03 | 态与测量：Born 规则 $p(B)=\langle\psi\lvert E(B)\lvert\psi\rangle$（含射线结构、期望值、本征态、连续谱密度） | D00、D01、D02 | [D03](D03-born-rule.md) | ✓ |
-| D04 | 位置算子与位置表象：四件套（本征方程、完备性、谱分解、$\delta$ 归一）+ 一次尺度选择 + 波函数与概率密度 | D00、D01、D02、D03 | [D04](D04-position-eigen-equation.md) | ✓ |
-| D05 | 函数演算与位置表象下的积分核：$f(\hat A)$ 的两种定义 + 一致性定理 + 谱映射定理；核 $K_A$ 的定义与三个基本例 + 对角判据 + 乘积核（含 $N$ 重） | D00、D01、D02、D04 | [D05](D05-functional-calculus-and-kernel.md) | ✓ |
-| D06 | 指数映射与 BCH 三条闭式：$e^{tA}$ 的四条运算律 + 共轭穿透律；伴随作用 $\mathrm{ad}_A$ 与 Hadamard 引理；$[A,B]=c\mathbb{1}$ 下的两项截断、交换相位 $e^{A}e^{B}=e^{c}e^{B}e^{A}$ 与三条 BCH 闭式 | D05 | [D06](D06-exponential-map-and-bch.md) | ✓ |
-| D07 | 迹：$\mathrm{Tr}\,\hat A=\int dq\,\langle q\lvert\hat A\lvert q\rangle$（基无关） | D01、D02、D04 | [D07](D07-trace.md) | ✓ |
-| D08 | $[\hat q,\hat p]=i$ 推出 $[\hat p,f(\hat q)]=-i f'(\hat q)$ | D00（默认 D05；旁证 D01） | [D08](D08-commutator-p-fq.md) | ✓ |
-| D09 | Weyl 相位：$e^{ia\hat p}e^{ib\hat q}=e^{iab}e^{ib\hat q}e^{ia\hat p}$ | D00、D06（默认 D05） | [D09](D09-weyl-phase.md) | ✓ |
-| D10 | Stone–von Neumann（引用卡） | D09、外部定理 | [D10](D10-stone-von-neumann.md) | ✓ |
-| D11 | 平移：$e^{ia\hat p}\lvert q\rangle=\lvert q-a\rangle$ | D00、D02、D04、D06（默认 D05；旁证 D08） | [D11](D11-translation.md) | ✓ |
-| D12 | $\langle q\lvert p\rangle=e^{ipq}$ | D00、D02、D04、D09、D10、D11（默认 D05、D01） | [D12](D12-qp-overlap.md) | ✓ |
-| D13 | 动量基的完备性：$\int\frac{dp}{2\pi}\lvert p\rangle\langle p\rvert=\mathbb{1}$ | D02、D04、D12 | [D13](D13-p-completeness.md) | ✓ |
-| D14 | $\hat p$ 在 $q$ 表象下是 $-i\partial_q$ | D00、D02、D12、D13（默认 D01；旁证 D08） | [D14](D14-momentum-representation.md) | ✓ |
-| D15 | Hamiltonian 与时间演化：$\hat H=\frac{\hat p^{2}}{2m}+V(\hat q)$ | D00、D05 | [D15](D15-hamiltonian.md) | ✓ |
-| D16 | 路径积分表示：$\langle q_f\lvert e^{-\beta H}\lvert q_i\rangle=\int\mathcal{D}q\,e^{-S_E}$ | D00、D02、D05、D12、D13、D15（默认 D01） | [D16](D16-path-integral-representation.md) | ✓ |
-| D17 | 迹即闭合路径：$\mathrm{Tr}\,e^{-\beta H}=\oint\mathcal{D}q\,e^{-S_E}$ | D02、D07、D16（默认 D01） | [D17](D17-trace-is-loop.md) | ✓ |
-| D18 | 密度矩阵与配分函数：$\rho=e^{-\beta H}/Z$、$Z=\mathrm{Tr}\,e^{-\beta H}$ | D07、D15、D17 | [D18](D18-density-matrix.md) | ✓ |
-| D19 | 温度 = 周期的倒数：$\beta=1/T$（虚时间圆周长） | D16、D17、D18 | [D19](D19-temperature-period.md) | ✓ |
-| D20 | 不确定关系 $\Delta q\,\Delta p\ge\frac{1}{2}$ | D00、D01、D03 | [D20](D20-uncertainty.md) | ✓ |
-| D21 | 能量表象与能级展开：$Z=\sum_n e^{-\beta E_n}$，热核 $\sum_n e^{-\beta E_n}\psi_n(q_f)\psi_n^{*}(q_i)$ | D02、D05、D07、D15、D18 | [D21](D21-energy-basis.md) | ✓ |
+| D02 | 核空间谱定理（Gelfand–Maurin，引用卡）：给出广义本征矢与完备性，并把 D01 的 $E$ 写成外积密度 | D00、D01 | [D02](D02-gelfand-maurin.md) | ✓ |
+| D03 | 态与测量：Born 规则 $p(B)=\langle\psi\lvert E(B)\lvert\psi\rangle$ | D00、D01、D02 | [D03](D03-born-rule.md) | ✓ |
+| D04 | 位置算子与位置表象：本征方程、完备性、谱分解、$\delta$ 归一 + 一次尺度选择 + 波函数 | D00、D01、D02、D03 | [D04](D04-position-eigen-equation.md) | ✓ |
+| D05 | 函数演算与位置表象下的积分核：两种定义 + 一致性定理 + 谱映射定理；核 $K_A$ 与对角、乘积判据 | D00、D01、D02、D04 | [D05](D05-functional-calculus-and-kernel.md) | ✓ |
+| D06 | 动量算子、平移算子与 Stone 定理：$K_p=-i\delta'$ 与 $\hat p=-i\partial_q$；Stone 定理（引用）；$T(a)=e^{-ia\hat p}$ 的作用、非对角核与共轭；动量基 $\langle q\lvert p\rangle=e^{ipq}$、完备性与傅里叶对偶 | D00、D01、D02、D04、D05 | [D06](D06-momentum-translation-stone.md) | ✓ |
+| D07 | 指数映射与 BCH 三条闭式：$e^{tA}$ 四条运算律 + 共轭穿透律；$\mathrm{ad}_A$ 与 Hadamard 引理；两项截断、交换相位与三条 BCH 闭式 | D05 | [D07](D07-exponential-map-and-bch.md) | ✓ |
+| D08 | 迹：$\mathrm{Tr}\,\hat A=\int dq\,\langle q\lvert\hat A\lvert q\rangle$（基无关） | D01、D02、D04 | [D08](D08-trace.md) | ✓ |
+| D09 | $[\hat p,f(\hat q)]=-if'(\hat q)$ | D00、D05、D06 | [D09](D09-commutator-p-fq.md) | ✓ |
+| D10 | Weyl 相位：$e^{ia\hat p}e^{ib\hat q}=e^{iab}e^{ib\hat q}e^{ia\hat p}$ | D00、D05、D07 | [D10](D10-weyl-phase.md) | ✓ |
+| D11 | Stone–von Neumann（引用卡） | D10、外部定理 | [D11](D11-stone-von-neumann.md) | ✓ |
+| D12 | Hamiltonian 与时间演化：$\hat H=\frac{\hat p^{2}}{2m}+V(\hat q)$ | D00、D05、D06 | [D12](D12-hamiltonian.md) | ✓ |
+| D13 | 路径积分表示：$\langle q_f\lvert e^{-\beta H}\lvert q_i\rangle=\int\mathcal{D}q\,e^{-S_E}$ | D00、D02、D05、D06、D12（默认 D01） | [D13](D13-path-integral-representation.md) | ✓ |
+| D14 | 迹即闭合路径：$\mathrm{Tr}\,e^{-\beta H}=\oint\mathcal{D}q\,e^{-S_E}$ | D02、D08、D13（默认 D01） | [D14](D14-trace-is-loop.md) | ✓ |
+| D15 | 密度矩阵与配分函数：$\rho=e^{-\beta H}/Z$、$Z=\mathrm{Tr}\,e^{-\beta H}$ | D08、D12、D14 | [D15](D15-density-matrix.md) | ✓ |
+| D16 | 温度 = 周期的倒数：$\beta=1/T$（虚时间圆周长） | D13、D14、D15 | [D16](D16-temperature-period.md) | ✓ |
+| D17 | 不确定关系 $\Delta q\,\Delta p\ge\frac{1}{2}$ | D00、D01、D03 | [D17](D17-uncertainty.md) | ✓ |
+| D18 | 能量表象与能级展开：$Z=\sum_n e^{-\beta E_n}$，热核 $\sum_n e^{-\beta E_n}\psi_n(q_f)\psi_n^{*}(q_i)$ | D02、D05、D08、D12、D15 | [D18](D18-energy-basis.md) | ✓ |
 
 **状态含义**：✓ 已逐行核对；○ 草稿；✗ 已废弃（并在"全文"列写明去哪找）。
 
@@ -91,26 +90,24 @@
 | 1 | D01 谱定理 | D00 |
 | 2 | D02 核空间谱定理 | D00、D01 |
 | 3 | D03 Born 规则 | D00、D01、D02 |
-| 4 | D04 位置算子与位置表象、D20 不确定关系 | D00、D01、D02、D03 |
-| 5 | D05 函数演算与积分核、D07 迹 | D00、D01、D02、D04 |
-| 6 | D06 指数映射与 BCH、D08 对易子公式、D15 Hamiltonian | D00、D05 |
-| 7 | D09 Weyl 相位、D11 平移 | D00、D02、D04、D06 |
-| 8 | D10 Stone–von Neumann、D12 平面波 | D00、D02、D04、D09、D11 |
-| 9 | D13 动量完备性 | D02、D04、D12 |
-| 10 | D14 动量表示、D16 路径积分 | D00、D01、D02、D05、D12、D13、D15 |
-| 11 | D17 迹即闭合路径 | D01、D02、D07、D16 |
-| 12 | D18 密度矩阵 | D07、D15、D17 |
-| 13 | D19 温度即周期、D21 能量表象 | D02、D05、D07、D15、D16、D17、D18 |
+| 4 | D04 位置算子与位置表象 | D00、D01、D02、D03 |
+| 5 | D05 函数演算与积分核 | D00、D01、D02、D04 |
+| 6 | D06 动量与平移与 Stone、D07 指数映射与 BCH、D08 迹 | D00、D01、D02、D04、D05 |
+| 7 | D09 对易子公式、D10 Weyl 相位、D12 Hamiltonian、D17 不确定关系 | D00、D03、D05、D06、D07 |
+| 8 | D11 Stone–von Neumann、D13 路径积分 | D01、D02、D06、D10、D12 |
+| 9 | D14 迹即闭合路径 | D02、D08、D13 |
+| 10 | D15 密度矩阵 | D08、D12、D14 |
+| 11 | D16 温度即周期、D18 能量表象 | D02、D05、D08、D12、D13、D14、D15 |
 
 **这张表的用法**：只要每一行的"输入"列里出现的编号都**小于**本行编号，全表就自洽。**加卡片之前先查这一列**，否则就要重排。
 
 **三条主干**：
 
-- **代数主干**：D06 → D09（从指数映射与 BCH 到 Weyl 相位）；
-- **表象主干**：D11 → D12 → D14（从平移、平面波到 $\hat p=-i\partial_q$）；
-- **统计主干**：D05、D12 → D16 → D17（从乘积核与平面波到路径积分到取迹）。
+- **代数主干**：D07 → D10 → D11（从指数映射与 BCH 到 Weyl 相位到表示唯一性）；
+- **表象主干**：D06 → D13 → D14（从动量、平移、平面波与完备性到路径积分到取迹）；
+- **统计主干**：D05、D06 → D13 → D14 → D15 → D16（从乘积核与平面波到路径积分、取迹、配分函数、虚时间周期）。
 
-**D01、D02、D10 是地基**：三张引用卡，不证但被多处默认使用（见上表下方说明）。
+**D01、D02、D11 是地基**：三张引用卡，不证但被多处默认使用。**D06 另含一条外部输入**（Stone 定理）。
 
 ---
 

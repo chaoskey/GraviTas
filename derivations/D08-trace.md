@@ -1,8 +1,8 @@
-# D07 · 迹：$\mathrm{Tr}\,\hat A=\int dq\,\langle q\lvert\hat A\lvert q\rangle$
+# D08 · 迹：$\mathrm{Tr}\,\hat A=\int dq\,\langle q\lvert\hat A\lvert q\rangle$
 
-> 建档 2026-11-08 · 上游：[D01](D01-spectral-theorem.md)（完备性）、[D02](D02-gelfand-maurin.md)、[D04](D04-position-eigen-equation.md)（位置基、$\delta$ 归一化）
-> 下游：[D17](D17-trace-is-loop.md)、[D18](D18-density-matrix.md)、[D21](D21-energy-basis.md)
-> 本卡补的是"迹"这个对象的定义与基无关性——[D17](D17-trace-is-loop.md) 一直在用它，却没人交代过。
+> 建档 2026-11-08 · 上游：[D01](D01-spectral-theorem.md)、[D02](D02-gelfand-maurin.md)、[D04](D04-position-eigen-equation.md)
+> 下游：[D14](D14-trace-is-loop.md)、[D15](D15-density-matrix.md)、[D18](D18-energy-basis.md)
+> 本卡补的是"迹"这个对象的定义与基无关性——[D14](D14-trace-is-loop.md) 一直在用它，却没人交代过。
 
 ---
 
