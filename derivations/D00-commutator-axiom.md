@@ -32,14 +32,23 @@ $$
 1. **点谱**：存在本征向量的 $\lambda$。**可以离散**（如谐振子的 $\hat H$），**也可以稠密**——"离散"不是它的定义；
 2. **连续谱**：不是本征值、但仍在谱里的 $\lambda$——此时 $\lambda\mathbb{1}-\hat A$ 是**单射**（解唯一）、**像稠密**（任何 $\chi$ 都可用像中的元素逼近，近似解总有），但**像不闭**（近似的极限可能掉出像集，精确解不保证有）。于是逆算子存在却**无界**：$\chi$ 变一点，$\phi$ 可以变无穷多，一扰动解就跳出去。例：$\hat A=\hat q$ 时 $(\lambda-\hat q)\psi=\chi$ 给出 $\psi=\chi/(\lambda-q)$，在 $q=\lambda$ 附近被任意放大。
 
-**自伴算子**：等于自己共轭转置的算子，
+**伴随算子**：设 $\hat A$ 是希尔伯特空间 $\mathcal{H}$ 上的算子，定义域 $D(\hat A)$ 在 $\mathcal{H}$ 中稠密。对 $\phi\in\mathcal{H}$，若存在 $\eta\in\mathcal{H}$ 使
 
 $$
-\hat A^{\dagger}=\hat A
+\langle\phi\lvert\hat A\psi\rangle=\langle\eta\lvert\psi\rangle,\qquad \forall\psi\in D(\hat A),
 $$
 
-- **有界时**（含有限维）：厄米 = 自伴；
-- **无界时**：除了上面的 $\hat A^{\dagger}=\hat A$，还要 $\hat A$ 与 $\hat A^{\dagger}$ 的**定义域**相等；
+就记 $\hat A^{\dagger}\phi\equiv\eta$；满足这一条的 $\phi$ 全体构成 $D(\hat A^{\dagger})$。稠密性保证 $\eta$ 唯一（若 $\eta'$ 也行，则 $\eta-\eta'$ 与整个 $D(\hat A)$ 正交，只能为零），故 $\hat A^{\dagger}$ 良定义且线性。**一句话：伴随就是让算子在内积里换边的那个算子。**
+
+**自伴算子**：伴随等于它自己——不但作用相同，**定义域也必须相同**：
+
+$$
+\hat A^{\dagger}=\hat A,\qquad D(\hat A^{\dagger})=D(\hat A)
+$$
+
+- **有界时**（含有限维）：定义域自动是全空间，只需 $\hat A^{\dagger}=\hat A$，此时称 $\hat A$ **厄米**；
+- **矩阵特例**：取正交归一基，$\hat A$ 的矩阵记作 $A$，则 $\hat A^{\dagger}$ 的矩阵是**复共轭转置** $\overline{A^{\mathrm{T}}}$，这也是厄米转置这个名称的来历；实矩阵时它退化为转置，于是自伴 $\iff$ 实对称。基不正交归一时，矩阵的共轭转置并不等于伴随；
+- **无界时**：只验证 $\langle\phi\lvert\hat A\psi\rangle=\langle\hat A\phi\lvert\psi\rangle$（即 $\hat A\subseteq\hat A^{\dagger}$）只得到**对称算子**；自伴还要求定义域相等，两者在无界情形确实不同；
 - **自伴算子的谱落在实轴上**。
 
 > 最后一条与"剩余谱为空"都是**标准谱论事实**——与本卡同源的外部数学，不依赖网格中任何卡片。
