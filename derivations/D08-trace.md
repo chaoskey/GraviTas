@@ -22,7 +22,7 @@ $$
 
 **它在讲什么**：迹是"对角元之和"，而且**与选哪组基无关**——这个"无关"不是假设，是下面两行证明的结论。
 
-**说明**：动量基下的写法 $\int\frac{dp}{2\pi}\langle p\lvert\hat A\lvert p\rangle$ 也是对的，但那要用动量基的完备性（属下游）；本卡不需要它。
+**说明**：动量基下的写法 $\int\frac{dp}{2\pi}\langle p\lvert\hat A\lvert p\rangle$ 也是对的，但那要用动量基的完备性（[D06](D06-momentum-translation-stone.md) §4.3 已给出）；本卡不需要它。
 
 ---
 
