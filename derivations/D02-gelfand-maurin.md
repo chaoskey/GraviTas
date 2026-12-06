@@ -15,7 +15,7 @@
 
 谱定理说得清楚：自伴算子给一族**投影** $E(B)$。这在标准 Hilbert 空间 $\mathcal{H}$ 里是完备的（冯·诺依曼谱测度理论）。
 
-但物理上天天写的 $\lvert q\rangle$——一个**矢**——**不在 $\mathcal{H}$ 里**：连续谱时 $E(\{q\})=\mathbb{0}$（[D01](D01-spectral-theorem.md) §3），所以**没有**平方可积的 $\psi$ 满足 $\hat q\psi=q\psi$。
+但物理上天天写的 $\lvert q\rangle$——一个**矢**——**不在 $\mathcal{H}$ 里**：连续谱时 $E(\{q\})=\mathbb{0}$（[D01](D01-spectral-theorem.md) §3 的谱即支撑，配合 [D00](D00-commutator-axiom.md) §0 的谱分类），所以**没有**平方可积的 $\psi$ 满足 $\hat q\psi=q\psi$。
 
 **为什么不能从 D01 直接推出。** D01 给的是**抽象**的投影值测度 $E$；它不保证 $E$ 有密度 $\lvert F_\lambda\rangle\langle F_\lambda\rvert$，更不保证有本征矢——连续谱时 $\mathcal{H}$ 里根本没有。**这两样都要另外的定理，不是换积分符号能换出来的。**
 
@@ -194,10 +194,10 @@ $$
 
 $$
 \langle g(\hat A)\psi\lvert\lambda,k\rangle=g(\lambda)\,\langle\psi\lvert\lambda,k\rangle,
-\qquad \forall\psi\in\Phi,\ \ g\in C_c^{\infty}(\mathbb{R};\mathbb{R})\tag{8}
+\qquad \forall\psi\in\Phi,\ \ g\in C_c^{\infty}(\mathbb{R};\mathbb{R}),\qquad g(\hat A)\Phi\subseteq\Phi\tag{8}
 $$
 
-**（8）是光滑函数演算与广义本征态的相容性条件。** （3）只对**多项式** $p(\hat A)$ 归纳给出同样的式子；推广到一般光滑 $g$ 要另作声明。**它对 $\hat A=\hat q,\hat p$ 配 $\Phi=\mathcal{S}(\mathbb{R})$ 可以直接验算**：$g(\hat q)$ 是乘以 $g(q)$，$g(\hat p)$ 是卷积，两者都保 $\mathcal{S}$，（8）逐点成立。**一般 $\hat A$ 上没有这条**，所以 §4.4 的推导**以（8）单独成立为前提**——这是本卡在定理条件之外唯一多要的东西。
+**（8）是一条复合声明**：前面的等式是相容性，末尾的 $g(\hat A)\Phi\subseteq\Phi$ 是**不变性**——§4.4 里“$g_n(\hat A)\phi$ 留在 $\Phi$ 里”要的正是后者，等式本身给不出它。（3）只对**多项式** $p(\hat A)$ 归纳给出同样的式子；推广到一般光滑 $g$ 要另作声明。**它对 $\hat A=\hat q,\hat p$ 配 $\Phi=\mathcal{S}(\mathbb{R})$ 可以直接验算**：$g(\hat q)$ 是乘以 $g(q)$，$g(\hat p)$ 是卷积，两者都保 $\mathcal{S}$，（8）逐点成立。**一般 $\hat A$ 上没有这条**，所以 §4.4 的推导**以（8）单独成立为前提**——这是本卡在定理条件之外唯一多要的东西。
 
 ### 4.4 推导：用一列好函数逼近
 

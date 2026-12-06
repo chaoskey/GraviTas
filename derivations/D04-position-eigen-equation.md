@@ -150,7 +150,7 @@ $$
 =\int_{\mathbb{R}}\langle q'\lvert q\rangle\,\phi(q)\;dq
 $$
 
-右边是把（10）当作**恒等算子在 $q$ 表象下的核**来读：$\langle q'\lvert q\rangle$ 就是那个核 $K_{\mathbb{1}}(q',q)$。它与 $\delta$ 的定义式
+右边是把（10）当作**恒等算子在 $q$ 表象下的对角核**来读（核的记号与一般理论属下游），$\langle q'\lvert q\rangle$ 就是它的对角元。它与 $\delta$ 的定义式
 
 $$
 \phi(q')=\int_{\mathbb{R}}\phi(q)\,\delta(q'-q)\;dq
@@ -231,8 +231,8 @@ $$
 ## 7. 边界
 
 1. **"无简并"是写成单矢外积的前提。** 一维无自旋粒子的位置本征值重数为 $1$；三维或带自旋时重数 $>1$，$dE$ 的密度要写成 [D02](D02-gelfand-maurin.md) 的 $\sum_k\lvert q,k\rangle\langle q,k\rvert$。
-2. **"连续谱、绝对连续"是写成 $dq$ 积分的前提。** 纯点谱（如晶格、谐振子）时积分退成求和，$\delta(q-q')$ 退成 $\delta_{nn'}$。
-3. **弯曲空间 $d\mu(q)$ 不必取 $dq$。** 平直空间才用 Lebesgue；黎曼流形上自然的体积测度带 $\sqrt{g}$，此时若仍按该测度完备展开，$\lvert q\rangle$ 的尺度与 $\delta$ 归一都要带 $\sqrt{g}$ 因子。
+2. **"连续谱、绝对连续"是写成 $dq$ 积分的前提。** 纯点谱（如晶格模型）时积分退成求和，$\delta(q-q')$ 退成 $\delta_{nn'}$。
+3. **弯曲空间 $d\mu(q)$ 不必取 $dq$。** 平直空间才用 Lebesgue；黎曼流形上自然的体积测度带 $\sqrt{g}$，此时若仍按该测度完备展开，对角核变成 $\delta(q-q')/\rho(q)$（$\rho$ 为该测度的密度），$\lvert q\rangle$ 的尺度随之缩放。
 4. **不能倒果为因。** $\lvert q\rangle\in\Phi^{\times}$ 是站在 [D02](D02-gelfand-maurin.md) 肩上的对象；方向只能是 D01+D02 → 本卡，不能用 $\lvert q\rangle$ 的形式演算去"证明"谱定理。
 5. **本卡只定了测度权重（$w=1$），$\delta$ 是它的对偶表现。** 换一个 $\rho$，$\delta$ 就变成 $\delta/\rho$——所以（11）不是独立公理。
 6. **本卡不展开 $f(\hat q)$ 的一般理论。** （9）只是一次代入；$f(\hat A)$ 的两种定义、一致性、谱映射与范数公式属下游。

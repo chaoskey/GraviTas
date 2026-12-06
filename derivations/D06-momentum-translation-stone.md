@@ -2,7 +2,7 @@
 
 > 建档 2026-12-03 · 类型：推导卡 + 引用卡（Stone 定理是外部数学，本卡只引用、不证明）
 > 上游：[D00](D00-commutator-axiom.md)、[D01](D01-spectral-theorem.md)、[D02](D02-gelfand-maurin.md)、[D04](D04-position-eigen-equation.md)、[D05](D05-functional-calculus-and-kernel.md)
-> 下游：[D10](D10-weyl-phase.md)、[D12](D12-hamiltonian.md)、[D13](D13-path-integral-representation.md)、[D18](D18-energy-basis.md)
+> 下游：[D07](D07-exponential-map-and-bch.md)、[D09](D09-commutator-p-fq.md)、[D10](D10-weyl-phase.md)、[D12](D12-hamiltonian.md)、[D13](D13-path-integral-representation.md)
 > 本卡把"动量算子"从一个记号变成一个完整对象：有核、有微分形式、有本征基、有共轭作用。准则只有一条——**能用上游算出来的就推，推不出来的才引用**。
 
 ---
@@ -33,7 +33,7 @@ $$
 T(a)^{\dagger}\,\hat q\,T(a)=\hat q+a\mathbb{1}
 $$
 
-**(d) 动量基与傅里叶对偶**（本节约定见 §6.4，与 [N005](../notes/N005-operator-foundation-reader.md) §"两套归一化"一致）：
+**(d) 动量基与傅里叶对偶**（本节约定见 §6.4）：
 
 $$
 \langle q\lvert p\rangle=e^{ipq},\qquad \int_{\mathbb{R}}\frac{dp}{2\pi}\,\lvert p\rangle\langle p\rvert=\mathbb{1},\qquad
@@ -86,13 +86,13 @@ $$
 x\cdot\bigl(-i\delta'(x)\bigr)=i\,\delta(x)
 $$
 
-$T$ 的通解是"特解 + 齐次通解"。齐次方程 $x\,G(x)=0$ 在 $\mathcal{S}'$ 中的通解是 $G=C\,\delta$（$C$ 为常数），所以
+$T$ 的通解是"特解 + 齐次通解"。齐次方程 $x\,G(x)=0$ 在 $\mathcal{S}'$ 中的通解是 $G=c\,\delta$（$c$ 为常数）；回到二元核，系数可以依赖另一个变量 $q''$，所以
 
 $$
-T(x)=-i\,\delta'(x)+C\,\delta(x)
+K_p(q',q'')=-i\,\delta'(q'-q'')+C(q'')\,\delta(q'-q'')
 $$
 
-**$C$ 由自伴性定。** $\hat p$ 自伴要求核对角共轭对称 $K_p(q',q'')=\overline{K_p(q'',q')}$；因 $\delta'$ 是奇分布而 $\delta$ 是偶分布，这一条只逼出 $C$ 为实数。剩下的实数自由度是**动量零点的选择**：$\hat p\to\hat p+C\mathbb{1}$ 不改变 $[\hat q,\hat p]=i$，只让平移算符多一个常数相位。约定平移不带额外相位，即取 $C=0$。于是
+**$C(q'')$ 由自伴性定。** $\hat p$ 自伴要求核对角共轭对称 $K_p(q',q'')=\overline{K_p(q'',q')}$；$\delta'$ 奇、$\delta$ 偶，这一条只逼出 $C(q'')$ 取**实值**。剩下的实函数自由度有两层含义：**常数部分**是动量零点的平移（$\hat p\to\hat p+c\mathbb{1}$ 不改变 $[\hat q,\hat p]=i$，只让平移算符多一个相位 $e^{-iac}$）；**依赖 $q$ 的部分**等价于一次**局域相位规范变换**——取 $\chi'=-C$，则 $e^{i\chi(\hat q)}\bigl(-i\partial_q+C\bigr)e^{-i\chi(\hat q)}=-i\partial_q$，概率密度与所有测量都不变。规范固定即取 $C\equiv0$（同时约定平移不附赠常数相位）。于是
 
 $$
 \boxed{K_p(q',q'')=-i\,\delta'(q'-q'')}
@@ -147,7 +147,7 @@ $$
 -ia\hat p=-ia\Bigl(-i\frac{d}{dq}\Bigr)=-a\frac{d}{dq}
 $$
 
-由 [D05](D05-functional-calculus-and-kernel.md) §1.1 的幂级数定义，
+由 [D05](D05-functional-calculus-and-kernel.md) §1.1 的幂级数定义（$\psi$ 须在 $q$ 附近解析、级数收敛；一般 $\psi\in\mathcal{S}(\mathbb{R})$ 时按傅里叶乘子读，结果相同），
 
 $$
 (T(a)\psi)(q)=e^{-a\frac{d}{dq}}\psi(q)=\sum_{n=0}^{\infty}\frac{(-a)^{n}}{n!}\,\psi^{(n)}(q)
@@ -219,7 +219,7 @@ $$
 
 ### 4.2 定常数
 
-取动量谱上的标量测度为平直勒贝格测度 $d\mu(p)=dp$（[D04](D04-position-eigen-equation.md) §2 的同款尺度选择）。“动量基正交归一”在**常用归一化**下写成
+取动量谱上的谱测度为 $d\mu(p)=\frac{dp}{2\pi}$——$\lvert p\rangle$ 按 $2\pi\delta$ 归一，谱测度自带这个 $1/(2\pi)$（[D04](D04-position-eigen-equation.md) §1 的 $dE=\lvert p\rangle\langle p\rvert\,d\mu$ 遂给出 $\int\frac{dp}{2\pi}\lvert p\rangle\langle p\rvert=\mathbb{1}$）。“动量基正交归一”在**常用归一化**下写成
 
 $$
 \langle p'\lvert p\rangle=2\pi\,\delta(p'-p)
@@ -289,7 +289,7 @@ $$
 1. **Stone 是引用，不是证明。** 本卡给出它的陈述与用法，不给证明；与 [D01](D01-spectral-theorem.md)、[D02](D02-gelfand-maurin.md) 一样，属"外部输入"。
 2. **$\delta'$ 是分布。** $K_p$ 只能在 $\mathcal{S}'(\mathbb{R}^{2})$ 内理解；把它写成函数、或对 $\psi$ 不加可微要求，这一步就无效。
 3. **平移的方向约定。** 取 $T(a)=e^{-ia\hat p}$ 得 $\psi(q-a)$（波包右移）；若改取 $e^{+ia\hat p}$，则左移。“向右”是约定，不是物理。
-4. **两套归一化，别混用。** 本卡用**常用**约定：$\langle q\lvert p\rangle=e^{ipq}$、$\langle p\lvert p'\rangle=2\pi\delta(p-p')$、测度 $\frac{dp}{2\pi}$；它与 [N005](../notes/N005-operator-foundation-reader.md) §"两套归一化"一栏、以及下游各卡一致。另一套**对称**约定把 $2\pi$ 摊平：
+4. **两套归一化，别混用。** 本卡用**常用**约定：$\langle q\lvert p\rangle=e^{ipq}$、$\langle p\lvert p'\rangle=2\pi\delta(p-p')$、测度 $\frac{dp}{2\pi}$；它与下游各卡一致。另一套**对称**约定把 $2\pi$ 摊平：
 
 | | 常用（本卡） | 对称 |
 |---|---|---|
@@ -297,6 +297,7 @@ $$
 | $\langle p\lvert p'\rangle$ | $2\pi\delta(p-p')$ | $\delta(p-p')$ |
 | 完备性 | $\int\frac{dp}{2\pi}$ | $\int dp$ |
 | $\tilde\psi(p)$ | $\int dq\,e^{-ipq}\psi(q)$ | $\frac{1}{\sqrt{2\pi}}\int dq\,e^{-ipq}\psi(q)$ |
+| $\psi(q)$ | $\int\frac{dp}{2\pi}\,e^{ipq}\tilde\psi(p)$ | $\frac{1}{\sqrt{2\pi}}\int dp\,e^{ipq}\tilde\psi(p)$ |
 
 两套只差 $\sqrt{2\pi}$ 的分配方式，物理完全相同；但**同一张卡里不能混**，否则内积会少一个 $\sqrt{2\pi}$ 而量纲上查不出来。
 5. **$C=0$ 是零点约定。** 一般的实 $C$ 等于把动量零点平移 $C$（$\hat p\to\hat p+C\mathbb{1}$），它不改变任何对易关系，只给平移算符添一个常数相位 $e^{-iaC}$。取零等价于要求"平移距离就是 $a$，不附赠相位"。

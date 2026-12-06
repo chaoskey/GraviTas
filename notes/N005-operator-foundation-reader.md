@@ -259,8 +259,8 @@ $$
 | 已证（一条） | 同态 $(fg)(\hat A)=f(\hat A)g(\hat A)$——就是函数版乘法律 |
 | 定义直接给（一条） | $[f(\hat A),\hat A]=0$ |
 | 由谱映射读出（两条） | $f(\hat A)$ 自伴 $\iff$ $f$ 实值；$f(\hat A)$ 酉 $\iff$ $\lvert f\rvert=1$ |
-| 本卡要证（一条） | 谱映射 $\sigma(f(\hat A))=f(\sigma(\hat A))$ |
-| 引用 [D01](../derivations/D01-spectral-theorem.md)（一条） | 范数 $\lVert f(\hat A)\rVert=\sup\lvert f\rvert$ |
+| 本卡要证（一条） | 谱映射 $\sigma(f(\hat A))=\overline{f(\sigma(\hat A))}$（$f$ 连续） |
+| 引用 [D01](../derivations/D01-spectral-theorem.md)（一条） | 范数 $\lVert f(\hat A)\rVert=\sup\lvert f\rvert$（$f$ 连续；一般 Borel 函数用本质 sup） |
 
 **前提是 $\hat A$ 自伴**。非自伴没有谱定理，只有 Dunford 演算——**这就是量子力学要求可观测量自伴的数学理由**。
 
@@ -380,7 +380,7 @@ $$
 e^{A}e^{B}=e^{c}\,e^{B}e^{A}
 $$
 
-**它只定比值**：两式相除恒得 $e^{c}$，对 $\lambda$ 参数族全部成立，**定不出** $c/2$。
+**它只定比值**：两式相除恒得 $e^{c}$，对 $\lambda$ 参数族全部成立，**定不出** $c/2$；另外只有 $A,B$ 自伴时 $c$ 才纯虚（取伴随得 $c=-\bar c$），$e^{c}$ 才是相位。
 
 **第五步：加上对 $t$ 求导，才锁死 $c/2$**（§5.2）。
 

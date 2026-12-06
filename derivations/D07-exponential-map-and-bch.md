@@ -1,7 +1,7 @@
 # D07 · 指数映射与 BCH 三条闭式
 
 > 建档 2026-11-26 · 类型：**定义 + 定理**——四组命题共用一套符号：单参数指数族 $e^{tA}$、伴随作用 $\mathrm{ad}_A$、中心对易子 $c\mathbb{1}$
-> 上游：[D05](D05-functional-calculus-and-kernel.md)
+> 上游：[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)
 > 下游：[D10](D10-weyl-phase.md)
 
 ---
@@ -222,6 +222,8 @@ $$
 
 【证毕】互换 $A,B$ 时因 $[B,A]=-c\mathbb{1}$，得 $e^{B}e^{A}=e^{-c}e^{A}e^{B}$。
 
+**$c$ 是什么数？** 若 $A,B$ 都自伴，对 $[A,B]=c\mathbb{1}$ 两边取伴随：左端 $([A,B])^{\dagger}=[B,A]=-c\mathbb{1}$，右端 $(c\mathbb{1})^{\dagger}=\bar c\,\mathbb{1}$，故 $c=-\bar c$，即 $c$ **纯虚**。于是 $\lvert e^{c}\rvert=1$，(17) 里的因子确实是**相位**。有一方不自伴时没有这条结论——$[a,a^{\dagger}]=\mathbb{1}$ 给出 $c=1$，此时 (17) 只说"常数因子"。
+
 ### 4.2 它只定比值，定不出半角
 
 (17) 只给出**比值** $e^{A}e^{B}/e^{B}e^{A}=e^{c}$。考察带任意 $\lambda\in\mathbb{C}$ 的族
@@ -251,6 +253,8 @@ $$
 **几何图像**：第三条说明"把 $A$ 的一半放在 $e^{B}$ 两侧"正好落回 $e^{A+B}$——所以 $e^{A+B}$ 是正反两个次序的**对称中点**；第一、二条说两个次序相对中点各偏半步（$e^{\pm c/2}$），彼此相差 $e^{c}$，恰是 (17)。
 
 **记住分工**：$c/2$ 属于"单一次序相对中点"，$c$ 属于"两个次序之间"。
+
+**为什么叫"闭式"**：一般情形 BCH 给的是 $\log\bigl(e^{A}e^{B}\bigr)=A+B+\frac{1}{2}[A,B]+\frac{1}{12}\bigl[A,[A,B]\bigr]-\frac{1}{12}\bigl[B,[A,B]\bigr]+\cdots$ 这条无穷级数；对易子成为中心标量后，两阶以上的修正全部为零，对数退成 $A+B+\frac{c}{2}\mathbb{1}$，这才叫闭式。
 
 ### 5.2 五步证明
 
@@ -313,6 +317,7 @@ $$
 | $A=i\alpha\hat X$（$\hat X$ 自伴，$\alpha\in\mathbb{R}$） | 由 [D05](D05-functional-calculus-and-kernel.md) §2.3 酉判据，$e^{A}$ 酉，且 $(e^{A})^{-1}=(e^{A})^{\dagger}=e^{-A}$，与 (2) 一致 ✅ |
 | 标量情形 $A=a$、$B=b$ | $c=0$，三式退化为 $e^{a+b}=e^{a}e^{b}$ ✅ |
 | 有限维 | (16) 排除 $c\neq0$，故数值检验必须在无穷维做 ✅ |
+| 与 [D06](D06-momentum-translation-stone.md) §3.3 对账 | 取 $A=ia\hat p$、$B=\hat q$，$[A,B]=a$，故 $c=a$；(14) 给出 $e^{ia\hat p}\hat q\,e^{-ia\hat p}=\hat q+a\mathbb{1}$，与 D06 的 $T(a)^{\dagger}\hat qT(a)$ 一致 ✅ |
 
 ---
 

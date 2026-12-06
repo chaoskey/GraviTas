@@ -1,6 +1,6 @@
 # D10 · Weyl 相位：$e^{ia\hat p}e^{ib\hat q}=e^{iab}e^{ib\hat q}e^{ia\hat p}$
 
-> 建档 2026-11-06 · 上游：[D00](D00-commutator-axiom.md)、[D05](D05-functional-calculus-and-kernel.md)、[D07](D07-exponential-map-and-bch.md)
+> 建档 2026-11-06 · 上游：[D00](D00-commutator-axiom.md)、[D05](D05-functional-calculus-and-kernel.md)、[D07](D07-exponential-map-and-bch.md)；[D06](D06-momentum-translation-stone.md)（旁证：平面波与归一化换算）
 > 下游：[D11](D11-stone-von-neumann.md)
 > 原为 [N004 §5](../notes/N004-hadamard-lemma.md) 尾部，2026-11-06 移入网格。
 

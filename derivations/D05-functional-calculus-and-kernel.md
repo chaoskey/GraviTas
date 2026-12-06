@@ -128,10 +128,12 @@ $$
 **命题**：$f$ 连续时，
 
 $$
-\sigma\bigl(f(\hat A)\bigr)=f\bigl(\sigma(\hat A)\bigr)\tag{4}
+\sigma\bigl(f(\hat A)\bigr)=\overline{f\bigl(\sigma(\hat A)\bigr)}\tag{4}
 $$
 
-**包含"$\subseteq$"**：设 $\lambda_0\notin f(\sigma(\hat A))$，则 $g(\lambda)\equiv1/\bigl(f(\lambda)-\lambda_0\bigr)$ 在 $\sigma(\hat A)$ 上有界（连续函数在紧集上），由 §1.2 与 [D01](D01-spectral-theorem.md) §1 的范数公式，$g(\hat A)$ 有界，且
+（$\sigma(\hat A)$ 有界时右端的闭包可去；无界时不可省——取 $f=\arctan$、$\hat A=\hat q$，$f(\sigma(\hat A))=\bigl(-\frac{\pi}{2},\frac{\pi}{2}\bigr)$，而 $\sigma(f(\hat A))$ 含两个端点。）
+
+**包含"$\subseteq$"**：设 $\lambda_0\notin\overline{f(\sigma(\hat A))}$，则 $\lambda_0$ 到谱像有正距离 $\delta>0$，$g(\lambda)\equiv1/\bigl(f(\lambda)-\lambda_0\bigr)$ 在 $\sigma(\hat A)$ 上满足 $\lvert g\rvert\le1/\delta$，由 §1.2 与 [D01](D01-spectral-theorem.md) §1 的范数公式，$g(\hat A)$ 有界，且
 
 $$
 g(\hat A)\,\bigl(f(\hat A)-\lambda_0\mathbb{1}\bigr)=\mathbb{1}
@@ -139,7 +141,7 @@ $$
 
 故 $\lambda_0\mathbb{1}-f(\hat A)$ 有有界逆，$\lambda_0\notin\sigma(f(\hat A))$。
 
-**包含"$\supseteq$"**：设 $\lambda_0=f(\lambda_1)$，$\lambda_1\in\sigma(\hat A)$。取一列 $\lambda_n\to\lambda_1$，则 $f(\lambda_n)\to\lambda_0$；若 $\lambda_0$ 在预解集中，用连续性可把 $\bigl(f(\hat A)-\lambda_0\bigr)^{-1}$ 搬到 $\bigl(\hat A-\lambda_1\bigr)^{-1}$ 上，与 $\lambda_1\in\sigma(\hat A)$ 矛盾。**证毕。**
+**包含"$\supseteq$"**：设 $\lambda_0\in\overline{f(\sigma(\hat A))}$。对每个 $\varepsilon>0$，开集 $U_\varepsilon=f^{-1}\bigl(\{\mu:\lvert\mu-\lambda_0\rvert<\varepsilon\}\bigr)$ 与 $\sigma(\hat A)$ 相交非空，由 [D01](D01-spectral-theorem.md) 的“谱即支撑”得 $E(U_\varepsilon)\neq\mathbb{0}$。在 $U_\varepsilon$ 上 $\lvert f-\lambda_0\rvert<\varepsilon$，故 $\bigl\lVert\bigl(f(\hat A)-\lambda_0\mathbb{1}\bigr)E(U_\varepsilon)\bigr\rVert\le\varepsilon$；取单位矢 $\phi\in E(U_\varepsilon)\mathcal{H}$，得 $\lVert(f(\hat A)-\lambda_0)\phi\rVert\le\varepsilon$。若 $\lambda_0$ 在预解集中，则 $\lVert\phi\rVert\le\lVert(f(\hat A)-\lambda_0)^{-1}\rVert\,\varepsilon$，令 $\varepsilon\to0$ 即得矛盾。**证毕。**
 
 ### 2.3 两条判据：由谱映射直接读出
 
@@ -332,7 +334,7 @@ $$
 7. **离散谱与多分量**：纯点谱时 $\delta(q-q')\to\delta_{nn'}$、积分变求和；有内部自由度时 $\langle q,i\lvert q',j\rangle=\delta_{ij}\delta(q-q')$。
 8. **连续谱时 (6) 与 (12) 是分布等式**，要在分布意义下读；收敛性取决于算子的性质（两者有界时无问题）。
 9. **不能反过来用**：核对角不意味着算子是 $\hat q$ 的函数（同一表象下不会，换表象时要注意）。
-10. **动量基那一侧**属下游：核的定义对任何连续基都成立，但换到 $p$ 基要用 $\langle q\lvert p\rangle=e^{ipq}$。
+10. **动量基那一侧**属下游：核的定义对任何连续基都成立，换到 $p$ 基时平面波的归一化要另定（属下游）。
 
 ---
 
