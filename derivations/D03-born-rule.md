@@ -35,7 +35,7 @@ $$
 p(B)=\langle\psi\lvert E(B)\lvert\psi\rangle\tag{3}
 $$
 
-**这就是 [D01](D01-spectral-theorem.md) 里那个标量谱测度 $\mu_\psi(B)=\langle\psi\lvert E(B)\lvert\psi\rangle$。** 在 D01 中它只是为书写函数演算定义域而引入的**数学记号**；直到这里它才拿到物理含义——**它是测量读数的概率分布**。
+**这就是 [D01](D01-spectral-theorem.md) §0 那个标量测度 $\mu_\psi(B)=\langle\psi\lvert E(B)\lvert\psi\rangle$。** 在 D01 中它只是为书写函数演算定义域而引入的**数学记号**；直到这里它才拿到物理含义——**它是测量读数的概率分布**。
 
 **四个对象必须分清**（本卡最容易含糊的地方）：
 

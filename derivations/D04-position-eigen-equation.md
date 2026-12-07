@@ -38,7 +38,7 @@ $$
 
 ## 1. 第一步：Gelfand–Maurin 直接给出本征方程与带 $d\mu$ 的完备性
 
-由 [D00](D00-commutator-axiom.md) §1，一维单粒子的位置可观测量对应自伴算子 $\hat q$，其谱是整条实轴（连续谱），且**谱无简并**（重数指标 $k=1$）。
+按 [D00](D00-commutator-axiom.md) §1 的接口，一维单粒子的位置是可观测量，对应自伴算子 $\hat q$。**本卡再取两条标准模型输入**：$\sigma(\hat q)=\mathbb{R}$（连续谱），谱无简并（重数 $k=1$）——这两条不是 D00 §1 给的，谱定理本身也不告诉你谱是什么。
 
 调用 [D02](D02-gelfand-maurin.md) §2–§3（核空间取 $\Phi=\mathcal{S}(\mathbb{R})$）：对自伴 $\hat A$，存在标量谱测度 $\mu$ 与广义本征矢 $\lvert\lambda\rangle\in\Phi^{\times}$，使
 
@@ -159,7 +159,7 @@ $$
 对**所有** $\phi$ 逐一相同，而分布由它的全部配对唯一确定，故
 
 $$
-\langle q\lvert q'\rangle=K_{\mathbb{1}}(q',q)=\delta(q-q')\tag{11}
+\langle q\lvert q'\rangle=\delta(q-q')\tag{11}
 $$
 
 **两条要看清**：
@@ -232,9 +232,9 @@ $$
 
 1. **"无简并"是写成单矢外积的前提。** 一维无自旋粒子的位置本征值重数为 $1$；三维或带自旋时重数 $>1$，$dE$ 的密度要写成 [D02](D02-gelfand-maurin.md) 的 $\sum_k\lvert q,k\rangle\langle q,k\rvert$。
 2. **"连续谱、绝对连续"是写成 $dq$ 积分的前提。** 纯点谱（如晶格模型）时积分退成求和，$\delta(q-q')$ 退成 $\delta_{nn'}$。
-3. **弯曲空间 $d\mu(q)$ 不必取 $dq$。** 平直空间才用 Lebesgue；黎曼流形上自然的体积测度带 $\sqrt{g}$，此时若仍按该测度完备展开，对角核变成 $\delta(q-q')/\rho(q)$（$\rho$ 为该测度的密度），$\lvert q\rangle$ 的尺度随之缩放。
+3. **弯曲空间 $d\mu(q)$ 不必取 $dq$。** 平直空间才用 Lebesgue；黎曼流形上自然的体积测度带 $\sqrt{g}$，此时若仍按该测度完备展开，对角核变成 $\delta(q-q')/\sigma(q)$，其中 $\sigma\equiv d\mu/dq$（与 §2 的缩放因子 $\rho$ 互为倒数），$\lvert q\rangle$ 的尺度随之缩放。
 4. **不能倒果为因。** $\lvert q\rangle\in\Phi^{\times}$ 是站在 [D02](D02-gelfand-maurin.md) 肩上的对象；方向只能是 D01+D02 → 本卡，不能用 $\lvert q\rangle$ 的形式演算去"证明"谱定理。
-5. **本卡只定了测度权重（$w=1$），$\delta$ 是它的对偶表现。** 换一个 $\rho$，$\delta$ 就变成 $\delta/\rho$——所以（11）不是独立公理。
+5. **本卡只定了标量谱测度取 $d\mu=dq$（即密度 $\sigma\equiv d\mu/dq=1$），$\delta$ 是它的对偶表现。** 换一个密度 $\sigma$，对角核就变成 $\delta/\sigma$——所以（11）不是独立公理。
 6. **本卡不展开 $f(\hat q)$ 的一般理论。** （9）只是一次代入；$f(\hat A)$ 的两种定义、一致性、谱映射与范数公式属下游。
 
 ---

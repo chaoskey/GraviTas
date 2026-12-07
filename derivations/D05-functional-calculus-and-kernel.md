@@ -21,7 +21,7 @@
 
 **它在讲什么**：量子力学里的"算子"有两副面孔——抽象的谱积分，和位置表象里的双变量分布。本卡证明这两副面孔是同一件事，并给出**在位置表象里做算子代数**的两条规则（对角判据、乘积核）。下游所有"插入完备性"的计算，用的都是这两条。
 
-**适用条件**：$\hat A$ 自伴（甲组全部）；$\hat q$ 的本征矢已按 [D04](D04-position-eigen-equation.md) §2 选定 $d\mu=dq$（乙、丙组）。
+**适用条件**：$\hat A$ 自伴（§1.2 起各条；§1.1 的幂级数定义只需级数收敛，与谱定理无关）；$\hat q$ 的本征矢已按 [D04](D04-position-eigen-equation.md) §2 选定 $d\mu=dq$（乙、丙组）。
 
 ---
 
@@ -61,7 +61,7 @@ $$
 
 ### 1.3 本征基展开（谱简单时）
 
-这是 [D04](D04-position-eigen-equation.md) §3 的谱分解在一般简单谱上的写法：
+这是 [D02](D02-gelfand-maurin.md) §2 的广义本征矢展开在位置基上的特例（位置基的谱分解见 [D04](D04-position-eigen-equation.md) §3）：
 
 $$
 f(\hat A)=\int da\;f(a)\,\lvert a\rangle\langle a\rvert\tag{3}
@@ -150,7 +150,7 @@ $$
 | 自伴 | $f(\hat A)$ 自伴 $\iff$ $f$ 在 $\sigma(\hat A)$ 上取实值 |
 | 酉 | $f(\hat A)$ 酉 $\iff$ $\lvert f\rvert=1$ 在 $\sigma(\hat A)$ 上 |
 
-**这两条不是新定理**：代进 (4) 就得到。最有用的推论是：$\hat A$ 自伴 $\Rightarrow$ 对任意实数 $\alpha$，$e^{i\alpha\hat A}$ 是酉算子——**这是一切酉变换的发动机**。
+**这两条不是新定理**：代进 (4)，再用 [D01](D01-spectral-theorem.md) §1 的伴随对应 $f(\hat A)^{\dagger}=\overline{f}(\hat A)$，就得到。最有用的推论是：$\hat A$ 自伴 $\Rightarrow$ 对任意实数 $\alpha$，$e^{i\alpha\hat A}$ 是酉算子——**这是一切酉变换的发动机**。
 
 ---
 
@@ -237,7 +237,7 @@ $$
 \end{aligned}
 $$
 
-**第 3 行两项的来源并不对称**：右项取出 $q''$ 直接用了 [D04](D04-position-eigen-equation.md) §1 的右矢本征方程；左项能取出实数 $q'$，**依赖 $\hat q$ 自伴**（[D00](D00-commutator-axiom.md) §0）——取伴随并用谱值 $q'\in\mathbb{R}$，才得到左矢版本 $\langle q'\lvert\hat q=q'\langle q'\lvert$。这一步不能省。
+**第 3 行两项的来源并不对称**：右项取出 $q''$ 直接用了 [D04](D04-position-eigen-equation.md) §1 的右矢本征方程；左项能取出实数 $q'$，**依赖 $\hat q$ 自伴**（[D00](D00-commutator-axiom.md) §1 的接口）——取伴随并用谱值 $q'\in\mathbb{R}$，才得到左矢版本 $\langle q'\lvert\hat q=q'\langle q'\lvert$。这一步不能省。
 
 记 $T(q',q'')\equiv\langle q'\lvert f(\hat q)\lvert q''\rangle$，(9) 之前的分布方程为
 
@@ -347,4 +347,4 @@ $$
 - [ ] 用对易子论证写出 (9)，并说明为什么不需要 $f$ 解析
 - [ ] 说明为什么对角线上只能放 $\delta$、不能放 $\delta'$
 - [ ] 用一行导出 (12)，并说明它"就是"矩阵乘法
-- [ ] 说明 $[\hat q,f(\hat q)]=0$ 与 $[\hat p,f(\hat q)]=-if'$ 为什么不矛盾
+- [ ] 说明 $[\hat q,f(\hat q)]=0$ 为什么不意味着 $f(\hat q)$ 与所有算子对易（与动量那一侧的对易子属下游）

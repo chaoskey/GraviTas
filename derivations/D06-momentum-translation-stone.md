@@ -92,7 +92,7 @@ $$
 K_p(q',q'')=-i\,\delta'(q'-q'')+C(q'')\,\delta(q'-q'')
 $$
 
-**$C(q'')$ 由自伴性定。** $\hat p$ 自伴要求核对角共轭对称 $K_p(q',q'')=\overline{K_p(q'',q')}$；$\delta'$ 奇、$\delta$ 偶，这一条只逼出 $C(q'')$ 取**实值**。剩下的实函数自由度有两层含义：**常数部分**是动量零点的平移（$\hat p\to\hat p+c\mathbb{1}$ 不改变 $[\hat q,\hat p]=i$，只让平移算符多一个相位 $e^{-iac}$）；**依赖 $q$ 的部分**等价于一次**局域相位规范变换**——取 $\chi'=-C$，则 $e^{i\chi(\hat q)}\bigl(-i\partial_q+C\bigr)e^{-i\chi(\hat q)}=-i\partial_q$，概率密度与所有测量都不变。规范固定即取 $C\equiv0$（同时约定平移不附赠常数相位）。于是
+**$C(q'')$ 由自伴性定。** $\hat p$ 自伴要求核对角共轭对称 $K_p(q',q'')=\overline{K_p(q'',q')}$；$\delta'$ 奇、$\delta$ 偶，这一条只逼出 $C(q'')$ 取**实值**。剩下的实函数自由度有两层含义：**常数部分**是动量零点的平移（$\hat p\to\hat p+c\mathbb{1}$ 不改变 $[\hat q,\hat p]=i$，只让平移算符多一个相位 $e^{-iac}$）；**依赖 $q$ 的部分**等价于一次**局域相位规范变换**——取 $\chi'=-C$，则 $e^{i\chi(\hat q)}\bigl(-i\partial_q\bigr)e^{-i\chi(\hat q)}=-i\partial_q+C$，等价地 $e^{-i\chi(\hat q)}\bigl(-i\partial_q+C\bigr)e^{i\chi(\hat q)}=-i\partial_q$——带 $C$ 的算子与 $-i\partial_q$ 只差一次酉共轭，概率密度与所有测量都不变。规范固定即取 $C\equiv0$（同时约定平移不附赠常数相位）。于是
 
 $$
 \boxed{K_p(q',q'')=-i\,\delta'(q'-q'')}
@@ -169,7 +169,7 @@ $$
 \boxed{K_{T(a)}(q',q'')=\delta(q'-a-q'')}
 $$
 
-它的支撑集是**一条平行于对角线、偏移了 $a$ 的直线** $q'-q''=a$；而只含 $\hat q$ 的函数（[D05](D05-functional-calculus-and-kernel.md) §3）其核死死钉在对角线 $q'=q''$ 上。两种核的差别，就是"相位调制"与"空间搬运"的差别。
+它的支撑集是**一条平行于对角线、偏移了 $a$ 的直线** $q'-q''=a$；而只含 $\hat q$ 的函数（[D05](D05-functional-calculus-and-kernel.md) §4 的对角判据）其核死死钉在对角线 $q'=q''$ 上。两种核的差别，就是"相位调制"与"空间搬运"的差别。
 
 ### 3.3 对位置算子的共轭
 
