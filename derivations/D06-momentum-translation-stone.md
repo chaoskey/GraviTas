@@ -2,7 +2,7 @@
 
 > 建档 2026-12-03 · 类型：推导卡 + 引用卡（Stone 定理是外部数学，本卡只引用、不证明）
 > 上游：[D00](D00-commutator-axiom.md)、[D01](D01-spectral-theorem.md)、[D02](D02-gelfand-maurin.md)、[D04](D04-position-eigen-equation.md)、[D05](D05-functional-calculus-and-kernel.md)
-> 下游：[D07](D07-exponential-map-and-bch.md)、[D09](D09-commutator-p-fq.md)、[D10](D10-weyl-phase.md)、[D12](D12-hamiltonian.md)、[D13](D13-path-integral-representation.md)
+> 下游：[D07](D07-exponential-map-and-bch.md)、[D08](D08-weyl-stone-von-neumann.md)、[D10](D10-hamiltonian.md)、[D11](D11-commutator-p-fq.md)、[D13](D13-path-integral-representation.md)
 > 本卡把"动量算子"从一个记号变成一个完整对象：有核、有微分形式、有本征基、有共轭作用。准则只有一条——**能用上游算出来的就推，推不出来的才引用**。
 
 ---

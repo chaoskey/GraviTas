@@ -2,7 +2,7 @@
 
 > 建档 2026-11-07 · 类型：推导卡（含**一次尺度选择**）
 > 上游：[D00](D00-commutator-axiom.md)、[D01](D01-spectral-theorem.md)、[D02](D02-gelfand-maurin.md)、[D03](D03-born-rule.md)
-> 下游：[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)、[D08](D08-trace.md)
+> 下游：[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)、[D12](D12-trace.md)
 > 本卡把通用框架**第一次特化到具体算子 $\hat q$**：读出位置基"四件套"，并明确其中**哪一步是定理特化、哪一步是尺度选择**。
 
 ---

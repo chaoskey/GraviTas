@@ -1,7 +1,7 @@
 # D15 · 密度矩阵与配分函数
 
-> 建档 2026-11-08 · 上游：[D08](D08-trace.md)、[D12](D12-hamiltonian.md)、[D14](D14-trace-is-loop.md)
-> 下游：[D16](D16-temperature-period.md)、[D18](D18-energy-basis.md)
+> 建档 2026-11-08 · 上游：[D12](D12-trace.md)、[D10](D10-hamiltonian.md)、[D14](D14-trace-is-loop.md)
+> 下游：[D16](D16-temperature-period.md)、[D17](D17-energy-basis.md)
 > 本卡补的是"纯态之外"的那一半：热平衡与混合态。
 
 ---
@@ -50,7 +50,7 @@ $$
 | 正定 | $\rho\ge0$、$\mathrm{Tr}\rho=1$ |
 | 纯态判据 | 纯 $\iff$ $\mathrm{Tr}\rho^{2}=1$；混合则 $<1$ |
 | 期望值 | $\langle\hat A\rangle=\mathrm{Tr}(\rho\hat A)$——与 [D03](D03-born-rule.md) 的公式在纯态时一致 |
-| 演化 | $\rho(t)=U(t)\rho(0)U(t)^{\dagger}$，$U(t)=e^{-i\hat Ht}$（[D12](D12-hamiltonian.md)） |
+| 演化 | $\rho(t)=U(t)\rho(0)U(t)^{\dagger}$，$U(t)=e^{-i\hat Ht}$（[D10](D10-hamiltonian.md)） |
 
 **第三条是关键**：[D03](D03-born-rule.md) §3 的期望值定理取纯态 $\rho=\lvert\psi\rangle\langle\psi\rvert$ 就是 $\mathrm{Tr}(\rho\hat A)$——同一个量换了写法，本卡不再推。
 

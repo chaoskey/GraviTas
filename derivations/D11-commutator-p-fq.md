@@ -1,4 +1,4 @@
-# D09 · 对易子 $[\hat p,f(\hat q)]=-i f'(\hat q)$
+# D11 · 对易子 $[\hat p,f(\hat q)]=-i f'(\hat q)$
 
 > 建档 2026-11-06 · 上游：[D00](D00-commutator-axiom.md)、[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)
 > 下游：无卡片依赖

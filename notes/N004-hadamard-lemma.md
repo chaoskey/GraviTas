@@ -108,7 +108,7 @@ $$
 e^{ia\hat p}\,e^{ib\hat q}=e^{iab}\,e^{ib\hat q}\,e^{ia\hat p}
 $$
 
-**完整证明、符号判据与失效条件见 [D10 · Weyl 相位](../derivations/D10-weyl-phase.md)。**
+**完整证明、符号判据与失效条件见 [D08 · Weyl 关系与 Stone–von Neumann 定理](../derivations/D08-weyl-stone-von-neumann.md)。**
 
 **次序提醒**：$q$ 在前时 $[A,B]=(ia)(ib)[\hat q,\hat p]=-iab$，因子变负号，得 $e^{ia\hat q}e^{ib\hat p}=e^{-iab}e^{ib\hat p}e^{ia\hat q}$。两式都对，**混用会差一个 $e^{2iab}$**。
 

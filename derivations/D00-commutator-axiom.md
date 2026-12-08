@@ -2,7 +2,7 @@
 
 > 建档 2026-11-07 · 类型：**公理卡**——整个网格的输入，不是推导
 > 上游：无（只用定义与标准谱论事实，不依赖网格中任何卡片）
-> 下游：[D01](D01-spectral-theorem.md)、[D02](D02-gelfand-maurin.md)、[D03](D03-born-rule.md)、[D04](D04-position-eigen-equation.md)、[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)、[D09](D09-commutator-p-fq.md)、[D10](D10-weyl-phase.md)、[D12](D12-hamiltonian.md)、[D13](D13-path-integral-representation.md)、[D17](D17-uncertainty.md)
+> 下游：[D01](D01-spectral-theorem.md)、[D02](D02-gelfand-maurin.md)、[D03](D03-born-rule.md)、[D04](D04-position-eigen-equation.md)、[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)、[D08](D08-weyl-stone-von-neumann.md)、[D09](D09-uncertainty.md)、[D10](D10-hamiltonian.md)、[D11](D11-commutator-p-fq.md)、[D13](D13-path-integral-representation.md)
 > 编号规则见 [derivations/README](README.md)：D00 保留给公理，D01 起按拓扑序。
 
 ---

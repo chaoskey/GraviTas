@@ -1,7 +1,7 @@
-# D12 · Hamiltonian 与时间演化
+# D10 · Hamiltonian 与时间演化
 
 > 建档 2026-11-08 · 上游：[D00](D00-commutator-axiom.md)、[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)
-> 下游：[D13](D13-path-integral-representation.md)、[D15](D15-density-matrix.md)、[D18](D18-energy-basis.md)
+> 下游：[D13](D13-path-integral-representation.md)、[D15](D15-density-matrix.md)、[D17](D17-energy-basis.md)
 > 本卡补的是"$\hat H$ 从哪来"——下游会反复用到它，这里先把它定下来。
 
 ---
@@ -70,7 +70,7 @@ $$
 
 ## 4. 边界
 
-1. **这是非相对论的。** 相对论要用场（[D11](D11-stone-von-neumann.md) §6 的失效条件），$\hat p^{2}/2m$ 换成 Dirac 或 Klein–Gordon 型。
+1. **这是非相对论的。** 相对论要用场（[D08](D08-weyl-stone-von-neumann.md) §4 的失效处），$\hat p^{2}/2m$ 换成 Dirac 或 Klein–Gordon 型。
 2. **时间在量子力学里是参数，不是算子。** 本卡的 $t$ 不是可观测量；这是 [P11](../problems/P11-problem-of-time.md) 的入口。
 3. **$V$ 的形式是输入。** 谐振子、库仑势、自由粒子，都是你选的，不是推出来的。
 4. **多粒子要加张量积与相互作用项**，本卡只写单粒子。

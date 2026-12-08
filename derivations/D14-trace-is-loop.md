@@ -1,6 +1,6 @@
 # D14 · 迹即闭合路径：$\mathrm{Tr}\,e^{-\beta H}=\oint\mathcal{D}q\,e^{-S_E}$
 
-> 建档 2026-11-06 · 上游：[D02](D02-gelfand-maurin.md)、[D08](D08-trace.md)、[D13](D13-path-integral-representation.md)
+> 建档 2026-11-06 · 上游：[D02](D02-gelfand-maurin.md)、[D12](D12-trace.md)、[D13](D13-path-integral-representation.md)
 > 下游：[D15](D15-density-matrix.md)、[D16](D16-temperature-period.md)
 > 原为 [N002 §2.4](../notes/N002-finite-temperature-path-integral.md)，2026-11-06 移入网格。
 
@@ -26,6 +26,8 @@ $$
 ## 1. 证明
 
 ### 1.1 第一步：迹是"对角元之和"
+
+由 [D12](D12-trace.md) §0，迹在位置基下就是对角元之和：
 
 $$
 Z(\beta)=\mathrm{Tr}\,e^{-\beta H}=\int dq\;\langle q\lvert e^{-\beta H}\lvert q\rangle
@@ -74,7 +76,7 @@ $$
 | 自由粒子（[N002 §4.1](../notes/N002-finite-temperature-path-integral.md)） | 核为 $\left(m/2\pi\beta\right)^{1/2}$，端点重合后对 $q$ 积分给 $Z=L\left(m/2\pi\beta\right)^{1/2}$ ✅ |
 | 量纲 | $\beta$ 是长度（欧氏时间），$S_E$ 无量纲（$\hbar=1$），$Z$ 无量纲 ✅ |
 | $\beta\to0$ | 环缩成一点，$Z\to$ 态密度（高温展开）✅ |
-| 与 §2.5 的对照 | "边界条件 $q(0)=q(\beta)$，不固定" ✅ |
+| 边界条件 | 端点焊死 $q(0)=q(\beta)$，但起点不固定（对 $q$ 积分）✅ |
 
 ---
 

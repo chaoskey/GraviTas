@@ -2,7 +2,7 @@
 
 > 建档 2026-11-26 · 类型：**定义 + 定理**——四组命题共用一套符号：单参数指数族 $e^{tA}$、伴随作用 $\mathrm{ad}_A$、中心对易子 $c\mathbb{1}$
 > 上游：[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)
-> 下游：[D10](D10-weyl-phase.md)
+> 下游：[D08](D08-weyl-stone-von-neumann.md)
 
 ---
 

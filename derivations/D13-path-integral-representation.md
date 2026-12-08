@@ -1,6 +1,6 @@
 # D13 · 路径积分表示：$\langle q_f\lvert e^{-\beta H}\lvert q_i\rangle=\int\mathcal{D}q\,e^{-S_E}$
 
-> 建档 2026-11-06 · 上游：[D00](D00-commutator-axiom.md)、[D02](D02-gelfand-maurin.md)、[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)、[D12](D12-hamiltonian.md)
+> 建档 2026-11-06 · 上游：[D00](D00-commutator-axiom.md)、[D02](D02-gelfand-maurin.md)、[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)、[D10](D10-hamiltonian.md)
 > 下游：[D14](D14-trace-is-loop.md)、[D16](D16-temperature-period.md)
 > 原为 [N002 §2.1–2.3](../notes/N002-finite-temperature-path-integral.md)，2026-11-06 移入网格。
 
@@ -57,11 +57,11 @@ $$
 e^{-\varepsilon H}=e^{-\varepsilon V(\hat q)}\,e^{-\varepsilon\hat p^{2}/2m}\left(1+\mathcal{O}(\varepsilon^{2})\right)
 $$
 
-$e^{-\varepsilon V}$ 在 $q$ 基下对角，给出 $e^{-\varepsilon V(q')}\delta(q'-q'')$。动能部分插入动量完备性 $\int\frac{dp}{2\pi}\lvert p\rangle\langle p\rvert=\mathbb{1}$，并用 [D06](D06-momentum-translation-stone.md) 的 $\langle q\lvert p\rangle=e^{ipq}$：
+$e^{-\varepsilon V}$ 在 $q$ 基下对角，给出 $e^{-\varepsilon V(q')}\delta(q'-q'')$。动能部分插入动量完备性 $\int dp\,\lvert p\rangle\langle p\rvert=\mathbb{1}$，并用 [D06](D06-momentum-translation-stone.md) 的 $\langle q\lvert p\rangle=\frac{1}{\sqrt{2\pi}}e^{ipq}$：
 
 $$
 \langle q'\lvert e^{-\varepsilon H}\lvert q\rangle
-=\int\frac{dp}{2\pi}\,e^{ip(q'-q)}\,e^{-\varepsilon\left[p^{2}/2m+V(q)\right]}
+=\int dp\,\frac{1}{2\pi}\,e^{ip(q'-q)}\,e^{-\varepsilon\left[p^{2}/2m+V(q)\right]}
 $$
 
 对 $p$ 做高斯积分（$\int e^{-ap^{2}+bp}dp=\sqrt{\pi/a}\,e^{b^{2}/4a}$，取 $a=\varepsilon/2m$、$b=i(q'-q)$）：

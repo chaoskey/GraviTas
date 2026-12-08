@@ -1,6 +1,6 @@
-# D18 · 能量表象与能级展开：$Z=\sum_n e^{-\beta E_n}$
+# D17 · 能量表象与能级展开：$Z=\sum_n e^{-\beta E_n}$
 
-> 建档 2026-11-08 · 上游：[D02](D02-gelfand-maurin.md)、[D05](D05-functional-calculus-and-kernel.md)、[D08](D08-trace.md)、[D12](D12-hamiltonian.md)、[D15](D15-density-matrix.md)
+> 建档 2026-11-08 · 上游：[D02](D02-gelfand-maurin.md)、[D05](D05-functional-calculus-and-kernel.md)、[D12](D12-trace.md)、[D10](D10-hamiltonian.md)、[D15](D15-density-matrix.md)
 > 下游：无卡片依赖
 > 本卡把 $Z$ 从"路径积分/迹的形式写法"变成"**可以逐级计算的数**"。
 
@@ -49,7 +49,7 @@ $$
 
 **第二步：迹就是对角元之和。**
 
-由 [D08](D08-trace.md) §0，$\mathrm{Tr}=\sum_n\langle n\lvert\cdot\lvert n\rangle$，故
+由 [D12](D12-trace.md) §0，$\mathrm{Tr}=\sum_n\langle n\lvert\cdot\lvert n\rangle$，故
 
 $$
 \mathrm{Tr}\,e^{-\beta\hat H}
@@ -117,7 +117,7 @@ $$
 1. **离散谱是前提。** 连续谱时要加积分：$Z=\int dE\,\rho(E)e^{-\beta E}$，$\rho(E)$ 是态密度。
 2. **简并要加重数。** 若 $E_n$ 有 $g_n$ 重简并，$Z=\sum_n g_n e^{-\beta E_n}$。
 3. **能谱本身是物理输入。** 解 $\hat H\psi=E\psi$ 属于具体系统问题（谐振子、氢原子……），不在本网格内。
-4. **它不是"新的物理"**：只是 [D05](D05-functional-calculus-and-kernel.md) 与 [D08](D08-trace.md) 取同一条谱分解的两种读法。
+4. **它不是"新的物理"**：只是 [D05](D05-functional-calculus-and-kernel.md) 与 [D12](D12-trace.md) 取同一条谱分解的两种读法。
 
 ---
 

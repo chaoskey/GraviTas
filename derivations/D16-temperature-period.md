@@ -72,7 +72,7 @@ $$
 |---|---|
 | 高温极限 $\beta\to0$ | 周期趋零，$Z\to$ 态空间维数；量子效应消失，回到经典配分函数 ✅ |
 | 低温极限 $\beta\to\infty$ | 只剩基态贡献 $Z\to e^{-\beta E_0}$ ✅ |
-| 与 [D12](D12-hamiltonian.md) 相容 | $\beta=it$ 的欧氏化正是把振荡变成衰减 ✅ |
+| 与 [D10](D10-hamiltonian.md) 相容 | $\beta=it$ 的欧氏化正是把振荡变成衰减 ✅ |
 | 与 [D14](D14-trace-is-loop.md) 相容 | 闭合条件 $q(0)=q(\beta)$ 就是"周期为 $\beta$" ✅ |
 
 ---
@@ -82,7 +82,7 @@ $$
 1. **单位约定**：本卡取 $\hbar=k_{\mathrm{B}}=1$；恢复时 $\beta=\hbar/(k_{\mathrm{B}}T)$。
 2. **有限体积**：热力学极限要另取，周长固定时 $Z$ 是有限系统的配分函数。
 3. **有化学势**：换成巨配分函数 $\mathcal{Z}=\mathrm{Tr}\,e^{-\beta(\hat H-\mu\hat N)}$，$\beta$ 的地位不变。
-4. **它不证明"为什么温度是周期的倒数"**——它只是**把两条已证结论对起来**。真正的问题是：为什么物理系统会有这种几何描述？那要等 [D13](D13-path-integral-representation.md) 的路径积分成立，而那又依赖 [D11](D11-stone-von-neumann.md) 的有限自由度。
+4. **它不证明"为什么温度是周期的倒数"**——它只是**把两条已证结论对起来**。真正的问题是：为什么物理系统会有这种几何描述？那要等 [D13](D13-path-integral-representation.md) 的路径积分成立；而路径积分在有限自由度下才由 [D08](D08-weyl-stone-von-neumann.md) 保证不自相矛盾。
 
 ---
 

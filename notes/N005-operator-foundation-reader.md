@@ -1,6 +1,6 @@
 # N005 · 单粒子量子力学的算子地基
 
-> 写于 2026-11-08 · 关联：全部 19 张推导卡片（[D00](../derivations/D00-commutator-axiom.md)–[D18](../derivations/D18-energy-basis.md)），网格见 [derivations/README](../derivations/README.md)
+> 写于 2026-11-08 · 关联：全部 18 张推导卡片（[D00](../derivations/D00-commutator-axiom.md)–[D17](../derivations/D17-energy-basis.md)），网格见 [derivations/README](../derivations/README.md)
 > 目标：把网格里的**所有结论**用白话讲一遍。**不证**——证明在卡片里，这里只讲"它在说什么""它用在哪""坑在哪"。
 > 用途：读完这一页，应当能独立复述每一条结论，并知道去哪找它的证明。
 > 约定：$\hbar=1$、$k_{\mathrm{B}}=1$；$[\hat q,\hat p]=i$；$q$ 既是坐标也是本征值，需要第二个位置标签时用 $q'$。
@@ -14,10 +14,10 @@
 **四层结构**：
 
 - **公理**：D00 对易关系（附：谱与自伴的定义、接口约定）；D03 态与 Born 规则。
-- **地基**：D01 谱定理 → D02 核空间谱定理 → D04 位置算子与位置表象 → D05 函数演算与积分核（含核、对角判据、乘积核）；另有 D03 Born 规则（用到 D02 的广义本征态密度）、D08 迹、D11 唯一性。
-- **代数**：D07 指数映射与 BCH 三条闭式 → D09 对易子公式；另有 D17 不确定关系。
-- **表象**：D06 动量算子（核、微分形式、平移）→ D06 平面波与动量完备性 → D10 Weyl 相位 → D11 表示唯一性。
-- **统计**：D12 Hamiltonian → D13 路径积分 → D14 迹即闭合路径 → D15 密度矩阵与配分函数 → D16 温度即周期倒数、D18 能级展开。
+- **地基**：D01 谱定理 → D02 核空间谱定理 → D04 位置算子与位置表象 → D05 函数演算与积分核（含核、对角判据、乘积核）；另有 D03 Born 规则（用到 D02 的广义本征态密度）、D12 迹、D08 唯一性。
+- **代数**：D07 指数映射与 BCH 三条闭式 → D11 对易子公式；另有 D09 不确定关系。
+- **表象**：D06 动量算子（核、微分形式、平移）→ D06 平面波与动量完备性 → D08 Weyl 关系与表示唯一性。
+- **统计**：D10 Hamiltonian → D13 路径积分 → D14 迹即闭合路径 → D15 密度矩阵与配分函数 → D16 温度即周期倒数、D17 能级展开。
 
 **读法**：每一节先给一句白话，再给式子，再给"卡片出处"。**卡片的编号即拓扑序**——任何一张的输入都比它自己小。
 
@@ -290,7 +290,7 @@ $$
 
 **白话**：两个算子相乘，等于"中间插一张快照再积分"——就是连续版矩阵乘法。连乘 $N$ 次就有 $N-1$ 个中途位置，取极限就是一条路径：**路径积分的代数引擎就是这一条**。
 
-### 2.6 迹（[D08](../derivations/D08-trace.md)）
+### 2.6 迹（[D12](../derivations/D12-trace.md)）
 
 **白话**：迹就是"对角元之和"，而且**跟选哪组基无关**。
 
@@ -308,7 +308,7 @@ $$
 
 ---
 
-### 2.7 表示唯一性（[D11](../derivations/D11-stone-von-neumann.md)）
+### 2.7 表示唯一性（[D08](../derivations/D08-weyl-stone-von-neumann.md)）
 
 **白话**：给定 $[\hat q,\hat p]=i$，有限自由度下"位置与动量算子"**只有一套**——差一个换基。
 
@@ -324,7 +324,7 @@ $$
 
 ## 3. 算子代数：算子的"四则运算"
 
-### 3.1 对易子公式（[D09](../derivations/D09-commutator-p-fq.md)）
+### 3.1 对易子公式（[D11](../derivations/D11-commutator-p-fq.md)）
 
 $$
 \bigl[\hat p,f(\hat q)\bigr]=-i\,f'(\hat q)
@@ -396,7 +396,7 @@ $$
 
 **一句话记住分工**：$c/2$ 是"单一次序相对中点"，$c$ 是"两个次序之间"；前者要连续参数，后者只要代数。
 
-### 3.3 不确定关系（[D17](../derivations/D17-uncertainty.md)）
+### 3.3 不确定关系（[D09](../derivations/D09-uncertainty.md)）
 
 $$
 \Delta q\,\Delta p\ge\frac{1}{2}
@@ -458,7 +458,7 @@ $$
 \psi(q)=\int\frac{dp}{2\pi}\,e^{ipq}\tilde\psi(p)
 $$
 
-### 4.3 Weyl 相位（[D10](../derivations/D10-weyl-phase.md)）
+### 4.3 Weyl 关系与表示唯一性（[D08](../derivations/D08-weyl-stone-von-neumann.md)）
 
 $$
 e^{ia\hat p}\,e^{ib\hat q}=e^{iab}\,e^{ib\hat q}\,e^{ia\hat p}
@@ -466,13 +466,13 @@ $$
 
 **白话**：两个平移群交换一次，代价是一个相位 $e^{iab}$。**这个相位就是中心荷。**
 
-**为什么用指数形式**：$\hat q,\hat p$ 无界，"乘积相减"要交代定义域；指数化后两边都是有界酉算子，处处有定义。而"存在且唯一"的表示结论来自 [D11](../derivations/D11-stone-von-neumann.md)。
+**为什么用指数形式**：$\hat q,\hat p$ 无界，"乘积相减"要交代定义域；指数化后两边都是有界酉算子，处处有定义。而"存在且唯一"的表示结论来自 [D08](../derivations/D08-weyl-stone-von-neumann.md)。
 
 ---
 
 ## 5. 统计形式：从算子到温度
 
-### 5.1 Hamiltonian 与演化（[D12](../derivations/D12-hamiltonian.md)）
+### 5.1 Hamiltonian 与演化（[D10](../derivations/D10-hamiltonian.md)）
 
 $$
 \hat H=\frac{\hat p^{2}}{2m}+V(\hat q),
@@ -510,7 +510,7 @@ $$
 
 **白话**：取迹就是把路径的两端**焊起来**——于是路径变成闭合的环。
 
-**为什么能焊**：因为迹与基无关（[D08](../derivations/D08-trace.md)），可以放心在 $q$ 基下取。
+**为什么能焊**：因为迹与基无关（[D12](../derivations/D12-trace.md)），可以放心在 $q$ 基下取。
 
 ### 5.4 密度矩阵与配分函数（[D15](../derivations/D15-density-matrix.md)）
 
@@ -530,7 +530,7 @@ $$
 
 **$Z$ 是母函数**：$F=-\frac1\beta\ln Z$、$E=-\partial_\beta\ln Z$、$S=\beta(E-F)$。
 
-### 5.5 能级展开（[D18](../derivations/D18-energy-basis.md)）
+### 5.5 能级展开（[D17](../derivations/D17-energy-basis.md)）
 
 $$
 Z=\sum_n e^{-\beta E_n},
