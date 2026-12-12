@@ -213,7 +213,7 @@ $$
 
 ### 4.2 等价地：矢量也不变
 
-上面的结论只用了**测度**。它还有一个**矢量**版本，两者等价：
+上面的结论只用了**测度**。它还有一个**矢量**版本，两者等价（以下设 $\lVert\psi\rVert=1$）：
 
 $$
 E(\{a\})\lvert\psi\rangle=\lvert\psi\rangle
@@ -221,7 +221,7 @@ E(\{a\})\lvert\psi\rangle=\lvert\psi\rangle
 p(\{a\})=\langle\psi\lvert E(\{a\})\lvert\psi\rangle=1\tag{19}
 $$
 
-**正向**：若 $E(\{a\})\lvert\psi\rangle=\lvert\psi\rangle$，两边左乘 $\langle\psi\lvert$ 立得 $1$。
+**正向**：若 $E(\{a\})\lvert\psi\rangle=\lvert\psi\rangle$，两边左乘 $\langle\psi\lvert$，再用 $\langle\psi\lvert\psi\rangle=1$，立得 $1$。
 
 **反向**：记 $E=E(\{a\})$。$E$ 是投影，故 $\mathbb{1}-E$ 也是投影，且两者正交。于是**勾股定理**给出
 

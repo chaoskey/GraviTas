@@ -216,8 +216,8 @@ $$
 
 | 方案 | $\langle q\lvert q'\rangle$ | $\langle p\lvert p'\rangle$ | $\langle q\lvert p\rangle$ |
 |---|---|---|---|
-| 本仓库 | $\delta(q-q')$ | $2\pi\delta(p-p')$ | $e^{ipq}$ |
-| 对称（数学） | $\delta(q-q')$ | $\delta(p-p')$ | $e^{ipq}/\sqrt{2\pi}$ |
+| 本仓库（对称，与文章一致） | $\delta(q-q')$ | $\delta(p-p')$ | $e^{ipq}/\sqrt{2\pi}$ |
+| 另一套（常用） | $\delta(q-q')$ | $2\pi\delta(p-p')$ | $e^{ipq}$ |
 
 **混用必错**，且错得不显眼（只差 $\sqrt{2\pi}$ 的因子）。
 
@@ -297,10 +297,10 @@ $$
 $$
 \mathrm{Tr}\,\hat A=\sum_n\langle n\lvert\hat A\lvert n\rangle
 =\int dq\,\langle q\lvert\hat A\lvert q\rangle
-=\int\frac{dp}{2\pi}\,\langle p\lvert\hat A\lvert p\rangle
+=\int dp\,\langle p\lvert\hat A\lvert p\rangle
 $$
 
-**基无关是证出来的**：插入两组完备性，用 $\langle q\lvert p\rangle=e^{ipq}$ 让积分塌成 $\delta$。
+**基无关是证出来的**：插入两组完备性，用 $\langle q\lvert p\rangle=\frac{1}{\sqrt{2\pi}}e^{ipq}$ 与 $\langle p\lvert p'\rangle=\delta(p-p')$ 让积分塌成 $\delta$。
 
 **四条性质**：线性、循环 $\mathrm{Tr}(AB)=\mathrm{Tr}(BA)$、正定、相似不变。
 
@@ -441,21 +441,21 @@ $$
 ### 4.2 平面波、完备性与傅里叶（[D06](../derivations/D06-momentum-translation-stone.md) §4）
 
 $$
-\langle q\lvert p\rangle=e^{ipq},\qquad \int\frac{dp}{2\pi}\lvert p\rangle\langle p\rvert=\mathbb{1}
+\langle q\lvert p\rangle=\frac{1}{\sqrt{2\pi}}e^{ipq},\qquad \int dp\,\lvert p\rangle\langle p\rvert=\mathbb{1}
 $$
 
-**白话**：动量本征态在位置表象里就是平面波；动量本征态也完备，但权重是 $\frac{dp}{2\pi}$。
+**白话**：动量本征态在位置表象里就是平面波；动量本征态也完备，权重是 $dp$。
 
-**为什么 $2\pi$ 必须在那**：换成 $\int dp$ 会得到 $2\pi\mathbb{1}$，换成 $\frac{dp}{\sqrt{2\pi}}$ 又差一个因子。**只有 $\frac{dp}{2\pi}$ 给恒等**——它与 $\langle p\lvert p'\rangle=2\pi\delta(p-p')$ 配套。两套归一化的对照表见 [D06](../derivations/D06-momentum-translation-stone.md) §6.4。
+**为什么常数是 $1/\sqrt{2\pi}$**：它让 $\langle p\lvert p'\rangle=\delta(p-p')$ 与 $\int dp\lvert p\rangle\langle p\rvert=\mathbb{1}$ 同时成立。若改用 $\langle q\lvert p\rangle=e^{ipq}$，完备性就必须配 $\frac{dp}{2\pi}$，$\langle p\lvert p'\rangle$ 也变成 $2\pi\delta$——两套只差 $\sqrt{2\pi}$ 的分配，本仓库统一用对称的那套（[D06](../derivations/D06-momentum-translation-stone.md) §6 第 4 条）。
 
-**它不是新假设**：由位置完备性 + $\langle q\lvert p\rangle=e^{ipq}$ 三行推出（算核 → 代重叠 → 用 $\delta$ 的傅里叶表示）。
+**它不是新假设**：由位置完备性 + 平面波形式三行推出（算核 → 代重叠 → 用 $\delta$ 的傅里叶表示）。
 
 **顺带**：波函数与其傅里叶变换互为坐标——
 
 $$
-\tilde\psi(p)=\int dq\,e^{-ipq}\psi(q),
+\tilde\psi(p)=\frac{1}{\sqrt{2\pi}}\int dq\,e^{-ipq}\psi(q),
 \qquad
-\psi(q)=\int\frac{dp}{2\pi}\,e^{ipq}\tilde\psi(p)
+\psi(q)=\frac{1}{\sqrt{2\pi}}\int dp\,e^{ipq}\tilde\psi(p)
 $$
 
 ### 4.3 Weyl 关系与表示唯一性（[D08](../derivations/D08-weyl-stone-von-neumann.md)）
@@ -603,7 +603,7 @@ $$
 - [ ] 写出迹的定义，并说明它为什么与基无关
 - [ ] 说出"只定比值"与"定出 $c/2$"各靠什么（穿透+截断 vs 连续参数求导）
 - [ ] 解释平移的两个方向为什么不矛盾
-- [ ] 说清 $\frac{dp}{2\pi}$ 的 $2\pi$ 从哪来
+- [ ] 说清 $\langle q\lvert p\rangle$ 的 $1/\sqrt{2\pi}$ 从哪来
 - [ ] 从 $\hat H$ 出发，一步步走到 $Z=\sum_n e^{-\beta E_n}$，中间经过哪几张卡
 - [ ] 说明为什么"温度是一个几何长度"
 - [ ] 指出这张网络在哪里失效（至少两处）

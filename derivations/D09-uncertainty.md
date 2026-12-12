@@ -8,7 +8,7 @@
 
 ## 0. 命题
 
-对任意归一化态 $\psi$（$\hbar=1$）：
+设 $\hat q,\hat p$ 自伴，$\psi$ 是归一化态，落在二者的公共定义域内且两个二阶矩有限（$\hbar=1$）：
 
 $$
 \Delta q\,\Delta p\ge\frac{1}{2},
@@ -16,7 +16,7 @@ $$
 \Delta q\equiv\sqrt{\langle\hat q^{2}\rangle-\langle\hat q\rangle^{2}}
 $$
 
-**它在讲什么**：不是"测量会扰动系统"，而是**同一条波函数上，两个量的弥散不能同时很小**。证明只用到对易关系与 Cauchy–Schwarz，不涉及任何测量过程。
+**它在讲什么**：不是"测量会扰动系统"，而是**同一条波函数上，两个量的弥散不能同时很小**。证明只用到对易关系、Cauchy–Schwarz 与自伴性，不涉及任何测量过程。
 
 ---
 
@@ -55,13 +55,15 @@ $$
 +\underbrace{\tfrac{1}{2}\bigl[\delta\hat q,\delta\hat p\bigr]}_{\text{反 Hermitian}}
 $$
 
-两者对易（一个是 Hermitian、一个是纯虚数倍单位），故内积正交，模方可以相加：
+第一项自伴，期望是**实数**；第二项反自伴，期望是**纯虚数**。两者恰是 $\langle\delta\hat q\,\delta\hat p\rangle$ 的实部与虚部，所以模方是两者平方之和：
 
 $$
 \bigl\lvert\langle\delta\hat q\,\delta\hat p\rangle\bigr\rvert^{2}
 =\Bigl\langle\tfrac{1}{2}\{\delta\hat q,\delta\hat p\}\Bigr\rangle^{2}
 +\Bigl\lvert\Bigl\langle\tfrac{1}{2}\bigl[\delta\hat q,\delta\hat p\bigr]\Bigr\rangle\Bigr\rvert^{2}
 $$
+
+（这一步只用到"自伴 $\Rightarrow$ 期望为实、反自伴 $\Rightarrow$ 期望为纯虚"，**不需要两部分对易**；正因如此，下文的界对任意自伴算子对都成立。）
 
 ### 1.4 第四步：丢掉第一项，代入对易子
 
@@ -97,6 +99,7 @@ $$
 
 压缩态正是靠第一项非零与第二项取等来实现的。
 4. **对非对易但非正则的量**，形式相同，把 $[\hat q,\hat p]$ 换成相应算子即可。
+5. **能量–时间不在此列。** 时间不是自伴算子，写不出 $[\hat t,\hat H]=i\hbar$，不能把 $\hat t$ 当"相应算子"直接代入；能量–时间关系要按 Mandelstam–Tamm 定义的时间宽度（期望值改变一个标准差所需的时间）来读。
 
 ---
 

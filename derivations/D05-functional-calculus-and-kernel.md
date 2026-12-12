@@ -33,7 +33,7 @@
 |---|---|---|---|
 | 1.1 幂级数 | **定义**（独立） | 只要算子的乘与加 | 解析函数 |
 | 1.2 谱分解 | **定义（典范）** | [D01](D01-spectral-theorem.md) 谱定理 | Borel 函数 |
-| 1.3 本征基展开 | **特化**，不是独立定义 | [D01](D01-spectral-theorem.md)、[D04](D04-position-eigen-equation.md) | 简单谱 + 密度为 $1$ |
+| 1.3 本征基展开 | **特化**，不是独立定义 | [D01](D01-spectral-theorem.md)、[D04](D04-position-eigen-equation.md) | 简单连续谱 + 密度为 $1$ |
 | 1.4 两者一致 | **定理** | 1.1、1.2 | 交集（解析函数） |
 
 ### 1.1 幂级数（解析函数）
@@ -59,7 +59,7 @@ $$
 
 与 1.1 的差别只有两条：需要先有谱定理（$E$ 由 $\hat A$ 唯一确定），所以是"典范"的那个；但它覆盖**全部** Borel 函数。
 
-### 1.3 本征基展开（谱简单时）
+### 1.3 本征基展开（简单连续谱时）
 
 这是 [D02](D02-gelfand-maurin.md) §2 的广义本征矢展开在位置基上的特例（位置基的谱分解见 [D04](D04-position-eigen-equation.md) §3）：
 
@@ -67,7 +67,7 @@ $$
 f(\hat A)=\int da\;f(a)\,\lvert a\rangle\langle a\rvert\tag{3}
 $$
 
-**它不是独立的定义**，是 (2) 把 $dE$ 换成 $\lvert a\rangle\langle a\rvert da$ 的特化。"密度为 $1$"是一次尺度选择（[D04](D04-position-eigen-equation.md) §2），换成 $\rho\,da$ 则展开同乘 $1/\rho$。
+**它不是独立的定义**，是 (2) 把 $dE$ 换成 $\lvert a\rangle\langle a\rvert da$ 的特化。"密度为 $1$"是一次尺度选择（[D04](D04-position-eigen-equation.md) §2），换成 $\rho\,da$ 则展开同乘 $1/\rho$。**纯点谱时积分要换成求和**：$f(\hat A)=\sum_n f(a_n)\lvert a_n\rangle\langle a_n\rvert$，$\langle a_n\lvert a_m\rangle=\delta_{nm}$，此时写成 $\delta(a-a')$ 的积分式不成立。
 
 ### 1.4 两者为什么一致（这是一条定理）
 
@@ -333,7 +333,7 @@ $$
 6. **弯曲空间核带 $1/\rho$**：若 $d\mu=\rho(q)dq$，则 $K_{\mathbb{1}}=\delta(q-q')/\rho(q)$，其余例子同乘该因子（[D04](D04-position-eigen-equation.md) §2、§7）。
 7. **离散谱与多分量**：纯点谱时 $\delta(q-q')\to\delta_{nn'}$、积分变求和；有内部自由度时 $\langle q,i\lvert q',j\rangle=\delta_{ij}\delta(q-q')$。
 8. **连续谱时 (6) 与 (12) 是分布等式**，要在分布意义下读；收敛性取决于算子的性质（两者有界时无问题）。
-9. **不能反过来用**：核对角不意味着算子是 $\hat q$ 的函数（同一表象下不会，换表象时要注意）。
+9. **核对角 $\iff$ 与 $\hat q$ 对易**：有界时由 [D01](D01-spectral-theorem.md) 的谱定理，$\hat A=f(\hat q)$ 对某个 Borel 函数 $f$ 成立，不必另加条件；$f$ 的具体形式要另算。
 10. **动量基那一侧**属下游：核的定义对任何连续基都成立，换到 $p$ 基时平面波的归一化要另定（属下游）。
 
 ---

@@ -165,7 +165,7 @@ $$
 **两条要看清**：
 
 1. **它不是 $\mathcal{H}$ 的内积**——$\lvert q\rangle\notin\mathcal{H}$，这是对偶配对下的 $\delta$ 分布。
-2. **它不是新公理**——选定 $d\mu(q)=dq$ 之后，它就是（10）在对偶意义下的表现；换一个权重 $\rho$，它就变成 $\delta(q-q')/\rho(q)$。
+2. **它不是新公理**——选定 $d\mu(q)=dq$ 之后，它就是（10）在对偶意义下的表现；换一个密度 $\sigma\equiv d\mu/dq$，它就变成 $\delta(q-q')/\sigma(q)$（按 §2 的 $\rho=dq/d\mu$ 记，即 $\rho(q)\,\delta(q-q')$）。
 
 ---
 

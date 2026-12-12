@@ -33,15 +33,15 @@ $$
 T(a)^{\dagger}\,\hat q\,T(a)=\hat q+a\mathbb{1}
 $$
 
-**(d) 动量基与傅里叶对偶**（本节约定见 §6.4）：
+**(d) 动量基与傅里叶对偶**（本节约定见 §6 第 4 条）：
 
 $$
-\langle q\lvert p\rangle=e^{ipq},\qquad \int_{\mathbb{R}}\frac{dp}{2\pi}\,\lvert p\rangle\langle p\rvert=\mathbb{1},\qquad
-\langle p\lvert p'\rangle=2\pi\,\delta(p-p')
+\langle q\lvert p\rangle=\frac{1}{\sqrt{2\pi}}e^{ipq},\qquad \int_{\mathbb{R}}dp\,\lvert p\rangle\langle p\rvert=\mathbb{1},\qquad
+\langle p\lvert p'\rangle=\delta(p-p')
 $$
 
 $$
-\tilde\psi(p)=\int e^{-ipq}\psi(q)\,dq,\qquad \psi(q)=\int\frac{dp}{2\pi}\,e^{ipq}\,\tilde\psi(p)
+\tilde\psi(p)=\frac{1}{\sqrt{2\pi}}\int e^{-ipq}\psi(q)\,dq,\qquad \psi(q)=\frac{1}{\sqrt{2\pi}}\int dp\,e^{ipq}\,\tilde\psi(p)
 $$
 
 **一句话**：$\hat q$ 是"乘 $q$"，$\hat p$ 是"对 $q$ 求导再乘 $-i$"；两个动作互为傅里叶对偶。
@@ -118,13 +118,13 @@ $$
 \boxed{(\hat p\psi)(q)=-i\,\psi'(q)}
 $$
 
-**这一步是本文的枢纽**：动量算子的微分形式不是经验假设，而是公理 $[\hat q,\hat p]=i\mathbb{1}$ 加上位置基的 $\delta$ 归一化，唯一地逼出来的。
+**这一步是本文的枢纽**：动量算子的微分形式不是经验假设，而是公理 $[\hat q,\hat p]=i\mathbb{1}$ 加上位置基的 $\delta$ 归一化，在取定 $C\equiv0$ 的标准规范下把它逼出来。
 
 ---
 
 ## 2. Stone 定理：一条外部输入
 
-[D01](D01-spectral-theorem.md) §1 给了"自伴 $\Rightarrow$ 可造 $e^{-ia\hat A}$"；Stone 定理补的是反方向：**任何**强连续单参数酉群都必能写成这个形式，且生成元唯一。
+[D01](D01-spectral-theorem.md) §1 给出函数演算的定义，[D05](D05-functional-calculus-and-kernel.md) §2.3 的酉判据给出「自伴 $\Rightarrow$ $e^{ia\hat A}$ 酉」；Stone 定理补的是反方向：**任何**强连续单参数酉群都必能写成这个形式，且生成元唯一。
 
 | 项目 | 内容 |
 |---|---|
@@ -219,41 +219,41 @@ $$
 
 ### 4.2 定常数
 
-取动量谱上的谱测度为 $d\mu(p)=\frac{dp}{2\pi}$——$\lvert p\rangle$ 按 $2\pi\delta$ 归一，谱测度自带这个 $1/(2\pi)$（[D04](D04-position-eigen-equation.md) §1 的 $dE=\lvert p\rangle\langle p\rvert\,d\mu$ 遂给出 $\int\frac{dp}{2\pi}\lvert p\rangle\langle p\rvert=\mathbb{1}$）。“动量基正交归一”在**常用归一化**下写成
+按 [D04](D04-position-eigen-equation.md) §2 的尺度自由度选定动量谱上的标量谱测度为 $d\mu(p)=dp$（即 $\lvert p\rangle$ 按 $\delta$ 归一），$dE=\lvert p\rangle\langle p\rvert\,d\mu$ 遂给出 $\int dp\,\lvert p\rangle\langle p\rvert=\mathbb{1}$。“动量基正交归一”在此约定下写成
 
 $$
-\langle p'\lvert p\rangle=2\pi\,\delta(p'-p)
+\langle p'\lvert p\rangle=\delta(p'-p)
 $$
 
-（右端带 $2\pi$ 不是笔误：它与 $\int\frac{dp}{2\pi}$ 的测度配套，见 §6.4。）插入位置基完备性 $\mathbb{1}=\int\lvert q\rangle\langle q\rvert dq$：
+插入位置基完备性 $\mathbb{1}=\int\lvert q\rangle\langle q\rvert dq$：
 
 $$
 \langle p'\lvert p\rangle=\int\overline{C e^{ip'q}}\,C e^{ipq}\,dq=\lvert C\rvert^{2}\int e^{i(p-p')q}\,dq=2\pi\lvert C\rvert^{2}\delta(p-p')
 $$
 
-与 $2\pi\delta(p-p')$ 对比得 $\lvert C\rvert=1$。取实相位 $C=1$：
+与 $\delta(p-p')$ 对比得 $2\pi\lvert C\rvert^{2}=1$，取实相位 $C=1/\sqrt{2\pi}$：
 
 $$
-\boxed{\langle q\lvert p\rangle=e^{ipq},\qquad \langle p\lvert q\rangle=e^{-ipq}}
+\boxed{\langle q\lvert p\rangle=\frac{1}{\sqrt{2\pi}}e^{ipq},\qquad \langle p\lvert q\rangle=\frac{1}{\sqrt{2\pi}}e^{-ipq}}
 $$
 
 ### 4.3 完备性与傅里叶变换
 
 $$
-\int\frac{dp}{2\pi}\,\langle q'\lvert p\rangle\langle p\lvert q''\rangle=\int\frac{dp}{2\pi}\,e^{ip(q'-q'')}=\delta(q'-q'')=\langle q'\lvert\mathbb{1}\rvert q''\rangle
+\int dp\,\langle q'\lvert p\rangle\langle p\lvert q''\rangle=\frac{1}{2\pi}\int dp\,e^{ip(q'-q'')}=\delta(q'-q'')=\langle q'\lvert\mathbb{1}\rvert q''\rangle
 $$
 
 两边核相等，故
 
 $$
-\boxed{\int_{\mathbb{R}}\frac{dp}{2\pi}\,\lvert p\rangle\langle p\rvert=\mathbb{1}}
+\boxed{\int_{\mathbb{R}}dp\,\lvert p\rangle\langle p\rvert=\mathbb{1}}
 $$
 
 于是同一状态矢在两套基下的投影系数互为傅里叶变换对：
 
 $$
-\tilde\psi(p)=\langle p\lvert\psi\rangle=\int e^{-ipq}\psi(q)\,dq,\qquad
-\psi(q)=\langle q\lvert\psi\rangle=\int\frac{dp}{2\pi}\,e^{ipq}\,\tilde\psi(p)
+\tilde\psi(p)=\langle p\lvert\psi\rangle=\frac{1}{\sqrt{2\pi}}\int e^{-ipq}\psi(q)\,dq,\qquad
+\psi(q)=\langle q\lvert\psi\rangle=\frac{1}{\sqrt{2\pi}}\int dp\,e^{ipq}\,\tilde\psi(p)
 $$
 
 **这意味着什么**：初等教材里"傅里叶变换与逆变换"这一对公式，在算子地图里只是同一个 $\lvert\psi\rangle$ 在 $\hat q$ 与 $\hat p$ 两套广义正交本征基下的展开系数变换。变换不是技巧，是换基。
@@ -265,7 +265,7 @@ $$
 **(a) 恢复 $\hbar$。** 取 $[\hat q,\hat p]=i\hbar\mathbb{1}$，则
 
 $$
-(\hat p\psi)(q)=-i\hbar\psi'(q),\qquad T(a)=e^{-ia\hat p/\hbar},\qquad \langle q\lvert p\rangle=e^{ipq/\hbar},\qquad \int\frac{dp}{2\pi\hbar}\lvert p\rangle\langle p\rvert=\mathbb{1}
+(\hat p\psi)(q)=-i\hbar\psi'(q),\qquad T(a)=e^{-ia\hat p/\hbar},\qquad \langle q\lvert p\rangle=\frac{1}{\sqrt{2\pi\hbar}}e^{ipq/\hbar},\qquad \int dp\,\lvert p\rangle\langle p\rvert=\mathbb{1}
 $$
 
 指数 $pq/\hbar$ 无量纲 ✓。所有公式在 $\hbar=1$ 下退化为本卡正文 ✓。
@@ -280,7 +280,7 @@ $$
 
 即 $T(a)T(b)=T(a+b)$ ✓，与指数族的群律（[D05](D05-functional-calculus-and-kernel.md) §1.1）一致。
 
-**(d) 极限。** $a\to0$ 时 $T(a)\to\mathbb{1}$、$K_{T(a)}\to\delta(q'-q'')$ ✓；$p\to0$ 时 $\langle q\lvert p\rangle\to1$，平面波退化为常数 ✓。
+**(d) 极限。** $a\to0$ 时 $T(a)\to\mathbb{1}$、$K_{T(a)}\to\delta(q'-q'')$ ✓；$p\to0$ 时 $\langle q\lvert p\rangle\to1/\sqrt{2\pi}$，平面波退化为常数 ✓。
 
 ---
 
@@ -289,18 +289,9 @@ $$
 1. **Stone 是引用，不是证明。** 本卡给出它的陈述与用法，不给证明；与 [D01](D01-spectral-theorem.md)、[D02](D02-gelfand-maurin.md) 一样，属"外部输入"。
 2. **$\delta'$ 是分布。** $K_p$ 只能在 $\mathcal{S}'(\mathbb{R}^{2})$ 内理解；把它写成函数、或对 $\psi$ 不加可微要求，这一步就无效。
 3. **平移的方向约定。** 取 $T(a)=e^{-ia\hat p}$ 得 $\psi(q-a)$（波包右移）；若改取 $e^{+ia\hat p}$，则左移。“向右”是约定，不是物理。
-4. **两套归一化，别混用。** 本卡用**常用**约定：$\langle q\lvert p\rangle=e^{ipq}$、$\langle p\lvert p'\rangle=2\pi\delta(p-p')$、测度 $\frac{dp}{2\pi}$；它与下游各卡一致。另一套**对称**约定把 $2\pi$ 摊平：
+4. **对称归一化。** 本卡的动量基取文章的对称约定：$\langle q\lvert p\rangle=\frac{1}{\sqrt{2\pi}}e^{ipq}$、$\langle p\lvert p'\rangle=\delta(p-p')$、测度 $dp$。文章 D06 同此。若改用 $\langle p\lvert p'\rangle=2\pi\delta$、测度 $dp/2\pi$ 的写法，每个 $\langle q\lvert p\rangle$ 都要相应乘 $\sqrt{2\pi}$——两套只差 $\sqrt{2\pi}$ 的分配，但**同一张卡里不能混**，否则内积会少一个 $\sqrt{2\pi}$ 而量纲上查不出来。
 
-| | 常用（本卡） | 对称 |
-|---|---|---|
-| $\langle q\lvert p\rangle$ | $e^{ipq}$ | $\frac{1}{\sqrt{2\pi}}e^{ipq}$ |
-| $\langle p\lvert p'\rangle$ | $2\pi\delta(p-p')$ | $\delta(p-p')$ |
-| 完备性 | $\int\frac{dp}{2\pi}$ | $\int dp$ |
-| $\tilde\psi(p)$ | $\int dq\,e^{-ipq}\psi(q)$ | $\frac{1}{\sqrt{2\pi}}\int dq\,e^{-ipq}\psi(q)$ |
-| $\psi(q)$ | $\int\frac{dp}{2\pi}\,e^{ipq}\tilde\psi(p)$ | $\frac{1}{\sqrt{2\pi}}\int dp\,e^{ipq}\tilde\psi(p)$ |
-
-两套只差 $\sqrt{2\pi}$ 的分配方式，物理完全相同；但**同一张卡里不能混**，否则内积会少一个 $\sqrt{2\pi}$ 而量纲上查不出来。
-5. **$C=0$ 是零点约定。** 一般的实 $C$ 等于把动量零点平移 $C$（$\hat p\to\hat p+C\mathbb{1}$），它不改变任何对易关系，只给平移算符添一个常数相位 $e^{-iaC}$。取零等价于要求"平移距离就是 $a$，不附赠相位"。
+5. **$C=0$ 是零点约定。** 实**常数** $C$ 等于把动量零点平移 $C$（$\hat p\to\hat p+C\mathbb{1}$），它不改变任何对易关系，只给平移算符添一个常数相位 $e^{-iaC}$。取零等价于要求"平移距离就是 $a$，不附赠相位"。依赖 $q$ 的 $C(q)$ 不是零点平移，而是局域相位规范变换 $e^{i\chi(\hat q)}$（$\chi'=-C$），此时 $[\hat p,C(\hat q)]=-iC'\neq0$，上述图像不适用。
 
 ---
 
@@ -311,5 +302,5 @@ $$
 - [ ] 为什么 $C$ 由自伴性只能定到"实"，去掉它要靠什么
 - [ ] 写出 $T(a)$ 的核并指出它的支撑集是哪条直线
 - [ ] 用群律检验核的卷积
-- [ ] 说明 $\langle q\lvert p\rangle=e^{ipq}$ 的常数 1 是怎么被“$\langle p\lvert p'\rangle=2\pi\delta$”定住的
+- [ ] 说明 $\langle q\lvert p\rangle=\frac{1}{\sqrt{2\pi}}e^{ipq}$ 的常数是怎么被「$\langle p\lvert p'\rangle=\delta(p-p')$」定住的
 - [ ] 一句话说清"傅里叶变换 = 换基"到底换了什么
