@@ -71,7 +71,7 @@ $$
 ## 4. 边界
 
 1. **这是非相对论的。** 相对论要用场（[D08](D08-weyl-stone-von-neumann.md) §4 的失效处），$\hat p^{2}/2m$ 换成 Dirac 或 Klein–Gordon 型。
-2. **时间不是自伴算子**（见 [D09](D09-uncertainty.md) §3 第 5 条）。本卡的 $t$ 不是可观测量；这是 [P11](../problems/P11-problem-of-time.md) 的入口。
+2. **时间不是自伴算子**（见 [D09](D09-uncertainty.md) §6）。本卡的 $t$ 不是可观测量；这是 [P11](../problems/P11-problem-of-time.md) 的入口。
 3. **$V$ 的形式是输入。** 谐振子、库仑势、自由粒子，都是你选的，不是推出来的。
 4. **多粒子要加张量积与相互作用项**，本卡只写单粒子。
 

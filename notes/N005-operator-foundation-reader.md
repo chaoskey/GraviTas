@@ -408,6 +408,12 @@ $$
 
 **其中 $\{A,B\}=AB+BA$ 叫反对易子**，与对易子 $[A,B]=AB-BA$ 相对。
 
+**加强版（薛定谔）**：不丢实部，得 $(\Delta A)^2(\Delta B)^2\ge\operatorname{Cov}^2+\frac14\lvert\langle[\hat A,\hat B]\rangle\rvert^2$，其中 $\operatorname{Cov}=\frac12\langle\{\delta\hat A,\delta\hat B\}\rangle$ 是算子协方差。
+
+**等号态**：Cauchy–Schwarz 取等要求两个偏移矢量共线，$\delta\hat B\psi=\mu\,\delta\hat A\psi$；Robertson 的等号还要 $\operatorname{Re}\mu=0$——对 $\hat q,\hat p$ 给出高斯态，$\operatorname{Re}\mu\neq0$ 则给出乘积更大的压缩高斯。
+
+**两条边界**：它是态的性质，不是测量扰动；能量–时间不能照搬，时间不是自伴算子，要按 Mandelstam–Tamm 定义时间宽度。
+
 ---
 
 ## 4. 表象：同一件事的两种画法

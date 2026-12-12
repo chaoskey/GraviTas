@@ -133,6 +133,8 @@ $$
 | 生成元 | $\hat A\psi=i\lim_{a\to0}\frac{U(a)\psi-\psi}{a}$，定义域为右端极限存在的那些 $\psi$ |
 | 地位 | 外部数学，本仓库不证；与 [D01](D01-spectral-theorem.md) 的谱定理、[D02](D02-gelfand-maurin.md) 的 Gelfand–Maurin 同级 |
 
+**表里的"单参数酉群"指三条**：群律 $U(a)U(b)=U(a+b)$ 且 $U(0)=\mathbb{1}$；酉性 $U(a)^{\dagger}=U(-a)$；以及对每个 $\psi$ 的强连续性 $\lVert U(a)\psi-\psi\rVert\to0$（$a\to0$）。**缺了强连续，生成元就不存在**，Stone 定理无从谈起。
+
 **它在做什么**：把"连续对称性"（群）与"可观测量"（自伴算子）焊在一起。以下取生成元为 §1 的 $\hat p$，得到的就是空间平移群。
 
 ---

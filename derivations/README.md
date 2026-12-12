@@ -64,7 +64,7 @@
 | D06 | 动量算子、平移算子与 Stone 定理：$K_p=-i\delta'$ 与 $\hat p=-i\partial_q$；Stone 定理（引用）；$T(a)=e^{-ia\hat p}$ 的作用、非对角核与共轭；动量基 $\langle q\lvert p\rangle=\frac{1}{\sqrt{2\pi}}e^{ipq}$、完备性与傅里叶对偶 | D00、D01、D02、D04、D05 | [D06](D06-momentum-translation-stone.md) | ✓ |
 | D07 | 指数映射与 BCH 三条闭式：$e^{tA}$ 四条运算律 + 共轭穿透律；$\mathrm{ad}_A$ 与 Hadamard 引理；两项截断、交换相位与三条 BCH 闭式 | D05（旁证 D06） | [D07](D07-exponential-map-and-bch.md) | ✓ |
 | D08 | **Weyl 关系与 Stone–von Neumann 定理**：Weyl 关系、半角形式、对称算子的乘法律、求导回到公理；SvN 的三条前提与唯一性（引用卡） | D00、D06、D07 | [D08](D08-weyl-stone-von-neumann.md) | ✓ |
-| D09 | 不确定关系 $\Delta q\,\Delta p\ge\frac{1}{2}$：Robertson 不等式，Cauchy–Schwarz 一行 | D00、D01、D03 | [D09](D09-uncertainty.md) | ✓ |
+| D09 | 不确定关系：Robertson (2)、位置–动量 (3)、薛定谔 (4) 与等号态 (5)；协方差与两类误解 | D00、D01、D03、D06（旁证） | [D09](D09-uncertainty.md) | ✓ |
 | D10 | Hamiltonian 与时间演化：$\hat H=\frac{\hat p^{2}}{2m}+V(\hat q)$、$e^{-i\hat Ht}$ 与欧氏化 | D00、D05、D06 | [D10](D10-hamiltonian.md) | ✓ |
 | D11 | 对易子 $[\hat p,f(\hat q)]=-if'(\hat q)$：把求导算子降格为乘法算子 | D00、D05、D06 | [D11](D11-commutator-p-fq.md) | ✓ |
 | D12 | 迹：$\mathrm{Tr}\,\hat A=\int dq\,\langle q\lvert\hat A\lvert q\rangle$（基无关） | D01、D02、D04 | [D12](D12-trace.md) | ✓ |
@@ -91,7 +91,7 @@
 | 1 | D01 谱定理 | D00 |
 | 2 | D02 核空间谱定理 | D00、D01 |
 | 3 | D03 Born 规则 | D00、D01、D02 |
-| 4 | D04 位置算子与位置表象、D09 不确定关系 | D04：D00、D01、D02、D03；D09：D00、D01、D03 |
+| 4 | D04 位置算子与位置表象、D09 不确定关系 | D04：D00、D01、D02、D03；D09：D00、D01、D03、D06（旁证） |
 | 5 | D05 函数演算与积分核、D12 迹 | D05：D00、D01、D02、D04；D12：D01、D02、D04 |
 | 6 | D06 动量与平移与 Stone、D07 指数映射与 BCH | D00、D01、D02、D04、D05（按卡所需）；D07 另有旁证 D06（同层内、编号更小） |
 | 7 | D08 Weyl 关系与 SvN、D10 Hamiltonian、D11 对易子公式 | D08：D00、D06、D07；D10：D00、D05、D06；D11：D00、D05、D06 |
