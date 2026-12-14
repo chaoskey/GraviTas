@@ -1,4 +1,4 @@
-# D17 · 能量表象与能级展开：$Z=\sum_n e^{-\beta E_n}$
+# D16 · 能量表象与能级展开：$Z=\sum_n e^{-\beta E_n}$
 
 > 建档 2026-11-08 · 上游：[D02](D02-gelfand-maurin.md)、[D05](D05-functional-calculus-and-kernel.md)、[D12](D12-trace.md)、[D10](D10-hamiltonian.md)、[D15](D15-density-matrix.md)
 > 下游：无卡片依赖

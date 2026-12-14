@@ -1,7 +1,7 @@
 # D15 · 密度矩阵与配分函数
 
 > 建档 2026-11-08 · 上游：[D12](D12-trace.md)、[D10](D10-hamiltonian.md)、[D14](D14-trace-is-loop.md)
-> 下游：[D16](D16-temperature-period.md)、[D17](D17-energy-basis.md)
+> 下游：[D16](D16-energy-basis.md)
 > 本卡补的是"纯态之外"的那一半：热平衡与混合态。
 
 ---

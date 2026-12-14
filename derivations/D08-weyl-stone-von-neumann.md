@@ -55,7 +55,7 @@ $$
 \Omega\,V(b)\,\Omega^{\dagger}=e^{ib\hat q_{\mathrm{Sch}}},
 $$
 
-其中 $\hat q_{\mathrm{Sch}}$ 是乘 $q$、$\hat p_{\mathrm{Sch}}=-i\partial_q$，作用在 $L^{2}(\mathbb{R})$ 上（薛定谔表示）。其中 $\hat q_{\mathrm{Sch}}$ 是乘 $q$、$\hat p_{\mathrm{Sch}}=-i\partial_q$，作用在 $L^{2}(\mathbb{R})$ 上（薛定谔表示）。可约时结论变成直和（带重数）；无穷自由度时 $U,V$ 不再是两族单参数酉群，定理无从陈述。
+其中 $\hat q_{\mathrm{Sch}}$ 是乘 $q$、$\hat p_{\mathrm{Sch}}=-i\partial_q$，作用在 $L^{2}(\mathbb{R})$ 上（薛定谔表示）。可约时结论变成直和（带重数）；无穷自由度时 $U,V$ 不再是两族单参数酉群，定理无从陈述。
 
 ---
 

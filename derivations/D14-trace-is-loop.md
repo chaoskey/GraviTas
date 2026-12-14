@@ -1,7 +1,7 @@
 # D14 · 迹即闭合路径：$\mathrm{Tr}\,e^{-\beta H}=\oint\mathcal{D}q\,e^{-S_E}$
 
 > 建档 2026-11-06 · 上游：[D02](D02-gelfand-maurin.md)、[D12](D12-trace.md)、[D13](D13-path-integral-representation.md)
-> 下游：[D15](D15-density-matrix.md)、[D16](D16-temperature-period.md)
+> 下游：[D15](D15-density-matrix.md)
 > 原为 [N002 §2.4](../notes/N002-finite-temperature-path-integral.md)，2026-11-06 移入网格。
 
 ---
@@ -87,6 +87,7 @@ $$
 3. **它是一个"结构性"结论，不是数值结论。** 它不告诉你 $Z$ 等于多少，只告诉你 $Z$ 长什么样。数值要靠高斯积分（自由场）或微扰/格点（相互作用）。
 4. **玻色/费米的周期与反周期由此而来。** 迹给出周期边界 $q(0)=q(\beta)$；若把 $q$ 换成费米场，取迹会带上 $(-1)^{F}$，给出反周期——这是 [N002 §5](../notes/N002-finite-temperature-path-integral.md) 里 $\omega_n=(2n+1)\pi T$ 的出处。
 5. **无限体积时发散。** 自由粒子的 $Z$ 带一个体积因子 $L$；取 $L\to\infty$ 时 $Z$ 发散，物理量要看比值（自由能密度）。
+6. **温度就是这一圈的长度。** $Z$ 里的 $\beta$ 同时是逆温度（$e^{-\beta E}$ 的权重）与虚时间的周长（$q(0)=q(\beta)$）——同一个数的两种身份，合起来就是"温度 = 周长倒数"：$\beta$ 大是长周期、低温，$\beta$ 小是短周期、高温，量子效应在短周期下被压扁。这也是霍金温度的入口（[N001 §2](../notes/N001-hawking-temperature.md) 里 $\beta=2\pi/\kappa$）。
 
 ---
 

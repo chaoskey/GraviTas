@@ -1,7 +1,7 @@
 # D13 · 路径积分表示：$\langle q_f\lvert e^{-\beta H}\lvert q_i\rangle=\int\mathcal{D}q\,e^{-S_E}$
 
 > 建档 2026-11-06 · 上游：[D00](D00-commutator-axiom.md)、[D02](D02-gelfand-maurin.md)、[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)、[D10](D10-hamiltonian.md)
-> 下游：[D14](D14-trace-is-loop.md)、[D16](D16-temperature-period.md)
+> 下游：[D14](D14-trace-is-loop.md)
 > 原为 [N002 §2.1–2.3](../notes/N002-finite-temperature-path-integral.md)，2026-11-06 移入网格。
 
 ---
