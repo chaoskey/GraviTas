@@ -1,7 +1,7 @@
 # D09 · 不确定关系：Robertson、薛定谔与等号态
 
 > 建档 2026-11-07 · 上游：[D00](D00-commutator-axiom.md)、[D01](D01-spectral-theorem.md)、[D03](D03-born-rule.md)、[D06](D06-momentum-translation-stone.md)（旁证）
-> 下游：[D20](D20-free-propagator.md)
+> 下游：[D10](D10-hamiltonian.md)
 > 原为 [N003 §5.1](../notes/N003-basis-and-operator-relations.md) 的一句话，2026-11-07 补全证明并移入网格。
 
 ---

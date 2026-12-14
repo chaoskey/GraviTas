@@ -1,7 +1,7 @@
-# D15 · 密度矩阵与配分函数
+# D14 · 密度矩阵与配分函数
 
-> 建档 2026-11-08 · 上游：[D12](D12-trace.md)、[D10](D10-hamiltonian.md)、[D14](D14-trace-is-loop.md)
-> 下游：[D16](D16-energy-basis.md)
+> 建档 2026-11-08 · 上游：[D11](D11-trace.md)、[D10](D10-hamiltonian.md)、[D13](D13-trace-is-loop.md)
+> 下游：[D15](D15-energy-basis.md)
 > 本卡补的是"纯态之外"的那一半：热平衡与混合态。
 
 ---
@@ -72,7 +72,7 @@ $Z$ 是所有热力学量的母函数：
 
 ## 4. 与路径积分的接口
 
-由 [D14](D14-trace-is-loop.md)：
+由 [D13](D13-trace-is-loop.md)：
 
 $$
 Z=\mathrm{Tr}\,e^{-\beta\hat H}=\oint_{q(0)=q(\beta)}\mathcal{D}q\;e^{-S_E[q]}

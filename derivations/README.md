@@ -47,7 +47,7 @@
 
 - 2026-12-08：**按已完成的前九篇文章对齐网格**。原 D08（迹）不是文章 D08 的内容，改由**新的 D08 Weyl 关系与 Stone–von Neumann 定理**占据（合并原 D10 Weyl 相位与原 D11 唯一性，两张旧卡闭号删除）；迹卡后移为 **D12**，原 D12（Hamiltonian）前移为 **D10**，原 D09（$[\hat p,f(\hat q)]$）后移为 **D11**；原 D17（不确定关系）前移为 **D09** 以对应文章 D09，原 D18（能量表象）前移为 **D17**。其余卡片编号不变，编号连续、没有缺口。同时把路径积分卡的动量核归一化改成与 D06 一致。
 
-- 2026-12-14：**按 D00–D10 十一篇文章对齐网格**。删去 D16「温度 = 周期的倒数」——其内容由 D14 的周期边界 $q(0)=q(\beta)$ 与 D15 的逆温度 $\beta$ 完全覆盖，温度=周长倒数的表述并入 **D14 §3 第 6 条**；原 D17 能量表象前移为 **D16**；新增 **D17 海森堡方程**、**D18 Ehrenfest 定理**、**D19 相互作用绘景**、**D20 自由传播子与波包扩散**，补上文章 D10 里尚未进网格的推导。编号连续、没有缺口。
+- 2026-12-14：**按 D00–D10 十一篇文章对齐网格**。文章 D10 的全部内容并入 **D10**（演化公设、薛定谔方程、海森堡方程、Ehrenfest 定理、相互作用绘景、$\hat H$ 的形式、自由传播子与波包扩散）；原先单独成卡的对易子公式、以及上一版临时补入的演化类卡片，因内容已被 D10 完全覆盖而**闭号删除**；其后的统计类卡片整体前移，编号连续、没有缺口。
 
 > 上面各条只记"做过什么"，不列当时的编号——当前编号一律以本节上方的网格表为准。
 
@@ -67,17 +67,12 @@
 | D07 | 指数映射与 BCH 三条闭式：$e^{tA}$ 四条运算律 + 共轭穿透律；$\mathrm{ad}_A$ 与 Hadamard 引理；两项截断、交换相位与三条 BCH 闭式 | D05（旁证 D06） | [D07](D07-exponential-map-and-bch.md) | ✓ |
 | D08 | **Weyl 关系与 Stone–von Neumann 定理**：Weyl 关系、半角形式、对称算子的乘法律、求导回到公理；SvN 的三条前提与唯一性（引用卡） | D00、D06、D07 | [D08](D08-weyl-stone-von-neumann.md) | ✓ |
 | D09 | 不确定关系：Robertson (2)、位置–动量 (3)、薛定谔 (4) 与等号态 (5)；协方差与两类误解 | D00、D01、D03、D06（旁证） | [D09](D09-uncertainty.md) | ✓ |
-| D10 | Hamiltonian 与时间演化：$\hat H=\frac{\hat p^{2}}{2m}+V(\hat q)$、$e^{-i\hat Ht}$ 与欧氏化 | D00、D05、D06 | [D10](D10-hamiltonian.md) | ✓ |
-| D11 | 对易子 $[\hat p,f(\hat q)]=-if'(\hat q)$：把求导算子降格为乘法算子 | D00、D05、D06 | [D11](D11-commutator-p-fq.md) | ✓ |
-| D12 | 迹：$\mathrm{Tr}\,\hat A=\int dq\,\langle q\lvert\hat A\lvert q\rangle$（基无关） | D01、D02、D04 | [D12](D12-trace.md) | ✓ |
-| D13 | 路径积分表示：$\langle q_f\lvert e^{-\beta H}\lvert q_i\rangle=\int\mathcal{D}q\,e^{-S_E}$ | D00、D02、D05、D06、D10（默认 D01） | [D13](D13-path-integral-representation.md) | ✓ |
-| D14 | 迹即闭合路径：$\mathrm{Tr}\,e^{-\beta H}=\oint\mathcal{D}q\,e^{-S_E}$ | D02、D12、D13（默认 D01） | [D14](D14-trace-is-loop.md) | ✓ |
-| D15 | 密度矩阵与配分函数：$\rho=e^{-\beta H}/Z$、$Z=\mathrm{Tr}\,e^{-\beta H}$ | D12、D10、D14 | [D15](D15-density-matrix.md) | ✓ |
-| D16 | 能量表象与能级展开：$Z=\sum_n e^{-\beta E_n}$，热核 $\sum_n e^{-\beta E_n}\psi_n(q_f)\psi_n^{*}(q_i)$ | D02、D05、D12、D10、D15 | [D16](D16-energy-basis.md) | ✓ |
-| D17 | 海森堡方程：$i\frac{d}{dt}\hat A_H=[\hat A_H,\hat H]$，取期望值得 $\frac{d}{dt}\langle\hat A\rangle=i\langle[\hat H,\hat A]\rangle$ | D10、D05（默认） | [D17](D17-heisenberg-equation.md) | ✓ |
-| D18 | Ehrenfest 定理：$\frac{d}{dt}\langle\hat q\rangle=\frac{\langle\hat p\rangle}{m}$、$\frac{d}{dt}\langle\hat p\rangle=-\langle V'(\hat q)\rangle$ | D17、D11、D10 | [D18](D18-ehrenfest.md) | ✓ |
-| D19 | 相互作用绘景：$i\partial_t\lvert\psi_I\rangle=\hat V_I\lvert\psi_I\rangle$，期望值不变 | D10、D05（默认）、D17（旁证） | [D19](D19-interaction-picture.md) | ✓ |
-| D20 | 自由传播子与波包扩散：$K(q,q';t)=\bigl(\frac{m}{2\pi it}\bigr)^{1/2}e^{im(q-q')^{2}/2t}$、$\Delta q(t)^{2}=\sigma^{2}+(\Delta p\,t/m)^{2}$ | D06、D09、D10、D05（默认） | [D20](D20-free-propagator.md) | ✓ |
+| D10 | Hamiltonian 与时间演化（覆盖文章 D10）：演化公设、薛定谔方程、海森堡方程、Ehrenfest、相互作用绘景、$\hat H$ 的形式、自由传播子与波包扩散 | D00、D05、D06、D09 | [D10](D10-hamiltonian.md) | ✓ |
+| D11 | 迹：$\mathrm{Tr}\,\hat A=\int dq\,\langle q\lvert\hat A\lvert q\rangle$（基无关） | D01、D02、D04 | [D11](D11-trace.md) | ✓ |
+| D12 | 路径积分表示：$\langle q_f\lvert e^{-\beta H}\lvert q_i\rangle=\int\mathcal{D}q\,e^{-S_E}$ | D00、D02、D05、D06、D10（默认 D01） | [D12](D12-path-integral-representation.md) | ✓ |
+| D13 | 迹即闭合路径：$\mathrm{Tr}\,e^{-\beta H}=\oint\mathcal{D}q\,e^{-S_E}$ | D02、D11、D12（默认 D01） | [D13](D13-trace-is-loop.md) | ✓ |
+| D14 | 密度矩阵与配分函数：$\rho=e^{-\beta H}/Z$、$Z=\mathrm{Tr}\,e^{-\beta H}$ | D11、D10、D13 | [D14](D14-density-matrix.md) | ✓ |
+| D15 | 能量表象与能级展开：$Z=\sum_n e^{-\beta E_n}$，热核 $\sum_n e^{-\beta E_n}\psi_n(q_f)\psi_n^{*}(q_i)$ | D02、D05、D11、D10、D14 | [D15](D15-energy-basis.md) | ✓ |
 
 **状态含义**：✓ 已逐行核对；○ 草稿；✗ 已废弃（并在"全文"列写明去哪找）。
 
@@ -97,21 +92,21 @@
 | 2 | D02 核空间谱定理 | D00、D01 |
 | 3 | D03 Born 规则 | D00、D01、D02 |
 | 4 | D04 位置算子与位置表象、D09 不确定关系 | D04：D00、D01、D02、D03；D09：D00、D01、D03、D06（旁证） |
-| 5 | D05 函数演算与积分核、D12 迹 | D05：D00、D01、D02、D04；D12：D01、D02、D04 |
+| 5 | D05 函数演算与积分核、D11 迹 | D05：D00、D01、D02、D04；D11：D01、D02、D04 |
 | 6 | D06 动量与平移与 Stone、D07 指数映射与 BCH | D00、D01、D02、D04、D05（按卡所需）；D07 另有旁证 D06（同层内、编号更小） |
-| 7 | D08 Weyl 关系与 SvN、D10 Hamiltonian、D11 对易子公式 | D08：D00、D06、D07；D10：D00、D05、D06；D11：D00、D05、D06 |
-| 8 | D13 路径积分、D17 海森堡方程、D20 自由传播子与波包扩散 | D13：D00、D02、D05、D06、D10（默认 D01）；D17：D10、D05（默认）；D20：D06、D09、D10、D05（默认） |
-| 9 | D14 迹即闭合路径、D18 Ehrenfest 定理、D19 相互作用绘景 | D14：D02、D12、D13（默认 D01）；D18：D17、D11、D10；D19：D10、D05（默认）、D17（旁证） |
-| 10 | D15 密度矩阵 | D12、D10、D14 |
-| 11 | D16 能量表象 | D02、D05、D12、D10、D15 |
+| 7 | D08 Weyl 关系与 SvN、D10 Hamiltonian 与时间演化 | D08：D00、D06、D07；D10：D00、D05、D06、D09 |
+| 8 | D12 路径积分 | D00、D02、D05、D06、D10（默认 D01） |
+| 9 | D13 迹即闭合路径 | D02、D11、D12（默认 D01） |
+| 10 | D14 密度矩阵 | D11、D10、D13 |
+| 11 | D15 能量表象 | D02、D05、D11、D10、D14 |
 
 **这张表的用法**：只要每一行的"输入"列里出现的编号都**小于**本行编号，全表就自洽。**加卡片之前先查这一列**，否则就要重排。
 
 **三条主干**：
 
 - **代数主干**：D07 → D08（从指数映射与 BCH 到 Weyl 关系与表示唯一性）；
-- **表象主干**：D06 → D13 → D14（从动量、平移、平面波与完备性到路径积分到取迹）；
-- **统计主干**：D05、D06 → D13 → D14 → D15 → D16（从乘积核与平面波到路径积分、取迹、配分函数与能级展开）。
+- **表象主干**：D06 → D12 → D13（从动量、平移、平面波与完备性到路径积分到取迹）；
+- **统计主干**：D05、D06 → D12 → D13 → D14 → D15（从乘积核与平面波到路径积分、取迹、配分函数与能级展开）。
 
 **D01、D02 是地基**：两张引用卡，不证但被多处默认使用。**D06 另含一条外部输入**（Stone 定理），**D08 另含一条外部输入**（Stone–von Neumann 定理）。
 

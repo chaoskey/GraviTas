@@ -378,7 +378,7 @@ $$
 [\hat p,g(\hat q)]=-i\,g'(\hat q)
 $$
 
-不确定关系的证明（Cauchy–Schwarz + 对易子）见 [D09](../derivations/D09-uncertainty.md)；对易子公式的镜像来源见 [D11](../derivations/D11-commutator-p-fq.md)。
+不确定关系的证明（Cauchy–Schwarz + 对易子）见 [D09](../derivations/D09-uncertainty.md)；对易子公式的镜像来源见 [D10](../derivations/D10-hamiltonian.md) §3。
 
 ### 5.2 迹（基无关）
 

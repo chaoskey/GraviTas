@@ -1,6 +1,6 @@
 # N005 · 单粒子量子力学的算子地基
 
-> 写于 2026-11-08 · 关联：全部 21 张推导卡片（[D00](../derivations/D00-commutator-axiom.md)–[D20](../derivations/D20-free-propagator.md)），网格见 [derivations/README](../derivations/README.md)
+> 写于 2026-11-08 · 关联：全部 16 张推导卡片（[D00](../derivations/D00-commutator-axiom.md)–[D15](../derivations/D15-energy-basis.md)），网格见 [derivations/README](../derivations/README.md)
 > 目标：把网格里的**所有结论**用白话讲一遍。**不证**——证明在卡片里，这里只讲"它在说什么""它用在哪""坑在哪"。
 > 用途：读完这一页，应当能独立复述每一条结论，并知道去哪找它的证明。
 > 约定：$\hbar=1$、$k_{\mathrm{B}}=1$；$[\hat q,\hat p]=i$；$q$ 既是坐标也是本征值，需要第二个位置标签时用 $q'$。
@@ -14,10 +14,11 @@
 **四层结构**：
 
 - **公理**：D00 对易关系（附：谱与自伴的定义、接口约定）；D03 态与 Born 规则。
-- **地基**：D01 谱定理 → D02 核空间谱定理 → D04 位置算子与位置表象 → D05 函数演算与积分核（含核、对角判据、乘积核）；另有 D03 Born 规则（用到 D02 的广义本征态密度）、D12 迹、D08 唯一性。
-- **代数**：D07 指数映射与 BCH 三条闭式 → D11 对易子公式；另有 D09 不确定关系。
+- **地基**：D01 谱定理 → D02 核空间谱定理 → D04 位置算子与位置表象 → D05 函数演算与积分核（含核、对角判据、乘积核）；另有 D03 Born 规则（用到 D02 的广义本征态密度）、D11 迹、D08 唯一性。
+- **代数**：D07 指数映射与 BCH 三条闭式 → D08 Weyl 关系与表示唯一性；另有 D09 不确定关系。
 - **表象**：D06 动量算子（核、微分形式、平移）→ D06 平面波与动量完备性 → D08 Weyl 关系与表示唯一性。
-- **统计**：D10 Hamiltonian 与演化 → D17 海森堡方程、D18 Ehrenfest 定理、D19 相互作用绘景、D20 自由传播子 → D13 路径积分 → D14 迹即闭合路径 → D15 密度矩阵与配分函数 → D16 能级展开。
+- **演化**：D10 Hamiltonian 与时间演化（演化公设、薛定谔、海森堡、Ehrenfest、相互作用、自由传播子与波包）。
+- **统计**：D10 → D12 路径积分 → D13 迹即闭合路径 → D14 密度矩阵与配分函数 → D15 能级展开。
 
 **读法**：每一节先给一句白话，再给式子，再给"卡片出处"。**卡片的编号即拓扑序**——任何一张的输入都比它自己小。
 
@@ -290,7 +291,7 @@ $$
 
 **白话**：两个算子相乘，等于"中间插一张快照再积分"——就是连续版矩阵乘法。连乘 $N$ 次就有 $N-1$ 个中途位置，取极限就是一条路径：**路径积分的代数引擎就是这一条**。
 
-### 2.6 迹（[D12](../derivations/D12-trace.md)）
+### 2.6 迹（[D11](../derivations/D11-trace.md)）
 
 **白话**：迹就是"对角元之和"，而且**跟选哪组基无关**。
 
@@ -324,25 +325,7 @@ $$
 
 ## 3. 算子代数：算子的"四则运算"
 
-### 3.1 对易子公式（[D11](../derivations/D11-commutator-p-fq.md)）
-
-$$
-\bigl[\hat p,f(\hat q)\bigr]=-i\,f'(\hat q)
-$$
-
-**白话**：$\hat p$ 作用在"$\hat q$ 的函数"上，等于求导。
-
-**镜像版**：$[\hat q,g(\hat p)]=i\,g'(\hat p)$，符号相反——**这是最常见的错处**。
-
-**Jacobi 恒等式**（同卡）：
-
-$$
-\bigl[A,[B,C]\bigr]+\bigl[B,[C,A]\bigr]+\bigl[C,[A,B]\bigr]=0
-$$
-
-所有推导都默认它在用；$\mathrm{ad}_A$ 能当"求导"使，靠的就是这一条。
-
-### 3.2 指数映射与 BCH 三条闭式（[D07](../derivations/D07-exponential-map-and-bch.md)）
+### 3.1 指数映射与 BCH 三条闭式（[D07](../derivations/D07-exponential-map-and-bch.md)）
 
 **白话**：把两个指数算子相乘或交换次序，代价是一串**嵌套对易子**；一旦这串对易子退化成一个**数**，代价就塌成一个标量因子，并且可以精确分给两半。
 
@@ -396,7 +379,7 @@ $$
 
 **一句话记住分工**：$c/2$ 是"单一次序相对中点"，$c$ 是"两个次序之间"；前者要连续参数，后者只要代数。
 
-### 3.3 不确定关系（[D09](../derivations/D09-uncertainty.md)）
+### 3.2 不确定关系（[D09](../derivations/D09-uncertainty.md)）
 
 $$
 \Delta q\,\Delta p\ge\frac{1}{2}
@@ -492,13 +475,13 @@ $$
 
 **欧氏化**：$\beta=it$ 把"振荡" $e^{-iHt}$ 换成"衰减" $e^{-\beta H}$——这是下面全部内容的起点。
 
-**三种写法，一个对象。** 态随 $t$ 走（薛定谔，D10）；把时间依赖搬到算子上（海森堡，[D17](../derivations/D17-heisenberg-equation.md)）：$\hat A_H=\hat U^{\dagger}\hat A\hat U$ 满足 $i\frac{d}{dt}\hat A_H=[\hat A_H,\hat H]$，取期望值就是 $\frac{d}{dt}\langle\hat A\rangle=i\langle[\hat H,\hat A]\rangle$；把可解的 $\hat H_0$ 挂到算子上、只把微扰留给态（相互作用，[D19](../derivations/D19-interaction-picture.md)）：$i\partial_t\lvert\psi_I\rangle=\hat V_I\lvert\psi_I\rangle$。
+**三种写法，一个对象。** 态随 $t$ 走（薛定谔）；把时间依赖搬到算子上（海森堡）：$\hat A_H=\hat U^{\dagger}\hat A\hat U$ 满足 $i\frac{d}{dt}\hat A_H=[\hat A_H,\hat H]$，取期望值就是 $\frac{d}{dt}\langle\hat A\rangle=i\langle[\hat H,\hat A]\rangle$；把可解的 $\hat H_0$ 挂到算子上、只把微扰留给态（相互作用）：$i\partial_t\lvert\psi_I\rangle=\hat V_I\lvert\psi_I\rangle$。三者都在 [D10](../derivations/D10-hamiltonian.md) §2、§4。
 
-**期望值走经典方程。** 取 $\hat A=\hat q,\hat p$（[D18](../derivations/D18-ehrenfest.md)）：$\frac{d}{dt}\langle\hat q\rangle=\frac{\langle\hat p\rangle}{m}$、$\frac{d}{dt}\langle\hat p\rangle=-\langle V'(\hat q)\rangle$。注意只是期望值的方程，不等于经典力学成立（$\langle V'\rangle\neq V'(\langle\hat q\rangle)$，除非窄波包）。
+**期望值走经典方程。** 取 $\hat A=\hat q,\hat p$（[D10](../derivations/D10-hamiltonian.md) §3）：$\frac{d}{dt}\langle\hat q\rangle=\frac{\langle\hat p\rangle}{m}$、$\frac{d}{dt}\langle\hat p\rangle=-\langle V'(\hat q)\rangle$。注意只是期望值的方程，不等于经典力学成立（$\langle V'\rangle\neq V'(\langle\hat q\rangle)$，除非窄波包）。
 
-**解到底：自由粒子。** 传播子 $K(q,q';t)=\bigl(\frac{m}{2\pi it}\bigr)^{1/2}e^{im(q-q')^{2}/2t}$，由动量完备性与一次高斯积分得到（[D20](../derivations/D20-free-propagator.md)）；高斯波包演化后仍是高斯，宽度 $\Delta q(t)^{2}=\sigma^{2}+(\Delta p\,t/m)^{2}$——不确定性不会越等越紧。
+**解到底：自由粒子。** 传播子 $K(q,q';t)=\bigl(\frac{m}{2\pi it}\bigr)^{1/2}e^{im(q-q')^{2}/2t}$，由动量完备性与一次高斯积分得到；高斯波包演化后仍是高斯，宽度 $\Delta q(t)^{2}=\sigma^{2}+(\Delta p\,t/m)^{2}$——不确定性不会越等越紧（[D10](../derivations/D10-hamiltonian.md) §6）。
 
-### 5.2 路径积分（[D13](../derivations/D13-path-integral-representation.md)）
+### 5.2 路径积分（[D12](../derivations/D12-path-integral-representation.md)）
 
 $$
 \langle q_f\lvert e^{-\beta\hat H}\lvert q_i\rangle
@@ -513,7 +496,7 @@ $$
 
 **记住**：测度自带归一化 $\prod(m/2\pi\varepsilon)^{1/2}$，丢了就错；端点不是零，是 $q_i,q_f$。
 
-### 5.3 迹即闭合路径（[D14](../derivations/D14-trace-is-loop.md)）
+### 5.3 迹即闭合路径（[D13](../derivations/D13-trace-is-loop.md)）
 
 $$
 Z=\mathrm{Tr}\,e^{-\beta\hat H}
@@ -522,11 +505,11 @@ $$
 
 **白话**：取迹就是把路径的两端**焊起来**——于是路径变成闭合的环。
 
-**为什么能焊**：因为迹与基无关（[D12](../derivations/D12-trace.md)），可以放心在 $q$ 基下取。
+**为什么能焊**：因为迹与基无关（[D11](../derivations/D11-trace.md)），可以放心在 $q$ 基下取。
 
 **温度就是这一圈的长度**：$Z$ 里的 $\beta$ 同时是逆温度与虚时间周长（$q(0)=q(\beta)$），所以低温 = 长周期、高温 = 短周期；霍金温度的 $\beta=2\pi/\kappa$ 就是这句话的弯曲时空版本。
 
-### 5.4 密度矩阵与配分函数（[D15](../derivations/D15-density-matrix.md)）
+### 5.4 密度矩阵与配分函数（[D14](../derivations/D14-density-matrix.md)）
 
 $$
 \rho=\frac{e^{-\beta\hat H}}{Z},
@@ -544,7 +527,7 @@ $$
 
 **$Z$ 是母函数**：$F=-\frac1\beta\ln Z$、$E=-\partial_\beta\ln Z$、$S=\beta(E-F)$。
 
-### 5.5 能级展开（[D16](../derivations/D16-energy-basis.md)）
+### 5.5 能级展开（[D15](../derivations/D15-energy-basis.md)）
 
 $$
 Z=\sum_n e^{-\beta E_n},

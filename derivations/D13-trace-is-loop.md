@@ -1,7 +1,7 @@
-# D14 · 迹即闭合路径：$\mathrm{Tr}\,e^{-\beta H}=\oint\mathcal{D}q\,e^{-S_E}$
+# D13 · 迹即闭合路径：$\mathrm{Tr}\,e^{-\beta H}=\oint\mathcal{D}q\,e^{-S_E}$
 
-> 建档 2026-11-06 · 上游：[D02](D02-gelfand-maurin.md)、[D12](D12-trace.md)、[D13](D13-path-integral-representation.md)
-> 下游：[D15](D15-density-matrix.md)
+> 建档 2026-11-06 · 上游：[D02](D02-gelfand-maurin.md)、[D11](D11-trace.md)、[D12](D12-path-integral-representation.md)
+> 下游：[D14](D14-density-matrix.md)
 > 原为 [N002 §2.4](../notes/N002-finite-temperature-path-integral.md)，2026-11-06 移入网格。
 
 ---
@@ -27,7 +27,7 @@ $$
 
 ### 1.1 第一步：迹是"对角元之和"
 
-由 [D12](D12-trace.md) §0，迹在位置基下就是对角元之和：
+由 [D11](D11-trace.md) §0，迹在位置基下就是对角元之和：
 
 $$
 Z(\beta)=\mathrm{Tr}\,e^{-\beta H}=\int dq\;\langle q\lvert e^{-\beta H}\lvert q\rangle
