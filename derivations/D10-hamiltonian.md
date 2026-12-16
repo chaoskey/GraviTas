@@ -1,7 +1,7 @@
 # D10 · Hamiltonian 与时间演化
 
-> 建档 2026-11-08 · 上游：[D00](D00-commutator-axiom.md)、[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)、[D09](D09-uncertainty.md)
-> 下游：[D12](D12-path-integral-representation.md)、[D14](D14-density-matrix.md)、[D15](D15-energy-basis.md)
+> 建档 2026-11-08 · 上游：[D00](D00-commutator-axiom.md)、[D01](D01-spectral-theorem.md)、[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)、[D08](D08-weyl-stone-von-neumann.md)（旁证）、[D09](D09-uncertainty.md)
+> 下游：[D11](D11-path-integral.md)、[D12](D12-density-matrix.md)、[D13](D13-energy-basis.md)
 > 本卡覆盖文章 D10 的全部内容：演化公设、薛定谔方程、海森堡方程、Ehrenfest 定理、相互作用绘景、$\hat H$ 的形式与自由粒子。
 
 ---
@@ -68,6 +68,14 @@ $$
 
 **公设。** 本文对动力学的全部假设是 (1)：$\lvert\psi(t)\rangle=\hat U(t)\lvert\psi(0)\rangle$，$\hat U(t)=e^{-i\hat Ht}$，$\hat H$ 自伴。
 
+**这族算子确实是强连续单参数酉群。** 由函数演算（[D05](D05-functional-calculus-and-kernel.md) §1.2、§2.3）得酉性与群律；强连续性由谱分解（[D01](D01-spectral-theorem.md) §1）按控制收敛给出：$\int\lvert e^{-i\lambda t}-1\rvert^{2}\,d\mu_{\psi}(\lambda)\to0$。三条齐备：
+
+1. **保概率（酉）**：$\hat U(t)^{\dagger}\hat U(t)=1\!\!1$，等价地 $\lVert\hat U(t)\psi\rVert=\lVert\psi\rVert$；
+2. **群律**：$\hat U(t)\hat U(s)=\hat U(t+s)$，且 $\hat U(0)=1\!\!1$；
+3. **强连续**：$t\to0$ 时 $\hat U(t)\psi\to\psi$（对每个 $\psi$，按范数收敛）。
+
+三条合起来正是**强连续单参数酉群**；群律的含义是"先挪 $s$ 再挪 $t$ 等于一次挪 $t+s$"。
+
 **生成元由 Stone 定理定出。** [D06](D06-momentum-translation-stone.md) §2 的 Stone 定理说：任何强连续单参数酉群都可写成 $e^{-it\hat A}$，$\hat A$ 自伴且由群唯一确定，且
 
 $$
@@ -75,6 +83,17 @@ $$
 $$
 
 把公设代进去（$\dot{\hat U}(0)=-i\hat H$），得 $\hat A=\hat H$：**$\hat H$ 生成时间平移**。
+
+**为什么生成元必须自伴。** 对 $\hat U(t)^{\dagger}=\hat U(-t)$ 在 $t=0$ 求导：
+
+$$
+\hat U(t)^{\dagger}=\hat U(-t)
+\Longrightarrow\bigl(\dot{\hat U}(0)\bigr)^{\dagger}=-\dot{\hat U}(0)
+\Longrightarrow(-i\hat A)^{\dagger}=i\hat A
+\Longrightarrow\hat A=\hat A^{\dagger}.
+$$
+
+反过来，自伴的 $\hat H$ 由 [D05](D05-functional-calculus-and-kernel.md) §2.3 的酉判据保证 $e^{-i\hat Ht}$ 是酉算子。**自伴等价于"概率不随时间变"。** 显式保留 $\hbar$ 时生成元是 $\hat H/\hbar$。
 
 **群 $\to$ 方程。** 对 $\psi_0\in D(\hat H)$：
 
@@ -107,6 +126,8 @@ $$
 $$
 
 故 $\lvert\chi(t)\rangle\equiv\lvert\chi(0)\rangle=\lvert\psi_0\rangle$，即 (1)。**两种表述等价。**
+
+**(2) 只在 $\lvert\psi\rangle\in D(\hat H)$ 时有意义**：不在定义域里的态照样有 $\hat U(t)\psi$，但不满足方程。$\hat U$ 是酉群，反向演化 $\hat U(-t)$ 存在，因此动力学是可逆的。
 
 ---
 
@@ -203,6 +224,8 @@ $$
 
 两式合起来就是 (4)。
 
+**守恒量与对易子。** 若 $\hat A$ 不显含时间且 $[\hat A,\hat H]=0$，则 $\hat A_H(t)=\hat A$，由 (3) 得 $\frac{d}{dt}\langle\hat A\rangle=0$；反之，若对一切态都有 $\frac{d}{dt}\langle\hat A\rangle=0$，则 $[\hat A,\hat H]=0$。若 $\hat A$ 显含时间，还要加 $(\partial_t\hat A)_H$ 一项。取 $\hat A=\hat H$ 得能量守恒——这是时间平移对称的量子版本。
+
 ---
 
 ## 4. 相互作用绘景
@@ -232,7 +255,11 @@ i\partial_t\lvert\psi_I\rangle
 \end{align}
 $$
 
-即 (5)。三种绘景是同一个酉变换的三种选法：$\hat W=1\!\!1$（薛定谔）、$\hat W=\hat U^{\dagger}$（海森堡）、$\hat W=e^{i\hat H_0t}$（相互作用）。
+即 (5)。
+
+**$\hat V_I$ 的形式。** 若 $\hat V=V(\hat q)$，则 $\hat V_I(t)=V(\hat q_{H_0}(t))$，其中 $\hat q_{H_0}(t)\equiv e^{i\hat H_0t}\hat q\,e^{-i\hat H_0t}$：它就是"只按 $\hat H_0$ 自由运动时势能如何随时间变"。$\hat V$ 小时，相互作用绘景把"已知的快演化"从态里扣掉，剩下的慢变化才适合做微扰展开（展开本身属下游）。
+
+三种绘景是同一个酉变换的三种选法：$\hat W=1\!\!1$（薛定谔）、$\hat W=\hat U^{\dagger}$（海森堡）、$\hat W=e^{i\hat H_0t}$（相互作用）。
 
 ---
 
@@ -242,7 +269,7 @@ $\hat H=\frac{\hat p^{2}}{2m}+V(\hat q)$ 由三条要求逼出：
 
 | 要求 | 逼出的部分 |
 |---|---|
-| 平移由某个自伴算子生成（[D06](D06-momentum-translation-stone.md)） | 动能必须是 $\hat p$ 的函数，最低阶是 $\hat p^{2}/2m$ |
+| 空间平移由某个自伴算子生成；平移不变要求 $[\hat H,T(a)]=0$（[D06](D06-momentum-translation-stone.md) §2–§3） | 动能只依赖 $\hat p$；最低阶是 $\hat p^{2}/2m$ |
 | 经典极限要回到 $V(q)$ | 位能是 $\hat q$ 的函数 $V(\hat q)$，在 $q$ 基对角（[D05](D05-functional-calculus-and-kernel.md)） |
 | 概率守恒（演化必须酉） | $\hat H$ 必须**自伴**（[D05](D05-functional-calculus-and-kernel.md) §2 的酉判据） |
 
@@ -254,6 +281,10 @@ $$
 $$
 
 最低阶就是 $p^{2}/2m$——"低能下高次项可以忽略"，不是"自然界只有二次"。
+
+**两个例子。** 自由粒子 $V=0$：$\hat H=\hat p^{2}/2m$，$\sigma(\hat H)=[0,\infty)$ 为连续谱（[D01](D01-spectral-theorem.md) §2 的谱即支撑）。谐振子 $V=\frac12m\omega^{2}\hat q^{2}$：谱是离散的等间距能级（离散性可由 [D01](D01-spectral-theorem.md) §2–§3 读出；等间距要解具体方程）。
+
+**自伴不等于"这是我们的世界"。** 自伴只保证演化是酉的；$\hat H$ 的具体形式编码质量、外场与相互作用，是物理输入。本文能给的只是"必须自伴、必须由 $\hat p$ 与 $\hat q$ 搭成、最低阶是二次"这三条骨架。
 
 ---
 

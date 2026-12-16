@@ -1,6 +1,6 @@
 # N005 · 单粒子量子力学的算子地基
 
-> 写于 2026-11-08 · 关联：全部 16 张推导卡片（[D00](../derivations/D00-commutator-axiom.md)–[D15](../derivations/D15-energy-basis.md)），网格见 [derivations/README](../derivations/README.md)
+> 写于 2026-11-08 · 关联：全部 14 张推导卡片（[D00](../derivations/D00-commutator-axiom.md)–[D13](../derivations/D13-energy-basis.md)），网格见 [derivations/README](../derivations/README.md)
 > 目标：把网格里的**所有结论**用白话讲一遍。**不证**——证明在卡片里，这里只讲"它在说什么""它用在哪""坑在哪"。
 > 用途：读完这一页，应当能独立复述每一条结论，并知道去哪找它的证明。
 > 约定：$\hbar=1$、$k_{\mathrm{B}}=1$；$[\hat q,\hat p]=i$；$q$ 既是坐标也是本征值，需要第二个位置标签时用 $q'$。
@@ -14,11 +14,11 @@
 **四层结构**：
 
 - **公理**：D00 对易关系（附：谱与自伴的定义、接口约定）；D03 态与 Born 规则。
-- **地基**：D01 谱定理 → D02 核空间谱定理 → D04 位置算子与位置表象 → D05 函数演算与积分核（含核、对角判据、乘积核）；另有 D03 Born 规则（用到 D02 的广义本征态密度）、D11 迹、D08 唯一性。
+- **地基**：D01 谱定理 → D02 核空间谱定理 → D04 位置算子与位置表象 → D05 函数演算与积分核（含核、对角判据、乘积核）；另有 D03 Born 规则（用到 D02 的广义本征态密度）、D08 唯一性，以及 D11 中的迹。
 - **代数**：D07 指数映射与 BCH 三条闭式 → D08 Weyl 关系与表示唯一性；另有 D09 不确定关系。
 - **表象**：D06 动量算子（核、微分形式、平移）→ D06 平面波与动量完备性 → D08 Weyl 关系与表示唯一性。
 - **演化**：D10 Hamiltonian 与时间演化（演化公设、薛定谔、海森堡、Ehrenfest、相互作用、自由传播子与波包）。
-- **统计**：D10 → D12 路径积分 → D13 迹即闭合路径 → D14 密度矩阵与配分函数 → D15 能级展开。
+- **统计**：D10 → D11 路径积分与配分函数 → D12 密度矩阵与热力学 → D13 能量表象与热核谱展开。
 
 **读法**：每一节先给一句白话，再给式子，再给"卡片出处"。**卡片的编号即拓扑序**——任何一张的输入都比它自己小。
 
@@ -291,7 +291,7 @@ $$
 
 **白话**：两个算子相乘，等于"中间插一张快照再积分"——就是连续版矩阵乘法。连乘 $N$ 次就有 $N-1$ 个中途位置，取极限就是一条路径：**路径积分的代数引擎就是这一条**。
 
-### 2.6 迹（[D11](../derivations/D11-trace.md)）
+### 2.6 迹（[D11](../derivations/D11-path-integral.md) §4.1）
 
 **白话**：迹就是"对角元之和"，而且**跟选哪组基无关**。
 
@@ -319,7 +319,7 @@ $$
 - **不可约**：不能拆开（可约 = 几份拷贝堆在一起）；
 - **酉等价**：差一个保长度的换基，物理一样。
 
-**它意味着**：$\hat q\to q$、$\hat p\to-i\partial_q$ 不是"挑了个方便的"，是**唯一**的选择（差等价）。所以 D06 的平面波是**定理**不是约定。
+**它意味着**：$\hat q\to q$、$\hat p\to-i\partial_q$ 不是"挑了个方便的"，是**唯一**的选择（差等价）。所以 D06 的平面波是**定理**不是约定。位置表象、$\sigma(\hat q)=\mathbb R$ 与谱简单性，也不再是 [D04](../derivations/D04-position-eigen-equation.md) 的模型输入，而是由不可约性 + Weyl 关系逼成的结论。可约时是带重数的直和：多一个自由度（$L^2(\mathbb R^n)$）与多一份重数（自旋，如 $L^2(\mathbb R)\otimes\mathbb C^2$）是两回事。装备空间 $\Phi\subset\mathcal H\subset\Phi^\times$ 只是同一个 $\mathcal H$ 的内外两层，不是另一个态空间。
 
 **它何时失效**：无穷自由度（量子场论）——表示不唯一，Fock 只是一个选择，真空/热态/$\theta$ 真空互不等价。
 
@@ -397,6 +397,8 @@ $$
 
 **两条边界**：它是态的性质，不是测量扰动；能量–时间不能照搬，时间不是自伴算子，要按 Mandelstam–Tamm 定义时间宽度。
 
+**精确含义**：$\Delta A=0\iff\psi$ 是 $\hat A$ 的本征态；对 $\hat q,\hat p$，高斯态取等 $\Delta q\,\Delta p=1/2$，且 $\operatorname{Re}\mu=0$ 的共线条件是充分的。
+
 ---
 
 ## 4. 表象：同一件事的两种画法
@@ -426,6 +428,8 @@ $$
 **它同样是定理不是定义**：积分核是从 $[\hat q,\hat p]=i$ 夹上位置基解分布方程得到的（[D06](../derivations/D06-momentum-translation-stone.md) §1），微分形式是它作用到波函数上的推论。定义只有 [D00](../derivations/D00-commutator-axiom.md)。
 
 **方向陷阱**：**态标签**随 $e^{-ia\hat p}$ 往 $+a$ 走，**波函数自变量**却往 $-a$ 走（$\psi(q-a)$ 是图像右移）。两者不矛盾，差一个符号；判据是"波包往哪边跑"。
+
+**对偶**：与空间平移对偶的是相位调制群 $e^{ik\hat q}$：$\psi(q)\mapsto e^{ikq}\psi(q)$，积分核为 $e^{ikq'}\delta(q'-q'')$，生成元是 $\hat q$（[D06](../derivations/D06-momentum-translation-stone.md) §5）。
 
 ### 4.2 平面波、完备性与傅里叶（[D06](../derivations/D06-momentum-translation-stone.md) §4）
 
@@ -457,6 +461,8 @@ $$
 
 **为什么用指数形式**：$\hat q,\hat p$ 无界，"乘积相减"要交代定义域；指数化后两边都是有界酉算子，处处有定义。而"存在且唯一"的表示结论来自 [D08](../derivations/D08-weyl-stone-von-neumann.md)。
 
+**对称 Weyl 算子与乘法律**：$W(a,b)=e^{i(a\hat q+b\hat p)}$ 满足 $W(a,b)W(a',b')=e^{-\frac i2(ab'-ba')}W(a+a',b+b')$（相位是相空间半面积），$W^{\dagger}$ 的共轭把 $\hat q,\hat p$ 平移到 $(-b,a)$；$W(a,0)=V(a)$、$W(0,b)=U(b)$。薛定谔表示直接满足 Weyl 关系（只用平移与乘相位），且 $W$ 在相差相位意义下构成群。
+
 ---
 
 ## 5. 统计形式：从算子到温度
@@ -481,67 +487,65 @@ $$
 
 **解到底：自由粒子。** 传播子 $K(q,q';t)=\bigl(\frac{m}{2\pi it}\bigr)^{1/2}e^{im(q-q')^{2}/2t}$，由动量完备性与一次高斯积分得到；高斯波包演化后仍是高斯，宽度 $\Delta q(t)^{2}=\sigma^{2}+(\Delta p\,t/m)^{2}$——不确定性不会越等越紧（[D10](../derivations/D10-hamiltonian.md) §6）。
 
-### 5.2 路径积分（[D12](../derivations/D12-path-integral-representation.md)）
+### 5.2 路径积分与配分函数（[D11](../derivations/D11-path-integral.md)）
 
+**时间切片。** 把 $e^{-i\hat Ht}$ 切成 $N$ 片：每片误差 $O(\varepsilon^{2})$、累加 $O(t\varepsilon)\to0$；每两片之间插位置完备性，单片核是高斯：
 $$
-\langle q_f\lvert e^{-\beta\hat H}\lvert q_i\rangle
-=\int_{q(0)=q_i}^{q(\beta)=q_f}\mathcal{D}q\;e^{-S_E[q]},
+\langle q_f\lvert e^{-i\hat Ht}\lvert q_i\rangle
+=\int_{q(0)=q_i}^{q(t)=q_f}\mathcal{D}q\;e^{iS[q]},
 \qquad
-S_E=\int_0^\beta d\tau\Bigl[\frac{m}{2}\dot q^{2}+V(q)\Bigr]
+S[q]=\int_0^t ds\Bigl[\frac{m}{2}\dot q^{2}-V(q)\Bigr].
 $$
+**白话**：每条折线贡献一个相位；对所有折线求和就是传播子。**记住**：$\mathcal{D}q$ 自带每片 $(m/2\pi i\varepsilon)^{1/2}$；端点不是零，是 $q_i,q_f$。
 
-**白话**：把时间切片，每片插一张快照，取极限就是"对所有历史加权求和"。
+**相空间。** 在单段核里再插动量完备性，得 $\int\mathcal{D}q\,\mathcal{D}p\,e^{i\int(p\dot q-H)}$；$\mathcal{D}p$ 每片带一个 $1/2\pi$。对 $p$ 配平方积分回到坐标形式。
 
-**三步**：切片 → 单片核（高斯积分）→ 拼接取极限。
-
-**记住**：测度自带归一化 $\prod(m/2\pi\varepsilon)^{1/2}$，丢了就错；端点不是零，是 $q_i,q_f$。
-
-### 5.3 迹即闭合路径（[D13](../derivations/D13-trace-is-loop.md)）
-
+**欧氏化。** $t=-i\beta$ 把 $iS$ 变成 $-S_E$，振荡变衰减，得到热核
 $$
-Z=\mathrm{Tr}\,e^{-\beta\hat H}
-=\oint_{q(0)=q(\beta)}\mathcal{D}q\;e^{-S_E[q]}
+K_E(q_f,q_i;\beta)=\langle q_f\lvert e^{-\beta\hat H}\lvert q_i\rangle
+=\int_{q(0)=q_i}^{q(\beta)=q_f}\mathcal{D}q\;e^{-S_E[q]}.
 $$
+自由粒子 $K_E=\sqrt{m/2\pi\beta}\,e^{-m(q_f-q_i)^{2}/2\beta}$。
 
-**白话**：取迹就是把路径的两端**焊起来**——于是路径变成闭合的环。
+**取迹。** $Z=\mathrm{Tr}\,e^{-\beta\hat H}=\oint_{q(0)=q(\beta)}\mathcal{D}q\,e^{-S_E}$；迹与基无关（§2.6），所以可以在 $q$ 基下取。能量基下 $Z=\sum_n e^{-\beta E_n}$；连续谱用 $dN(E)$。
 
-**为什么能焊**：因为迹与基无关（[D11](../derivations/D11-trace.md)），可以放心在 $q$ 基下取。
+**两个精确例。** 自由粒子 $Z=L/\lambda_T$，$\lambda_T=\sqrt{2\pi\beta/m}$；谐振子 $Z=1/(2\sinh(\beta\omega/2))$，展开得 $E_n=\omega(n+\frac12)$。
 
-**温度就是这一圈的长度**：$Z$ 里的 $\beta$ 同时是逆温度与虚时间周长（$q(0)=q(\beta)$），所以低温 = 长周期、高温 = 短周期；霍金温度的 $\beta=2\pi/\kappa$ 就是这句话的弯曲时空版本。
+**温度就是这一圈的长度**：$Z$ 里的 $\beta$ 同时是逆温度与虚时间周长（$q(0)=q(\beta)$），所以低温 = 长周期、高温 = 短周期；Hawking 温度 $\beta=2\pi/\kappa$ 是这句话的弯曲时空版本（下游）。
 
-### 5.4 密度矩阵与配分函数（[D14](../derivations/D14-density-matrix.md)）
+### 5.3 密度矩阵与热力学（[D12](../derivations/D12-density-matrix.md)）
 
 $$
 \rho=\frac{e^{-\beta\hat H}}{Z},
 \qquad
-Z=\mathrm{Tr}\,e^{-\beta\hat H},
+\langle\hat A\rangle=\mathrm{Tr}(\rho\hat A),
 \qquad
-F=-\frac{1}{\beta}\ln Z
+F=-\frac{1}{\beta}\ln Z,
+\quad
+E=-\partial_\beta\ln Z,
+\quad
+S=\beta(E-F).
 $$
 
-**白话**：纯态用一个矢描述，混合态用一个算子描述。热平衡就是 $\rho\propto e^{-\beta H}$。
+**白话**：纯态用一个矢描述，混合态用一个算子描述。热平衡就是 $\rho\propto e^{-\beta\hat H}$；$Z$ 与闭合路径写法在 D11。
 
 **为什么纯态不够**：热平衡（与热库纠缠）、统计混合、子系统——都需要 $\rho$。
 
-**期望值**：$\langle\hat A\rangle=\mathrm{Tr}(\rho\hat A)$，是 Born 规则的混合态版本。
+**期望值**：$\langle\hat A\rangle=\mathrm{Tr}(\rho\hat A)$，是 Born 规则的混合态版本（§1.2、[D03](../derivations/D03-born-rule.md) §3）。
 
-**$Z$ 是母函数**：$F=-\frac1\beta\ln Z$、$E=-\partial_\beta\ln Z$、$S=\beta(E-F)$。
+**$Z$ 是母函数**：$E=-\partial_\beta\ln Z=\langle\hat H\rangle$、$S=\beta(E-F)$、$\rho(t)=U\rho(0)U^{\dagger}$（[D10](../derivations/D10-hamiltonian.md)）。
 
-### 5.5 能级展开（[D15](../derivations/D15-energy-basis.md)）
+### 5.4 能量表象与热核谱展开（[D13](../derivations/D13-energy-basis.md)）
 
 $$
-Z=\sum_n e^{-\beta E_n},
+K_E(q_f,q_i;\beta)=\sum_n e^{-\beta E_n}\psi_n(q_f)\psi_n^{*}(q_i),
 \qquad
-K(q_f,q_i;\beta)=\sum_n e^{-\beta E_n}\psi_n(q_f)\psi_n^{*}(q_i)
+\psi_n(q)=\langle q\lvert n\rangle.
 $$
 
-**白话**：只要知道能谱，配分函数就是能级求和。
+**白话**：热核的核是能级的加权求和；对 $q$ 积分就回到 D11 的 $Z=\sum_n e^{-\beta E_n}$。
 
-**由两步得到**：函数演算给 $e^{-\beta H}$ 的谱分解；迹给"对角元之和"。
-
-**它是路径积分的检验**：两条路必须给同一个 $Z$。
-
-**低温**：$Z\simeq e^{-\beta E_0}$（基态主导）。**高温**：$Z\to$ 态空间维数。
+**低温**：基态投影主导（需要正间隙）；**高温**：有限维时 $K_E\to\delta$、$Z\to$ 维数，无限维或连续谱则 $Z$ 发散；**简并**：$Z=\sum_n g_n e^{-\beta E_n}$。一般谱用投影值测度 $dN(E)$ 的版本（[D13](../derivations/D13-energy-basis.md) §0）。
 
 ## 6. 十条最容易错的地方
 

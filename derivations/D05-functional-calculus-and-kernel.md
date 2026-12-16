@@ -2,7 +2,7 @@
 
 > 建档 2026-11-06 · 类型：**定义 + 定理 + 判据**——三组命题共用一套符号：函数演算、位置表象的核、对角与乘积
 > 上游：[D00](D00-commutator-axiom.md)、[D01](D01-spectral-theorem.md)、[D02](D02-gelfand-maurin.md)、[D04](D04-position-eigen-equation.md)
-> 下游：[D06](D06-momentum-translation-stone.md)、[D07](D07-exponential-map-and-bch.md)、[D10](D10-hamiltonian.md)、[D12](D12-path-integral-representation.md)、[D15](D15-energy-basis.md)
+> 下游：[D06](D06-momentum-translation-stone.md)、[D07](D07-exponential-map-and-bch.md)、[D10](D10-hamiltonian.md)、[D11](D11-path-integral.md)、[D13](D13-energy-basis.md)
 
 ---
 
@@ -120,8 +120,9 @@ $$
 |---|---|---|
 | 同态 | $(fg)(\hat A)=f(\hat A)\,g(\hat A)$ | 就是 §1.4 第一步的函数版乘法律 |
 | 与自变量对易 | $[f(\hat A),\hat A]=\mathbb{0}$ | 两者用同一族投影 $E$，投影互相交换 |
+| 同源函数对易 | $[f(\hat A),g(\hat A)]=\mathbb{0}$ | $f(\hat A)g(\hat A)=(fg)(\hat A)=(gf)(\hat A)=g(\hat A)f(\hat A)$ |
 
-**注意同态只对同一个算子的函数成立**——$f(\hat A)g(\hat B)\neq g(\hat B)f(\hat A)$，除非 $\hat A,\hat B$ 对易。
+这里 $(fg)(\hat A)$ 中的 $fg$ 是**逐点乘积** $(fg)(\lambda)=f(\lambda)g(\lambda)$，不是复合 $f\circ g$；复合演算 $(f\circ g)(\hat A)=f(g(\hat A))$ 是另一回事（点乘交换，复合并不可交换）。**同态只对同一个算子的函数成立**——$f(\hat A)g(\hat B)\neq g(\hat B)f(\hat A)$，除非 $\hat A,\hat B$ 对易。
 
 ### 2.2 谱映射定理
 
