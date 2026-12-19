@@ -1,7 +1,7 @@
 # D10 · Hamiltonian 与时间演化
 
 > 建档 2026-11-08 · 上游：[D00](D00-commutator-axiom.md)、[D01](D01-spectral-theorem.md)、[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)、[D08](D08-weyl-stone-von-neumann.md)（旁证）、[D09](D09-uncertainty.md)
-> 下游：[D11](D11-path-integral.md)、[D12](D12-density-matrix.md)、[D13](D13-energy-basis.md)
+> 下游：[D11](D11-path-integral.md)、[D12](D12-density-matrix.md)
 > 本卡覆盖文章 D10 的全部内容：演化公设、薛定谔方程、海森堡方程、Ehrenfest 定理、相互作用绘景、$\hat H$ 的形式与自由粒子。
 
 ---

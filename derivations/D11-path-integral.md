@@ -1,7 +1,7 @@
 # D11 · 路径积分：从传播子到配分函数
 
 > 建档 2026-12-16 · 上游：[D00](D00-commutator-axiom.md)、[D01](D01-spectral-theorem.md)、[D02](D02-gelfand-maurin.md)、[D04](D04-position-eigen-equation.md)、[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)、[D07](D07-exponential-map-and-bch.md)、[D10](D10-hamiltonian.md)
-> 下游：[D12](D12-density-matrix.md)、[D13](D13-energy-basis.md)
+> 下游：[D12](D12-density-matrix.md)
 > 本卡覆盖文章 D11 的全部内容：时间切片与路径积分、相空间形式、欧氏化、取迹与配分函数、自由粒子与谐振子两个精确例、温度 = 欧氏周期倒数。
 
 ---

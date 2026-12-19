@@ -1,6 +1,6 @@
 # N005 · 单粒子量子力学的算子地基
 
-> 写于 2026-11-08 · 关联：全部 14 张推导卡片（[D00](../derivations/D00-commutator-axiom.md)–[D13](../derivations/D13-energy-basis.md)），网格见 [derivations/README](../derivations/README.md)
+> 写于 2026-11-08 · 关联：全部 13 张推导卡片（[D00](../derivations/D00-commutator-axiom.md)–[D12](../derivations/D12-density-matrix.md)），网格见 [derivations/README](../derivations/README.md)
 > 目标：把网格里的**所有结论**用白话讲一遍。**不证**——证明在卡片里，这里只讲"它在说什么""它用在哪""坑在哪"。
 > 用途：读完这一页，应当能独立复述每一条结论，并知道去哪找它的证明。
 > 约定：$\hbar=1$、$k_{\mathrm{B}}=1$；$[\hat q,\hat p]=i$；$q$ 既是坐标也是本征值，需要第二个位置标签时用 $q'$。
@@ -18,7 +18,7 @@
 - **代数**：D07 指数映射与 BCH 三条闭式 → D08 Weyl 关系与表示唯一性；另有 D09 不确定关系。
 - **表象**：D06 动量算子（核、微分形式、平移）→ D06 平面波与动量完备性 → D08 Weyl 关系与表示唯一性。
 - **演化**：D10 Hamiltonian 与时间演化（演化公设、薛定谔、海森堡、Ehrenfest、相互作用、自由传播子与波包）。
-- **统计**：D10 → D11 路径积分与配分函数 → D12 密度矩阵与热力学 → D13 能量表象与热核谱展开。
+- **统计**：D10 → D11 路径积分与配分函数 → D12 密度矩阵与热力学。
 
 **读法**：每一节先给一句白话，再给式子，再给"卡片出处"。**卡片的编号即拓扑序**——任何一张的输入都比它自己小。
 
@@ -536,20 +536,6 @@ $$
 **热力学**：由 [D11](../derivations/D11-path-integral.md) 的 $Z$ 与同一个 $\ln Z$ 读出 $F=-\beta^{-1}\ln Z$、$E=-\partial_\beta\ln Z=\langle\hat H\rangle_{\hat\rho_\beta}$、$S=\beta(E-F)=\ln Z-\beta\partial_\beta\ln Z$，并证明 $S=-\mathrm{Tr}(\hat\rho_\beta\ln\hat\rho_\beta)$ 与 $-\partial_TF=S$、$E=F+TS$。谐振子 $Z_{\mathrm{osc}}$ 给出 $F,E,S$、能级权重与纯度 $\mathrm{Tr}[\hat\rho_\beta^2]=\tanh x<1$ 的检验（[D11](../derivations/D11-path-integral.md) §6）。
 
 **位置表象**：热密度核为 $\rho(q,q';\beta)=K_E(q,q';\beta)/Z(\beta)$；自由粒子核在热波长 $\lambda_T$ 之外压低非对角相干项，这就是吉布斯态本身的热退相干，不等同于开放系统的环境诱导退相干。全同粒子、巨正则、无限体积与非平衡热化均在此卡之外。
-
-### 5.4 能量表象与热核谱展开（[D13](../derivations/D13-energy-basis.md)）
-
-$$
-K_E(q_f,q_i;\beta)
-=\left\langle q_f\left\lvert e^{-\beta\hat H}\right\lvert q_i\right\rangle
-=\sum_n e^{-\beta E_n}\psi_n(q_f)\psi_n^*(q_i),
-\qquad
-\psi_n(q)=\langle q\lvert n\rangle.
-$$
-
-**白话**：本卡只展开热核在能量基下的**非对角**谱分解；对角积分回到 [D11](../derivations/D11-path-integral.md) 的 $Z$，除以 $Z$ 得到 [D12](../derivations/D12-density-matrix.md) 的热密度核。$Z$ 的能量基求和与热力学量已在 D11、D12 给出，这里不重复。
-
-**低温**：基态投影主导（需要正间隙）；**高温**：有限维时核趋于恒等核、$Z\to$ 维数，无限维或连续谱则 $Z$ 发散；**简并**：$K_E$ 要按 $\lvert n,a\rangle$ 求和，$g_n=\operatorname{rank}P(\{E_n\})$。一般谱用投影值测度 $dN(E)$ 的版本（[D13](../derivations/D13-energy-basis.md) §0）。
 
 ## 6. 十条最容易错的地方
 
