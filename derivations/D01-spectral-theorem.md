@@ -2,7 +2,7 @@
 
 > 建档 2026-11-07 · 类型：**引用卡**——谱定理是外部数学，本卡只引用、不证明；本卡的任务是由它**推出五条推论**
 > 上游：[D00](D00-commutator-axiom.md)
-> 下游：[D02](D02-gelfand-maurin.md)、[D03](D03-born-rule.md)、[D04](D04-position-eigen-equation.md)、[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)、[D09](D09-uncertainty.md)、[D11](D11-path-integral.md)、[D13](D13-energy-basis.md)
+> 下游：[D02](D02-gelfand-maurin.md)、[D03](D03-born-rule.md)、[D04](D04-position-eigen-equation.md)、[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)、[D09](D09-uncertainty.md)、[D11](D11-path-integral.md)、[D12](D12-density-matrix.md)、[D13](D13-energy-basis.md)
 > 五条推论：**函数演算**、**谱即支撑**、**投影非零的独点即点谱**、**乘法规则**、**算子对角化**。
 
 ---

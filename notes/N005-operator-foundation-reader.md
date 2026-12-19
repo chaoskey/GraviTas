@@ -516,36 +516,40 @@ $$
 ### 5.3 密度矩阵与热力学（[D12](../derivations/D12-density-matrix.md)）
 
 $$
-\rho=\frac{e^{-\beta\hat H}}{Z},
+\hat\rho=\sum_i p_i\lvert\psi_i\rangle\langle\psi_i\rvert,
 \qquad
-\langle\hat A\rangle=\mathrm{Tr}(\rho\hat A),
+p_i\ge0,\quad \sum_i p_i=1,
 \qquad
-F=-\frac{1}{\beta}\ln Z,
-\quad
-E=-\partial_\beta\ln Z,
-\quad
-S=\beta(E-F).
+\hat\rho_\beta=\frac{e^{-\beta\hat H}}{Z}.
 $$
 
-**白话**：纯态用一个矢描述，混合态用一个算子描述。热平衡就是 $\rho\propto e^{-\beta\hat H}$；$Z$ 与闭合路径写法在 D11。
+**白话**：纯态用一个矢描述，混合态（统计系综）用一个算子描述；热平衡还额外需要吉布斯统计假设，它本身不是酉演化推出的定理。
 
-**为什么纯态不够**：热平衡（与热库纠缠）、统计混合、子系统——都需要 $\rho$。
+**密度算子与纯度**：由 $p_i$ 加权单位纯态得到迹为 $1$ 的正算子；有限迹保证非零谱是有限重、可数离散的本征值。谱分解为 $\hat\rho=\sum_a\lambda_a\lvert a\rangle\langle a\rvert$，纯态当且仅当 $\mathrm{Tr}[\hat\rho^2]=1$。任意正交基下的矩阵 $(\rho_{mn})$ 是密度矩阵：对角元是基测量概率，非对角元是相干项；同一个 $\hat\rho$ 允许不同的纯态系综分解，固定的是全部测量统计。
 
-**期望值**：$\langle\hat A\rangle=\mathrm{Tr}(\rho\hat A)$，是 Born 规则的混合态版本（§1.2、[D03](../derivations/D03-born-rule.md) §3）。
+**测量**：混合态 Born 规则为 $p(B)=\mathrm{Tr}(\hat\rho E(B))$，期望值为 $\langle\hat A\rangle=\mathrm{Tr}(\hat\rho\hat A)$；这是 [D03](../derivations/D03-born-rule.md) 对系综的线性延拓，不是新公理。无界算子的迹与谱积分交换需要可积条件（[D03](../derivations/D03-born-rule.md) §3）。
 
-**$Z$ 是母函数**：$E=-\partial_\beta\ln Z=\langle\hat H\rangle$、$S=\beta(E-F)$、$\rho(t)=U\rho(0)U^{\dagger}$（[D10](../derivations/D10-hamiltonian.md)）。
+**演化**：由 [D10](../derivations/D10-hamiltonian.md) 的酉演化得 $\hat\rho(t)=\hat U(t)\hat\rho(0)\hat U^\dagger(t)$、von Neumann 方程 $i\partial_t\hat\rho=[\hat H,\hat\rho]$；酉演化保持纯度 (13)，所以孤立系统不能自行把纯态变成混合态；$\partial_t\hat\rho=0$ 当且仅当 $[\hat H,\hat\rho]=0$。
+
+**热平衡**：路径 A 把吉布斯态 (14) 当作“系统与热库接触、只看系统”的统计输入，并检验其归一化、正性、自伴性与平稳性；路径 B 若额外假设最大熵原理，才用变分把它导出，那只是可选的统计解释。路径 B 中定义 von Neumann 熵 $S_{\mathrm{vN}}(\hat\rho):=-\mathrm{Tr}(\hat\rho\ln\hat\rho)=-\sum_a\lambda_a\ln\lambda_a$，后者是本征值概率分布的香农熵。
+
+**热力学**：由 [D11](../derivations/D11-path-integral.md) 的 $Z$ 与同一个 $\ln Z$ 读出 $F=-\beta^{-1}\ln Z$、$E=-\partial_\beta\ln Z=\langle\hat H\rangle_{\hat\rho_\beta}$、$S=\beta(E-F)=\ln Z-\beta\partial_\beta\ln Z$，并证明 $S=-\mathrm{Tr}(\hat\rho_\beta\ln\hat\rho_\beta)$ 与 $-\partial_TF=S$、$E=F+TS$。谐振子 $Z_{\mathrm{osc}}$ 给出 $F,E,S$、能级权重与纯度 $\mathrm{Tr}[\hat\rho_\beta^2]=\tanh x<1$ 的检验（[D11](../derivations/D11-path-integral.md) §6）。
+
+**位置表象**：热密度核为 $\rho(q,q';\beta)=K_E(q,q';\beta)/Z(\beta)$；自由粒子核在热波长 $\lambda_T$ 之外压低非对角相干项，这就是吉布斯态本身的热退相干，不等同于开放系统的环境诱导退相干。全同粒子、巨正则、无限体积与非平衡热化均在此卡之外。
 
 ### 5.4 能量表象与热核谱展开（[D13](../derivations/D13-energy-basis.md)）
 
 $$
-K_E(q_f,q_i;\beta)=\sum_n e^{-\beta E_n}\psi_n(q_f)\psi_n^{*}(q_i),
+K_E(q_f,q_i;\beta)
+=\left\langle q_f\left\lvert e^{-\beta\hat H}\right\lvert q_i\right\rangle
+=\sum_n e^{-\beta E_n}\psi_n(q_f)\psi_n^*(q_i),
 \qquad
 \psi_n(q)=\langle q\lvert n\rangle.
 $$
 
-**白话**：热核的核是能级的加权求和；对 $q$ 积分就回到 D11 的 $Z=\sum_n e^{-\beta E_n}$。
+**白话**：本卡只展开热核在能量基下的**非对角**谱分解；对角积分回到 [D11](../derivations/D11-path-integral.md) 的 $Z$，除以 $Z$ 得到 [D12](../derivations/D12-density-matrix.md) 的热密度核。$Z$ 的能量基求和与热力学量已在 D11、D12 给出，这里不重复。
 
-**低温**：基态投影主导（需要正间隙）；**高温**：有限维时 $K_E\to\delta$、$Z\to$ 维数，无限维或连续谱则 $Z$ 发散；**简并**：$Z=\sum_n g_n e^{-\beta E_n}$。一般谱用投影值测度 $dN(E)$ 的版本（[D13](../derivations/D13-energy-basis.md) §0）。
+**低温**：基态投影主导（需要正间隙）；**高温**：有限维时核趋于恒等核、$Z\to$ 维数，无限维或连续谱则 $Z$ 发散；**简并**：$K_E$ 要按 $\lvert n,a\rangle$ 求和，$g_n=\operatorname{rank}P(\{E_n\})$。一般谱用投影值测度 $dN(E)$ 的版本（[D13](../derivations/D13-energy-basis.md) §0）。
 
 ## 6. 十条最容易错的地方
 

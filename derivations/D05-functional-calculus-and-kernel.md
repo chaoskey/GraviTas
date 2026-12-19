@@ -2,7 +2,7 @@
 
 > 建档 2026-11-06 · 类型：**定义 + 定理 + 判据**——三组命题共用一套符号：函数演算、位置表象的核、对角与乘积
 > 上游：[D00](D00-commutator-axiom.md)、[D01](D01-spectral-theorem.md)、[D02](D02-gelfand-maurin.md)、[D04](D04-position-eigen-equation.md)
-> 下游：[D06](D06-momentum-translation-stone.md)、[D07](D07-exponential-map-and-bch.md)、[D10](D10-hamiltonian.md)、[D11](D11-path-integral.md)、[D13](D13-energy-basis.md)
+> 下游：[D06](D06-momentum-translation-stone.md)、[D07](D07-exponential-map-and-bch.md)、[D10](D10-hamiltonian.md)、[D11](D11-path-integral.md)、[D12](D12-density-matrix.md)、[D13](D13-energy-basis.md)
 
 ---
 
