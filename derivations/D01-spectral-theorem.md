@@ -1,9 +1,9 @@
 # D01 · 谱定理：自伴算子的谱分解
 
-> 建档 2026-11-07 · 类型：**引用卡**——谱定理是外部数学，本卡只引用、不证明；本卡的任务是由它**推出五条推论**
+> 建档 2026-11-07 · 类型：**引用卡**——谱定理是外部数学，本卡只引用、不证明；本卡的任务是由它**推出五条结论（函数演算为定义，其余四条为推论）**
 > 上游：[D00](D00-commutator-axiom.md)
-> 下游：[D02](D02-gelfand-maurin.md)、[D03](D03-born-rule.md)、[D04](D04-position-eigen-equation.md)、[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)、[D09](D09-uncertainty.md)、[D11](D11-path-integral.md)、[D12](D12-density-matrix.md)
-> 五条推论：**函数演算**、**谱即支撑**、**投影非零的独点即点谱**、**乘法规则**、**算子对角化**。
+> 下游：[D02](D02-gelfand-maurin.md)、[D03](D03-born-rule.md)、[D04](D04-position-eigen-equation.md)、[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)、[D09](D09-uncertainty.md)、[D10](D10-hamiltonian.md)、[D11](D11-path-integral.md)、[D12](D12-density-matrix.md)、[D13](D13-symmetry-generators-conservation.md)
+> 五条结论：**函数演算（定义）**、**谱即支撑**、**投影非零的独点即点谱**、**乘法规则**、**算子对角化**。
 
 ---
 
@@ -46,7 +46,7 @@ $$
 
 ---
 
-## 1. 推论一：函数演算的分解
+## 1. 函数演算的分解（定义）
 
 把谱上的 $\lambda$ 换成 $f(\lambda)$（$f$ 无界时必须结合定义域理解），得到的算子就**定义**为函数演算：
 
@@ -358,7 +358,7 @@ $$
 
 ## 6. 边界
 
-1. **连续谱时不给本征矢。** 对连续谱的每个单点，$E(\{q\})=\mathbb{0}$，于是**不存在** $\psi\in\mathcal{H}$ 满足 $\hat A\psi=q\psi$。谱定理给的是"一族投影"，不是"一族向量"——要矢，得请出核空间谱定理（下一张卡）。
+1. **连续谱时不给本征矢。** 对连续谱的每个单点，$E(\{q\})=\mathbb{0}$，于是**不存在** $\psi\in\mathcal{H}$ 满足 $\hat A\psi=q\psi$。谱定理给的是"一族投影"，不是"一族向量"——要矢，得请出核空间谱定理（属下游）。
 2. **不告诉你谱是什么。** 定理对**任何**自伴算子都成立，所以它对"$\hat q$ 的谱是 $\mathbb{R}$ 还是格点"一无所知。谱由你选的算子与边界条件决定。
 3. **不固定归一化。** 广义本征矢的归一化系数是约定，不在本卡。
 4. **算子对角化需要"谱简单"。** 有重数时只能退成直和形式（§5）。

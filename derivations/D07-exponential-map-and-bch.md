@@ -1,8 +1,8 @@
 # D07 · 指数映射与 BCH 三条闭式
 
 > 建档 2026-11-26 · 类型：**定义 + 定理**——四组命题共用一套符号：单参数指数族 $e^{tA}$、伴随作用 $\mathrm{ad}_A$、中心对易子 $c\mathbb{1}$
-> 上游：[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)
-> 下游：[D08](D08-weyl-stone-von-neumann.md)、[D11](D11-path-integral.md)
+> 上游：[D00](D00-commutator-axiom.md)、[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)
+> 下游：[D08](D08-weyl-stone-von-neumann.md)、[D11](D11-path-integral.md)、[D13](D13-symmetry-generators-conservation.md)
 
 ---
 
@@ -38,13 +38,13 @@
 
 ### 1.1 四条运算律
 
-指数函数 $\exp(t\lambda)=\sum_{n}\frac{t^{n}}{n!}\lambda^{n}$ 是整函数，其幂级数定义与谱积分定义在 [D05](D05-functional-calculus-and-kernel.md) §1.2 已证相等，故
+指数函数 $\exp(t\lambda)=\sum_{n}\frac{t^{n}}{n!}\lambda^{n}$ 是整函数，其幂级数定义与谱积分定义在 [D05](D05-functional-calculus-and-kernel.md) §1.4 已证相等，故
 
 $$
 e^{tA}\equiv\sum_{n=0}^{\infty}\frac{t^{n}}{n!}\,A^{n}=\int_{\sigma(A)}e^{t\lambda}\;dE(\lambda)\tag{1}
 $$
 
-取 [D05](D05-functional-calculus-and-kernel.md) §1.2 的同态乘法律与 §2.1 的同源对易律，立刻读出四条：
+取 [D05](D05-functional-calculus-and-kernel.md) §2.1 的同态律与同源对易律，立刻读出四条：
 
 $$
 e^{tA}e^{sA}=e^{(t+s)A},
@@ -325,13 +325,13 @@ $$
 ## 7. 备注与边界
 
 1. **这是恒等式，不是近似。** 级数"停"与"不停"取决于 $\mathrm{ad}_A$ 是否幂零，与精度无关。
-2. **$c$ 必须是中心元素。** $[A,B]=g(\hat q)$ 这类算子情形没有两项截断，也就没有 (17)–(19)；只剩 BCH 的无穷级数（一般情形确实没有闭式）。
+2. **BCH 三条闭式要求 $[A,B]$ 是中心元素。** $[A,B]=g(\hat q)$ 这类一般算子情形通常没有 (17)–(19)，只剩 BCH 的无穷级数。注意“Hadamard 级数只剩两项”的条件较弱：只需 $\mathrm{ad}_A^{\,2}B=\mathbb{0}$，它不必要求 $[A,B]$ 是中心元素；例如 $\hat A=\hat q$、$\hat B=(\hat p f(\hat q)+f(\hat q)\hat p)/2$（$f$ 实且不恒定）有 $[\hat A,\hat B]=i f(\hat q)$ 非中心，但 $\mathrm{ad}_{\hat A}^{\,2}\hat B=\mathbb{0}$。
 3. **无界算子改口径。** $A,B$ 无界时 (11)(19) 只在公共解析向量域上成立：$\frac{d}{dt}$ 要配定义域，而共轭 $e^{A}Be^{-A}$ 会**搬动** $D(B)$（$e^{-A}$ 可以先把向量送出 $D(B)$），所以断言只能逐解析向量陈述。结构不变，"处处成立"改成"在公共定义域上成立"。
 4. **链式前提不能省。** (5) 的 $[f,\dot f]=\mathbb{0}$ 在 (22) 处自动满足（因 $f,\dot f$ 只由 $A+B$ 与 $\mathbb{1}$ 张成），但一般情形必须逐例检验；不满足时 $\frac{d}{dt}e^{f}\neq\dot f e^{f}$。
 5. **积分常数 $K$ 可任意。** $f$ 取成 $\int_0^t$ 的形式即取 $K=\mathbb{0}$；但原函数本可差一个中心常数 $K$，它在 $e^{f}$ 与 $G(0)=e^{-K}$ 中恰好相消，不改变 $F$，也不会给 (23) 添任何整体因子。
 6. **交换相位只定比值**（§4.2）。想要 $c/2$ 必须用连续参数求导；这条差别是"有闭式"与"只有级数"的分水岭。
 7. **配对方式要写明。** $c/4$ 还是 $c/8$ 取决于谁与谁配对（§5.3）。
-8. **三条闭式不适用于 $[A,B]$ 是算子的一般情形。** 那时 $\mathrm{ad}_A$ 不幂零，(19) 不再成立。
+8. **三条闭式不适用于 $[A,B]$ 是算子的一般情形。** 那时缺少中心对易子，不能推出 (19)；$\mathrm{ad}_A$ 是否幂零要逐例检查，即使某个可截断的特例成立，也不改变一般情形没有闭式。
 9. **$n$ 重推广属下游。** 多项乘积的截断与重排（有序化、正规序）不在本卡。
 10. **与 Weyl 的关系属下游。** 本卡的恒等式在下游的 Weyl 关系中用于 $e^{ia\hat p}$、$e^{ib\hat q}$ 这类酉指数；那里要处理强连续群与定义域。
 
@@ -341,7 +341,7 @@ $$
 
 - [ ] 不看本卡，写出 $\dot F=\mathrm{ad}_A F$ 的三行推导，并说明用了哪条运算律
 - [ ] 说明为什么 $[A,B]=c\mathbb{1}$ 时级数恰好停在第二项，指出"$c$ 与一切对易"用在何处
-- [ ] 举一个 $c$ 是算子导致截断失效的例子
+- [ ] 举一个 $[\hat q,\hat B]=i f(\hat q)$ 非中心但 $\mathrm{ad}_{\hat q}^{\,2}\hat B=\mathbb{0}$ 的例子，说明“两项截断”不要求中心；再说明 BCH 三条闭式为什么需要中心
 - [ ] 用迹论证说明 $c\neq0$ 为何无有限维实现
 - [ ] 不看本卡，从 (14) 推出 (17)，并指出最后一步是左乘还是右乘
 - [ ] 写出 $\lambda$ 参数族，说明为什么 (17) 定不出 $c/2$

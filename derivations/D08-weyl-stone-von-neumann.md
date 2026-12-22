@@ -2,7 +2,7 @@
 
 > 建档 2026-12-08 · 类型：**定义 + 定理**——Weyl 关系由 [D07](D07-exponential-map-and-bch.md) 的半角闭式直接代入；Stone–von Neumann 是外部数学（von Neumann, 1931），本卡只陈述、不复现证明
 > 上游：[D00](D00-commutator-axiom.md)、[D02](D02-gelfand-maurin.md)、[D04](D04-position-eigen-equation.md)、[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)、[D07](D07-exponential-map-and-bch.md)
-> 下游：[D09](D09-uncertainty.md)（旁证）、[D10](D10-hamiltonian.md)（旁证）
+> 下游：[D09](D09-uncertainty.md)（旁证）、[D10](D10-hamiltonian.md)（旁证）、[D13](D13-symmetry-generators-conservation.md)
 > 本卡覆盖文章 D08 的全部内容：Weyl 关系、半角形式、对称 Weyl 算子与乘法律、求导回到公理、Stone–von Neumann 定理及其四条推论。
 
 ---

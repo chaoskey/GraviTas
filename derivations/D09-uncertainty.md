@@ -8,7 +8,7 @@
 
 ## 0. 命题
 
-设 $\hat A,\hat B$ 自伴，$\psi$ 是归一化态，落在二者的公共定义域内且两个二阶矩有限；取 $\hbar=1$ 推导；个别地方为与文章对照恢复 $\hbar$（位置–动量下界为 $\hbar/2$，Mandelstam–Tamm 为 $\hbar/2$）。记
+设 $\hat A,\hat B$ 自伴，$\psi$ 是归一化态，落在二者的公共定义域内且两个二阶矩有限；取 $\hbar=1$ 推导（位置–动量公式因此写成 $\Delta q\,\Delta p\ge1/2$）；§6 的 Mandelstam–Tamm 一段为与文章对照恢复 $\hbar$，最终为 $\hbar/2$。记
 
 $$
 \langle\hat A\rangle=\langle\psi\lvert\hat A\lvert\psi\rangle,
@@ -193,14 +193,14 @@ $$
 
 注意：单看 $\epsilon(q)\eta(p)\ge1/2$ 可以被高精度测量突破；上式中的交叉项不可省（更紧形式见 Branciard 2013）。
 
-**② 把它照搬到能量–时间。** 时间是**参数**，不是自伴算子，写不出 $[\hat t,\hat H]=i\hbar$，(2) 不能照搬。替代品是 Mandelstam–Tamm 不等式（Mandelstam & Tamm 1945）。取 $\hat A$ 不显含时间、$\hat B=\hat H$。由 [D06](D06-momentum-translation-stone.md) §2 的 Stone 定理，$\hat U(t)=e^{-i\hat Ht}$（$\hbar=1$）是生成元为 $\hat H$ 的强连续单参数酉群；对 $\psi_0\in D(\hat H)$，
+**② 把它照搬到能量–时间。** 时间是**参数**，不是自伴算子，写不出 $[\hat t,\hat H]=i\hbar$，(2) 不能照搬。替代品是 Mandelstam–Tamm 不等式（Mandelstam & Tamm 1945）。取 $\hat A$ 不显含时间、$\hat B=\hat H$。由 [D06](D06-momentum-translation-stone.md) §2 的 Stone 定理，$\hat U(t)=e^{-i\hat Ht/\hbar}$（本段恢复 $\hbar$ 与文章对照）是强连续单参数酉群，其 Stone 生成元是 $\hat H/\hbar$（在自然单位 $\hbar=1$ 时即 $\hat H$）；对 $\psi_0\in D(\hat H)$，
 
 $$
 \frac{d}{dt}\langle\hat A\rangle
-=\frac{d}{dt}\left\langle\psi_0\left\lvert e^{i\hat Ht}\hat A e^{-i\hat Ht}\right\lvert\psi_0\right\rangle
-=i\langle[\hat H,\hat A]\rangle
+=\frac{d}{dt}\left\langle\psi_0\left\lvert e^{i\hat Ht/\hbar}\hat A e^{-i\hat Ht/\hbar}\right\lvert\psi_0\right\rangle
+=\frac{i}{\hbar}\langle[\hat H,\hat A]\rangle
 $$
-（对 $\hat U(t)$ 的求导按强收敛理解，$\psi_0\in D(\hat H)$）。于是 $\lvert\langle[\hat A,\hat H]\rangle\rvert=\lvert\frac{d}{dt}\langle\hat A\rangle\rvert$，代入 (2) 得
+（对 $\hat U(t)$ 的求导按强收敛理解，$\psi_0\in D(\hat H)$）。于是 $\lvert\langle[\hat A,\hat H]\rangle\rvert=\hbar\bigl\lvert\frac{d}{dt}\langle\hat A\rangle\bigr\rvert$，代入 (2) 得
 
 $$
 \Delta E\,\Delta t_A\ \ge\ \frac{\hbar}{2},

@@ -2,7 +2,7 @@
 
 > 建档 2026-11-18 · 类型：**引用卡**——Gelfand–Maurin 是外部数学，本卡只引用、不证明；本卡的任务是把它翻译进 Dirac 记号，并与 [D01](D01-spectral-theorem.md) 的投影值测度接上头
 > 上游：[D00](D00-commutator-axiom.md)、[D01](D01-spectral-theorem.md)
-> 下游：[D03](D03-born-rule.md)、[D04](D04-position-eigen-equation.md)、[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)、[D11](D11-path-integral.md)
+> 下游：[D03](D03-born-rule.md)、[D04](D04-position-eigen-equation.md)、[D05](D05-functional-calculus-and-kernel.md)、[D06](D06-momentum-translation-stone.md)、[D08](D08-weyl-stone-von-neumann.md)、[D09](D09-uncertainty.md)、[D11](D11-path-integral.md)
 > 它补的是谱定理缺的那一半：**给"一族投影"，不给"一族矢"**。
 
 ---
@@ -251,7 +251,7 @@ $$
 
 ## 5. 它给什么
 
-- $\lvert q\rangle$ **本身**：$[\hat q,f(\hat q)]$ 与 $\hat q$ 的谱分解都能写出来，靠的就是它；
+- $\lvert q\rangle$ **本身**：取 $\hat A=\hat q$，本卡直接给出 $\hat q$ 的谱分解与广义本征矢族；
 - **本征矢族的存在性**——本卡只负责"存在"这一步；它如何特化成具体算子的本征方程、归一化如何定，都是下游的事；
 - **狄拉克记号的下限**——$\langle q\lvert\psi\rangle=\psi(q)$ 是**求值泛函**，不是 $L^{2}$ 内积。
 

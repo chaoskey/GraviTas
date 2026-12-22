@@ -2,7 +2,7 @@
 
 > 建档 2026-11-06 · 类型：**定义 + 定理 + 判据**——三组命题共用一套符号：函数演算、位置表象的核、对角与乘积
 > 上游：[D00](D00-commutator-axiom.md)、[D01](D01-spectral-theorem.md)、[D02](D02-gelfand-maurin.md)、[D04](D04-position-eigen-equation.md)
-> 下游：[D06](D06-momentum-translation-stone.md)、[D07](D07-exponential-map-and-bch.md)、[D10](D10-hamiltonian.md)、[D11](D11-path-integral.md)、[D12](D12-density-matrix.md)
+> 下游：[D06](D06-momentum-translation-stone.md)、[D07](D07-exponential-map-and-bch.md)、[D08](D08-weyl-stone-von-neumann.md)、[D10](D10-hamiltonian.md)、[D11](D11-path-integral.md)、[D12](D12-density-matrix.md)
 
 ---
 
@@ -67,7 +67,7 @@ $$
 f(\hat A)=\int da\;f(a)\,\lvert a\rangle\langle a\rvert\tag{3}
 $$
 
-**它不是独立的定义**，是 (2) 把 $dE$ 换成 $\lvert a\rangle\langle a\rvert da$ 的特化。"密度为 $1$"是一次尺度选择（[D04](D04-position-eigen-equation.md) §2），换成 $\rho\,da$ 则展开同乘 $1/\rho$。**纯点谱时积分要换成求和**：$f(\hat A)=\sum_n f(a_n)\lvert a_n\rangle\langle a_n\rvert$，$\langle a_n\lvert a_m\rangle=\delta_{nm}$，此时写成 $\delta(a-a')$ 的积分式不成立。
+**它不是独立的定义**，是 (2) 把 $dE$ 换成 $\lvert a\rangle\langle a\rvert da$ 的特化。"密度为 $1$"是一次尺度选择（[D04](D04-position-eigen-equation.md) §2）；若改用 $d\mu=\sigma\,da$（$\sigma=d\mu/da$）的一般标量谱测度，广义本征矢按 $1/\sqrt{\sigma}$ 缩放，乘积 $\lvert a\rangle\langle a\rvert d\mu$ 保持不变。**纯点谱时积分要换成求和**：$f(\hat A)=\sum_n f(a_n)\lvert a_n\rangle\langle a_n\rvert$，$\langle a_n\lvert a_m\rangle=\delta_{nm}$，此时写成 $\delta(a-a')$ 的积分式不成立。
 
 ### 1.4 两者为什么一致（这是一条定理）
 
@@ -211,7 +211,7 @@ $$
 K_{f(\hat q)}(q',q'')=\langle q'\lvert f(\hat q)\lvert q''\rangle=f(q')\,\delta(q'-q'')\tag{9}
 $$
 
-**它在讲什么**：与 $\hat q$ 对易 $\iff$ 在 $q$ 基下对角；对角算子的核必然是"一个函数乘以 $\delta$"。
+**它在讲什么**：对只含位置算子的 $f(\hat q)$，它与 $\hat q$ 对易，且在 $q$ 基下的核必然对角；本卡证明的正是 $f(\hat q)$ 这一方向。至于“每个与 $\hat q$ 对易的算子都可写成某个 $f(\hat q)$”的逆命题，需要交换子定理，本卡不展开。
 
 **(8) 的方向**：由 §2.1 的同态与"与自变量对易"，$f(\hat q)$ 与 $\hat q$ 对易是**已证的**。下面两条路线把反向的约束——核长什么样——逼出来。
 
@@ -331,10 +331,10 @@ $$
 3. **$f'(\hat A)$ 是对函数求导**，不是"对算子求导"。
 4. **同态只对同一个算子的函数成立。** 两套函数演算要合并，必须先证 $\hat A,\hat B$ 对易。
 5. **核依赖基矢尺度**：$\lvert q\rangle\to\lambda\lvert q\rangle$ 时核乘 $\lvert\lambda\rvert^{2}$，权重反向改——它是中间系数，不是物理内容。
-6. **弯曲空间核带 $1/\rho$**：若 $d\mu=\rho(q)dq$，则 $K_{\mathbb{1}}=\delta(q-q')/\rho(q)$，其余例子同乘该因子（[D04](D04-position-eigen-equation.md) §2、§7）。
+6. **弯曲空间核带 $1/\sigma$**：若 $d\mu=\sigma(q)dq$，则 $K_{\mathbb{1}}=\delta(q-q')/\sigma(q)$，其余例子同乘该因子（[D04](D04-position-eigen-equation.md) §2、§7）。
 7. **离散谱与多分量**：纯点谱时 $\delta(q-q')\to\delta_{nn'}$、积分变求和；有内部自由度时 $\langle q,i\lvert q',j\rangle=\delta_{ij}\delta(q-q')$。
 8. **连续谱时 (6) 与 (12) 是分布等式**，要在分布意义下读；收敛性取决于算子的性质（两者有界时无问题）。
-9. **核对角 $\iff$ 与 $\hat q$ 对易**：有界时由 [D01](D01-spectral-theorem.md) 的谱定理，$\hat A=f(\hat q)$ 对某个 Borel 函数 $f$ 成立，不必另加条件；$f$ 的具体形式要另算。
+9. **对角判据只在一侧说明“与 $\hat q$ 对易”**：本卡证明 $f(\hat q)$ 的核对角；反向“任意与 $\hat q$ 对易的算子都是某个 $f(\hat q)$”需要交换子定理，本卡不证明，也不把它当作已得结论使用。
 10. **动量基那一侧**属下游：核的定义对任何连续基都成立，换到 $p$ 基时平面波的归一化要另定（属下游）。
 
 ---

@@ -1,7 +1,7 @@
 # D12 · 密度矩阵与热力学
 
 > 建档 2026-11-08 · 上游：[D01](D01-spectral-theorem.md)、[D03](D03-born-rule.md)、[D05](D05-functional-calculus-and-kernel.md)、[D10](D10-hamiltonian.md)、[D11](D11-path-integral.md)
-> 下游：无卡片依赖
+> 下游：[D13](D13-symmetry-generators-conservation.md)
 > 本卡覆盖文章 D12 的全部内容：密度算子与混合态、迹形式的 Born 规则、von Neumann 方程、吉布斯热平衡假设、von Neumann 熵及其谱展开、由配分函数读出的 $F,E,S$、谐振子检验、热密度核与热退相干。$Z=\mathrm{Tr}\,e^{-\beta\hat H}$ 与欧氏热核见 [D11](D11-path-integral.md) §4。
 > 约定：$\hbar=1$；涉及温度时 $k_B=1$，故 $\beta=1/T$。
 
